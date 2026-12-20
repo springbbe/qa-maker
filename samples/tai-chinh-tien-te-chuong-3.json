@@ -1,0 +1,3613 @@
+{
+  "format": "qa-maker",
+  "version": 1,
+  "title": "Chương III. Thị trường tài chính",
+  "subject": "Tài chính tiền tệ",
+  "description": "Chương III. Thị trường tài chính trong file “AAA Class – Đề trắc nghiệm Tài chính Tiền tệ” (Tiền tệ ngân hàng – ĐH Ngoại thương, studocu). 101 câu trắc nghiệm; đáp án theo chữ đỏ đánh dấu trong file, số câu giữ nguyên như trong file để dễ đối chiếu.",
+  "language": "vi",
+  "passages": [],
+  "questions": [
+    {
+      "id": "1",
+      "number": "1",
+      "section": "I. Tổng quan về thị trường tài chính",
+      "type": "single",
+      "question": "Dân chúng thích nắm giữ tài sản tài chính do tài sản tài chính:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có khả năng sinh lời"
+        },
+        {
+          "key": "B",
+          "text": "Tính thanh khoản cao"
+        },
+        {
+          "key": "C",
+          "text": "Rủi ro thấp"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "2",
+      "number": "2",
+      "section": "I. Tổng quan về thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường vốn bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường chứng khoán"
+        },
+        {
+          "key": "B",
+          "text": "Thị trường thế chấp"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường tín dụng thuê mua"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        },
+        {
+          "key": "E",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "3",
+      "number": "3",
+      "section": "I. Tổng quan về thị trường tài chính",
+      "type": "single",
+      "question": "Nguyên nhân cơ bản dẫn đến khủng khoảng tài chính toàn cầu năm 2008 là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do giá dầu lửa tăng liên tục"
+        },
+        {
+          "key": "B",
+          "text": "do cán cân thương mại Mỹ bị thâm hụt nghiêm trọng"
+        },
+        {
+          "key": "C",
+          "text": "Do khủng hoảng ở thị trường bất động sản Mỹ"
+        },
+        {
+          "key": "D",
+          "text": "Cả a,b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "4",
+      "number": "4",
+      "section": "I. Tổng quan về thị trường tài chính",
+      "type": "single",
+      "question": "Nguyên nhân cơ bản dẫn đến khủng khoảng tài chính toàn cầu năm 2008 là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do giá dầu lửa tăng liên tục"
+        },
+        {
+          "key": "B",
+          "text": "do cán cân thương mại Mỹ bị thâm hụt nghiêm trọng"
+        },
+        {
+          "key": "C",
+          "text": "Do cho vay dưới chuẩn để mua nhà đất"
+        },
+        {
+          "key": "D",
+          "text": "cả a,b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "5",
+      "number": "5",
+      "section": "I. Tổng quan về thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường trong đó vốn được chuyển từ những người thừa vốn sang những người cần vốn được gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường hàng hóa"
+        },
+        {
+          "key": "B",
+          "text": "Thị trường vốn khả dụng (fund available market)"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường vốn phái sinh (derivative exchange market)"
+        },
+        {
+          "key": "D",
+          "text": "Thị trường tài chính"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "6",
+      "number": "6",
+      "section": "I. Tổng quan về thị trường tài chính",
+      "type": "single",
+      "question": "Tài sản tài chính có thể là :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu"
+        },
+        {
+          "key": "B",
+          "text": "Máy móc"
+        },
+        {
+          "key": "C",
+          "text": "Cổ phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        },
+        {
+          "key": "E",
+          "text": "Đáp án a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "7",
+      "number": "7",
+      "section": "I. Tổng quan về thị trường tài chính",
+      "type": "single",
+      "question": "Tài sản nào sau đây KHÔNG phải là tài sản tài chính?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu"
+        },
+        {
+          "key": "B",
+          "text": "Máy móc"
+        },
+        {
+          "key": "C",
+          "text": "Cổ phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "8",
+      "number": "8",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường chứng khoán tập trung có đặc điểm nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thành viên tham gia trên thị trường có hạn"
+        },
+        {
+          "key": "B",
+          "text": "Giá cả không có tính chất đồng nhất"
+        },
+        {
+          "key": "C",
+          "text": "Mua bán qua trung gian"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "9",
+      "number": "9",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Trên thị trường tiền tệ, người ta mua bán:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các loại cổ phiếu"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu kho bạc"
+        },
+        {
+          "key": "C",
+          "text": "Tín phiếu kho bạc"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "10",
+      "number": "10",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là thị trường tài trợ cho những thiếu hụt về phương tiện thanh toán của các chủ thể kinh tế"
+        },
+        {
+          "key": "B",
+          "text": "Là nơi diễn ra các giao dịch về vốn có thời hạn từ hai năm trở xuống."
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "11",
+      "number": "11",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường vốn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là thị trường cung ứng vốn đầu tư cho nền kinh tế"
+        },
+        {
+          "key": "B",
+          "text": "Lưu chuyển các khoản vốn có kỳ hạn sử dụng trên 1 năm"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "12",
+      "number": "12",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Trên thị trường vốn, người ta mua bán:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Chứng chỉ tiền gửi"
+        },
+        {
+          "key": "C",
+          "text": "Thương phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "13",
+      "number": "13",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Những đặc điểm nào thuộc về thị trường sơ cấp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là thị trường mua bán lần đầu tiên các chứng khoán vừa mới phát hành"
+        },
+        {
+          "key": "B",
+          "text": "Được tổ chức hoạt động dưới hình thức các Sở giao dịch"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "14",
+      "number": "14",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Một doanh nghiệp hợp tác với một công ty chứng khoán để phát hành một đợt trái phiếu mới sẽ tham gia vào giao dịch trên thị trường ………., thị trường ……………..",
+      "options": [
+        {
+          "key": "A",
+          "text": "thứ cấp, tiền tệ"
+        },
+        {
+          "key": "B",
+          "text": "thứ cấp, vốn"
+        },
+        {
+          "key": "C",
+          "text": "c. sơ cấp, tiền tệ"
+        },
+        {
+          "key": "D",
+          "text": "sơ cấp, vốn"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "15",
+      "number": "15",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Một trái phiếu 5 năm do ngân hàng ABC phát hành tháng 3/2014 bây giờ 2016 sẽ được giao dịch ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường tiền tệ sơ cấp"
+        },
+        {
+          "key": "B",
+          "text": "Thị trường tiền tệ thứ cấp"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường vốn sơ cấp"
+        },
+        {
+          "key": "D",
+          "text": "Thị trường vốn thứ cấp"
+        },
+        {
+          "key": "E",
+          "text": "Không thị trường nào cả"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "16",
+      "number": "16",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Những giao dịch nào dưới đây diễn ra trên thị trường thứ cấp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngân hàng phát hành trái phiếu tiết kiệm"
+        },
+        {
+          "key": "B",
+          "text": "NHTW mua trái phiếu chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "17",
+      "number": "17",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Những đặc điểm nào thuộc về thị trường thứ cấp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là thị trường huy động vốn cho các nhà phát hành"
+        },
+        {
+          "key": "B",
+          "text": "Được tổ chức hoạt động dưới hình thức tập trung hoặc phi tập trung"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "18",
+      "number": "18",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Những đặc điểm nào thuộc về thị trường chứng khoán tập trung:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giao dịch tại các quầy ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Mua bán chứng khoán qua trung gian môi giới"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "19",
+      "number": "19",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường phi tập trung (thị trường OTC) có đặc điểm là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không có địa điểm giao dịch tập trung giữa người mua và người bán"
+        },
+        {
+          "key": "B",
+          "text": "Chứng khoán được giao dịch trên thị trường là các chứng khoán chưa đủ tiêu chuẩn niêm yết trên sở giao dịch"
+        },
+        {
+          "key": "C",
+          "text": "Cơ chế xác lập giá là thương lượng giá giữa bên mua và bên bán"
+        },
+        {
+          "key": "D",
+          "text": "a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "20",
+      "number": "20",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường tập trung là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường mà ở đó việc giao dịch mua bán chứng khoán được thực hiện qua hệ thống máy tính nối mạng giữa các thành viên của thị trường"
+        },
+        {
+          "key": "B",
+          "text": "Thị trường mà ở đó việc giao dịch mua bán chứng khoán được thực hiện tại các sở giao dịch chứng khoán"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường mà ở đó việc giao dịch mua bán chứng khoán được thực hiện đối với các cổ phiếu đã được niêm yết giá."
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "21",
+      "number": "21",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường mà công chúng đầu tư ít có thông tin và cơ hội tham gia là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường sơ cấp"
+        },
+        {
+          "key": "B",
+          "text": "Thị trường thứ cấp"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường bất động sản"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án trên"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "22",
+      "number": "22",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Ở thị trường sơ cấp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diễn ra việc mua bán chứng khoán giữa nhà phát hành và các nhà đầu tư"
+        },
+        {
+          "key": "B",
+          "text": "Nguồn tài chính vận động từ nhà đầu tư này sang nhà đầu tư khác"
+        },
+        {
+          "key": "C",
+          "text": "Nguồn tài chính trong xã hội chuyển thành vốn đầu tư cho nền kinh tế"
+        },
+        {
+          "key": "D",
+          "text": "Cả a và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "23",
+      "number": "23",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường tiền tệ có các chức năng cơ bản:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chuyển vốn tạm thời nhàn rỗi sang người thiếu vốn"
+        },
+        {
+          "key": "B",
+          "text": "Cân đối, điều hoà khả năng chi trả giữa các ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Huy động vốn đầu tư cho sản xuất- kinh doanh."
+        },
+        {
+          "key": "D",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "24",
+      "number": "24",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Trên thị trường tiền tệ, người ta giao dịch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các khoản tín dụng có thời hạn 13 tháng"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu đầu tư của chính quyền địa phương"
+        },
+        {
+          "key": "C",
+          "text": "Tín phiếu của NHTW"
+        },
+        {
+          "key": "D",
+          "text": "Cả b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "25",
+      "number": "25",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường tiền tệ liên ngân hàng là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường vốn ngắn hạn"
+        },
+        {
+          "key": "B",
+          "text": "Thị trường vốn dài hạn"
+        },
+        {
+          "key": "C",
+          "text": "Nơi chỉ dành cho các ngân hàng thương mại"
+        },
+        {
+          "key": "D",
+          "text": "Nơi dành cho các ngân hàng và các tổ chức tín dụng khác"
+        },
+        {
+          "key": "E",
+          "text": "Cả a và d"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "26",
+      "number": "26",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Nhà đầu tư chứng khoán A muốn bán trực tiếp cổ phiếu đã được niêm yết trên Sở giao dịch cho nhà đầu tư B thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thể thực hiện được"
+        },
+        {
+          "key": "B",
+          "text": "Không thể thực hiện được"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "27",
+      "number": "27",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Ở thị trường thứ cấp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "nguồn tài chính vận động trực tiếp từ người đầu tư sang chủ thể phát hành"
+        },
+        {
+          "key": "B",
+          "text": "diễn ra việc mua bán chứng khoán giữa các nhà đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "không làm thay đổi quy mô vốn đầu tư trong nền kinh tế."
+        },
+        {
+          "key": "D",
+          "text": "Cả b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "28",
+      "number": "28",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Chức năng của thị trường sơ cấp là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kênh huy động vốn."
+        },
+        {
+          "key": "B",
+          "text": "Có chế làm tăng tính thanh khoản của chứng khoán."
+        },
+        {
+          "key": "C",
+          "text": "Nơi kiếm lợi nhuận do kinh doanh chênh lệch giá."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "29",
+      "number": "29",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường thứ cấp là thị trường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Huy động vốn."
+        },
+        {
+          "key": "B",
+          "text": "Tạo hàng hóa chứng khoán."
+        },
+        {
+          "key": "C",
+          "text": "Tạo tính thanh khoản cho chứng khoán."
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án trên."
+        },
+        {
+          "key": "E",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "30",
+      "number": "30",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường thứ cấp là thị trường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luân chuyển vốn đầu tư."
+        },
+        {
+          "key": "B",
+          "text": "Tạo cơ hội đầu tư cho công chúng."
+        },
+        {
+          "key": "C",
+          "text": "Tạo tính thanh khoản cho chứng khoán."
+        },
+        {
+          "key": "D",
+          "text": "Là nơi chuyển đổi sở hữu chứng khoán."
+        },
+        {
+          "key": "E",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "31",
+      "number": "31",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Thị trường thứ cấp là thị trường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Huy động vốn đầu tư."
+        },
+        {
+          "key": "B",
+          "text": "Tạo cơ hội đầu tư cho công chúng."
+        },
+        {
+          "key": "C",
+          "text": "Tạo tính thanh khoản cho chứng khoán."
+        },
+        {
+          "key": "D",
+          "text": "Là nơi chuyển đổi sở hữu chứng khoán."
+        },
+        {
+          "key": "E",
+          "text": "Tất cả các đáp án b,c,d"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "32",
+      "number": "32",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Nhận định nào SAI về thị trường thứ cấp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Huy động vốn đầu tư."
+        },
+        {
+          "key": "B",
+          "text": "Tạo cơ hội đầu tư cho công chúng."
+        },
+        {
+          "key": "C",
+          "text": "Tạo tính thanh khoản cho chứng khoán."
+        },
+        {
+          "key": "D",
+          "text": "Là nơi chuyển đổi sở hữu chứng khoán."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "33",
+      "number": "33",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Nhận định nào SAI về thị trường thứ cấp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là nơi giao dịch những loại chứng khoán có độ thanh khoản thấp."
+        },
+        {
+          "key": "B",
+          "text": "Tạo cơ hội đầu tư cho công chúng."
+        },
+        {
+          "key": "C",
+          "text": "Huy động vốn đầu tư."
+        },
+        {
+          "key": "D",
+          "text": "Là nơi chuyển đổi sở hữu chứng khoán."
+        },
+        {
+          "key": "E",
+          "text": "Gồm a và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "34",
+      "number": "34",
+      "section": "II. Phân loại thị trường tài chính",
+      "type": "single",
+      "question": "Cổ phiếu của ngân hàng VCB được giao dịch tại",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường tiền tệ"
+        },
+        {
+          "key": "B",
+          "text": "Thị trường nợ dài hạn"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường chứng khoán"
+        },
+        {
+          "key": "D",
+          "text": "Thị trường phái sinh"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "35",
+      "number": "35",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Với tư cách là một nhà đầu tư chứng khoán ngại rủi ro, phương cách nào sau đây được bạn lựa chọn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đầu tư vào chứng khoán của các công ty niêm yết trên Sở Giao dịch"
+        },
+        {
+          "key": "B",
+          "text": "Đầu tư chứng khoán thông qua thị trường phi tập trung"
+        },
+        {
+          "key": "C",
+          "text": "Giao dịch trực tiếp với người bán cổ phiếu công ty"
+        },
+        {
+          "key": "D",
+          "text": "Cả ba cách thức trên đều rủi ro như nhau"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "36",
+      "number": "36",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Nhà đầu tư quyết định mua trái phiếu để ăn chênh lệch giá khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự báo trong thời gian tới lãi suất giảm"
+        },
+        {
+          "key": "B",
+          "text": "Dự báo trong thời gian tới lãi suất tăng"
+        },
+        {
+          "key": "C",
+          "text": "Dự báo trong thời gian tới lãi suất không đổi"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "37",
+      "number": "37",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Người đầu cơ cổ phiếu nhằm mục đích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cổ tức"
+        },
+        {
+          "key": "B",
+          "text": "Tăng giá cổ phiếu trong ngắn hạn"
+        },
+        {
+          "key": "C",
+          "text": "Tăng giá cổ phiếu trong dài hạn"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "38",
+      "number": "38",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "true_false",
+      "question": "Chỉ có các thành viên của sở giao dịch mới được mua bán chứng khoán trên sở giao dịch",
+      "answer": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "39",
+      "number": "39",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Kho bạc Nhà nước tham gia thị trường tiền tệ nhằm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mục đích lợi nhuận"
+        },
+        {
+          "key": "B",
+          "text": "Mục đích bù đắp thiếu hụt tạm thời của Ngân sách Nhà nước"
+        },
+        {
+          "key": "C",
+          "text": "Mục đích bù đắp thâm hụt Ngân sách Nhà nước"
+        },
+        {
+          "key": "D",
+          "text": "Cả b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "40",
+      "number": "40",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Một người đầu cơ bằng cách bán một hợp đồng quyền chọn mua",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hy vọng giá thị trường của tài sản gốc sẽ tăng"
+        },
+        {
+          "key": "B",
+          "text": "Hy vọng hợp đồng sẽ được thực hiện"
+        },
+        {
+          "key": "C",
+          "text": "Hy vọng giá của tài sản gốc sẽ không tăng"
+        },
+        {
+          "key": "D",
+          "text": "Hy vọng giá của tài sản gốc sẽ không giảm"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "41",
+      "number": "41",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Mục đích của NHTM khi tham gia thị trường liên ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Duy trì khả năng thanh toán"
+        },
+        {
+          "key": "B",
+          "text": "Làm trung gian thanh toán cho khách hàng"
+        },
+        {
+          "key": "C",
+          "text": "Giao dịch với mục tiêu lợi nhuận"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "42",
+      "number": "42",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Kho bạc Nhà nước (hoặc Bộ tài chính) bán tín phiếu CHỦ YẾU nhằm mục đích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vay nợ từ công chúng"
+        },
+        {
+          "key": "B",
+          "text": "Đa dạng hóa danh mục đầu tư cho các chủ thể"
+        },
+        {
+          "key": "C",
+          "text": "Tăng cung hàng hóa trên thị trường tiền tệ"
+        },
+        {
+          "key": "D",
+          "text": "Giảm khối lượng tiền trong lưu thông"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "43",
+      "number": "43",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Người cho vay luôn có ít thông tin về khả năng trả nợ của người đi vay so với người đi vay, điều này phản ánh",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính kinh tế nhờ quy mô (Economies of Scale)"
+        },
+        {
+          "key": "B",
+          "text": "Tính kinh tế nhờ phạm vi (Economies of Scope)"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ suất lợi nhuận biên giảm dần"
+        },
+        {
+          "key": "D",
+          "text": "Thông tin bất cân xứng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "44",
+      "number": "44",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Công cụ nào sau đây có tính lỏng và độ an toàn cao nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chứng chỉ tiền gửi"
+        },
+        {
+          "key": "B",
+          "text": "Tín phiếu kho bạc"
+        },
+        {
+          "key": "C",
+          "text": "Thương phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Hợp đồng mua lại"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "45",
+      "number": "45",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Đặc điểm nào đúng với trái phiếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi trái phiếu phụ thuộc vào kết quả hoạt động kinh doanh của doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Được hoàn trả vốn gốc khi đáo hạn"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "46",
+      "number": "46",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Đặc điểm nào đúng với trái phiếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi trái phiếu phụ thuộc vào kết quả hoạt động kinh doanh của doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Thời hạn hoàn trả vốn thường từ 5 năm trở lên"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "47",
+      "number": "47",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Điểm chung giữa cổ phiếu ưu đãi và cổ phiếu thường là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ cổ tức thay đổi tuỳ theo kết quả kinh doanh của công ty"
+        },
+        {
+          "key": "B",
+          "text": "Đều được quyền sở hữu tài sản ròng của công ty"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "48",
+      "number": "48",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Nhân tố ảnh hưởng đến giá trái phiếu doanh nghiệp trên thị trường là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất trên thị trường"
+        },
+        {
+          "key": "B",
+          "text": "Lạm phát dự tính"
+        },
+        {
+          "key": "C",
+          "text": "Kết quả kinh doanh của doanh nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "49",
+      "number": "49",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Đặc điểm nào sau đây đúng với cổ phiếu ưu đãi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cổ tức được thanh toán trước cổ phiếu thường"
+        },
+        {
+          "key": "B",
+          "text": "Cổ tức phụ thuộc vào kết quả kinh doanh"
+        },
+        {
+          "key": "C",
+          "text": "Có thời hạn hoàn trả tiền gốc"
+        },
+        {
+          "key": "D",
+          "text": "d. a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "50",
+      "number": "50",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Khi cổ đông A của Ford bán cổ phiếu cho cổ đông B trên thị trường thứ cấp thì số tiền mà công ty Ford nhận được là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hầu hết số tiền bán cổ phiếu trừ tiền hoa hồng"
+        },
+        {
+          "key": "B",
+          "text": "Không gì cả"
+        },
+        {
+          "key": "C",
+          "text": "Tiền hoa hồng của việc mua bán này"
+        },
+        {
+          "key": "D",
+          "text": "Một tỷ lệ tiền nhất định đối với mỗi cổ phiếu được giao dịch trên thị trường thứ cấp"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "51",
+      "number": "51",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Đặc điểm nào đúng với cổ phiếu phổ thông:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cổ tức phụ thuộc vào sự thay đổi của lãi suất thị trường"
+        },
+        {
+          "key": "B",
+          "text": "Cổ đông có thể rút lại vốn góp khi muốn"
+        },
+        {
+          "key": "C",
+          "text": "Cổ đông nhận cổ tức sau cổ đông cổ phiếu ưu đãi"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        },
+        {
+          "key": "E",
+          "text": "b và c"
+        },
+        {
+          "key": "F",
+          "text": "a, b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "52",
+      "number": "52",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Đặc điểm nào đúng với cổ phiếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các cổ đông bầu ra Ban giám đốc để quản lý công ty thay mình"
+        },
+        {
+          "key": "B",
+          "text": "Cổ tức phụ thuộc vào kết quả hoạt động kinh doanh của doanh nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "53",
+      "number": "53",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Giá cổ phiếu phổ thông của một công ty phụ thuộc vào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quan hệ cung cầu về cổ phiếu đó"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất trên thị trường"
+        },
+        {
+          "key": "C",
+          "text": "Kết quả kinh doanh của doanh nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        },
+        {
+          "key": "E",
+          "text": "a, b và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "54",
+      "number": "54",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Công ty cổ phần phát hành cổ phiếu ưu đãi khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Muốn tăng vốn chủ sở hữu"
+        },
+        {
+          "key": "B",
+          "text": "Không muốn chia sẻ bớt quyền lực quản lý công ty"
+        },
+        {
+          "key": "C",
+          "text": "Muốn ưu tiên cho các cổ đông hiện hữu"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "55",
+      "number": "55",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Điểm khác quan trọng nhất giữa cổ phiếu và trái phiếu là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời hạn hoàn vốn"
+        },
+        {
+          "key": "B",
+          "text": "Cách tính lãi"
+        },
+        {
+          "key": "C",
+          "text": "Quyền sở hữu công ty"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "56",
+      "number": "56",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Sự khác nhau giữa chứng khoán nợ và chứng khoán vốn là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chứng khoán vốn là chứng khoán dài hạn, còn chứng khoán nợ là chứng khoán ngắn hạn"
+        },
+        {
+          "key": "B",
+          "text": "Chứng khoán vốn được giao dịch trên thị trường vốn còn chứng khoán nợ được giao dịch trên thị trường nợ"
+        },
+        {
+          "key": "C",
+          "text": "Người nắm giữ chứng khoán vốn là chủ sở hữu của doanh nghiệp, người nắm giữ chứng khoán nợ là chủ nợ của người phát hành"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "a, b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "57",
+      "number": "57",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Thông thường, chủ sở hữu doanh nghiệp đang kinh doanh hiệu quả ưa chuộng phát hành trái phiếu hơn phát hành cổ phiếu ưu đãi, lý do cơ bản là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không muốn chia sẻ quyền quản lý công ty"
+        },
+        {
+          "key": "B",
+          "text": "Lợi ích từ chính sách thuế thu nhập doanh nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Phân tán rủi ro"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "58",
+      "number": "58",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Thông thường, chủ sở hữu doanh nghiệp đang kinh doanh hiệu quả ưa chuộng hình thức vay nợ hơn phát hành cổ phiếu phổ thông, lý do quan trọng nhất là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không muốn chia sẻ quyền quản lý công ty"
+        },
+        {
+          "key": "B",
+          "text": "Lợi ích từ đòn bẩy tài chính"
+        },
+        {
+          "key": "C",
+          "text": "Phân tán rủi ro"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "59",
+      "number": "59",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Loại công cụ nào không có thời hạn cụ thể?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tín phiếu"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu kho bạc"
+        },
+        {
+          "key": "C",
+          "text": "Cổ phiếu phổ thông"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "60",
+      "number": "60",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Việc một trái phiếu bị đánh tụt hạng xếp hạng tín dụng có nghĩa là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trái phiếu tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Giá trái phiếu giảm xuống"
+        },
+        {
+          "key": "C",
+          "text": "Rủi ro của trái phiếu cao hơn"
+        },
+        {
+          "key": "D",
+          "text": "Rủi ro của trái phiếu thấp hơn"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "61",
+      "number": "61",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Các công cụ phái sinh trên thị trường tài chính có thể nhằm mục đích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đầu tư sinh lợi"
+        },
+        {
+          "key": "B",
+          "text": "Tự bảo vệ trước rủi ro"
+        },
+        {
+          "key": "C",
+          "text": "Đầu cơ"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "62",
+      "number": "62",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Các công cụ phái sinh có thể sử dụng như là phương tiện tự bảo vệ trước rủi ro:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng"
+        },
+        {
+          "key": "B",
+          "text": "Sai"
+        },
+        {
+          "key": "C",
+          "text": "Chỉ với một số công cụ nhất định"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "63",
+      "number": "63",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Cổ phiếu ưu đãi có thứ tự thực hiện quyền trước so với:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu thường"
+        },
+        {
+          "key": "B",
+          "text": "Cổ phiếu thường"
+        },
+        {
+          "key": "C",
+          "text": "Trái phiếu chuyển đổi"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "64",
+      "number": "64",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Cổ phiếu ưu đãi có thứ tự thực hiện quyền sau so với:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu thường"
+        },
+        {
+          "key": "B",
+          "text": "Cổ phiếu thường"
+        },
+        {
+          "key": "C",
+          "text": "Trái phiếu chuyển đổi"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "65",
+      "number": "65",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Cổ phiếu là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Công cụ vốn"
+        },
+        {
+          "key": "B",
+          "text": "Công cụ nợ"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "66",
+      "number": "66",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "So với trái phiếu chính phủ, độ rủi ro của trái phiếu công ty:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thấp hơn"
+        },
+        {
+          "key": "B",
+          "text": "Cao hơn"
+        },
+        {
+          "key": "C",
+          "text": "Ngang bằng"
+        },
+        {
+          "key": "D",
+          "text": "Thay đổi tùy thời điểm"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "67",
+      "number": "67",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Chứng khoán được bán lần đầu tiên trên thị trường …, rồi sau đó được giao dịch trên thị trường … .",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường tiền tệ, thị trường vốn."
+        },
+        {
+          "key": "B",
+          "text": "Thị trường vốn, thị trường tiền tệ."
+        },
+        {
+          "key": "C",
+          "text": "Thị trường ngân hàng, thị trường thứ cấp."
+        },
+        {
+          "key": "D",
+          "text": "Thị trường sơ cấp, thị trường thứ cấp."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "68",
+      "number": "68",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Tín phiếu kho bạc là công cụ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhằm bù đắp thâm hụt Ngân sách nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Nhằm bù đắp thiếu hụt tạm thời Ngân sách nhà nước"
+        },
+        {
+          "key": "C",
+          "text": "Nhằm thực hiện chính sách tiền tệ"
+        },
+        {
+          "key": "D",
+          "text": "Cả b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "69",
+      "number": "69",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Kỳ phiếu do chủ thể nào phát hành:",
+      "options": [
+        {
+          "key": "A",
+          "text": "NHTW"
+        },
+        {
+          "key": "B",
+          "text": "NHTM"
+        },
+        {
+          "key": "C",
+          "text": "Người mua chịu"
+        },
+        {
+          "key": "D",
+          "text": "Người bán chịu"
+        },
+        {
+          "key": "E",
+          "text": "Đáp án b và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "70",
+      "number": "70",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Điểm khác biệt cơ bản giữa chứng chỉ tiền gửi có thể chuyển nhượng (NCDs) và tiền gửi tiết kiệm là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Múc độ cao thấp của lãi suất"
+        },
+        {
+          "key": "B",
+          "text": "Mức độ tự do chuyển nhượng cho một bên thứ ba"
+        },
+        {
+          "key": "C",
+          "text": "Tính thanh khoản"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "71",
+      "number": "71",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Thông thường, chứng chỉ tiền gửi có:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi suất cao hơn lợi suất của tín phiếu kho bạc."
+        },
+        {
+          "key": "B",
+          "text": "Lợi suất thấp hơn lợi suất của tín phiếu kho bạc."
+        },
+        {
+          "key": "C",
+          "text": "Không thể kết luận được"
+        },
+        {
+          "key": "D",
+          "text": "Cả a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "72",
+      "number": "72",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Lãi suất của thương phiếu phụ thuộc vào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời hạn thanh toán,"
+        },
+        {
+          "key": "B",
+          "text": "Mức độ uy tín của của tổ chức bảo lãnh phát hành"
+        },
+        {
+          "key": "C",
+          "text": "Xếp hạng tín nhiệm của tổ chức phát hành"
+        },
+        {
+          "key": "D",
+          "text": "Cả a và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "73",
+      "number": "73",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Chứng khoán lần đầu tiên được bán ra trong thị trường……….., việc mua bán chứng khoán này tiếp theo sẽ bán trong thị trường…………..",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền tệ, vốn"
+        },
+        {
+          "key": "B",
+          "text": "Vốn, tiền tệ"
+        },
+        {
+          "key": "C",
+          "text": "Ngân hàng, thứ cấp"
+        },
+        {
+          "key": "D",
+          "text": "Sơ cấp, thứ cấp"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "74",
+      "number": "74",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Ở thị trường thứ cấp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nguồn tài chính vận động trực tiếp từ người đầu tư sang chủ thể phát hành"
+        },
+        {
+          "key": "B",
+          "text": "Diễn ra việc mua bán chứng khoán giữa các nhà đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "Không làm thay đổi quy mô vốn đầu tư trong nền kinh tế."
+        },
+        {
+          "key": "D",
+          "text": "Cả b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "75",
+      "number": "75",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Khi cung trái phiếu lớn hơn cầu trái phiếu thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trái phiếu và lợi tức trái phiếu đều giảm."
+        },
+        {
+          "key": "B",
+          "text": "Giá trái phiếu giảm và lợi tức trái phiếu tăng lên."
+        },
+        {
+          "key": "C",
+          "text": "Giá trái phiếu tăng nhưng lợi tức trái phiếu không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Giá trái phiếu và lợi tức trái phiếu đều tăng."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "76",
+      "number": "76",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Khi cung trái phiếu nhỏ hơn cầu trái phiếu thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trái phiếu và lợi tức trái phiếu đều giảm."
+        },
+        {
+          "key": "B",
+          "text": "Giá trái phiếu giảm và lợi tức trái phiếu tăng lên."
+        },
+        {
+          "key": "C",
+          "text": "Giá trái phiếu tăng nhưng lợi tức trái phiếu không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Giá trái phiếu tăng và lợi tức trái phiếu giảm xuống."
+        },
+        {
+          "key": "E",
+          "text": "Giá trái phiếu và lợi tức trái phiếu đều giảm."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "77",
+      "number": "77",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Cổ đông cổ phiếu phổ thông có quyền :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tự động nhận cổ tức theo định kỳ khi công ty có lãi."
+        },
+        {
+          "key": "B",
+          "text": "Nhận bằng tiền mặt một tỷ lệ cố định từ khoản lợi nhuận của công ty."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ nhận cổ tức nếu HĐQT tuyên bố chi trả cổ tức."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các ý trên."
+        },
+        {
+          "key": "E",
+          "text": "Không có ý nào đúng."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "78",
+      "number": "78",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Cổ đông phổ thông có quyền:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhận cổ tức trước các trái chủ nhận trái tức."
+        },
+        {
+          "key": "B",
+          "text": "Bỏ phiếu."
+        },
+        {
+          "key": "C",
+          "text": "Nhận thu nhập cố định."
+        },
+        {
+          "key": "D",
+          "text": "Là đối tượng ưu tiên số 1 khi xét nhận phần giá trị thanh lý tài sản của công ty phá sản."
+        },
+        {
+          "key": "E",
+          "text": "Gồm a, b và d."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "79",
+      "number": "79",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Nhận định nào sau đây KHÔNG ĐÚNG về quyền của các cổ đông phổ thông:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhận cổ tức trước các trái chủ nhận trái tức."
+        },
+        {
+          "key": "B",
+          "text": "Bỏ phiếu."
+        },
+        {
+          "key": "C",
+          "text": "Nhận thu nhập cố định."
+        },
+        {
+          "key": "D",
+          "text": "Là đối tượng ưu tiên số 1 khi xét nhận phần giá trị thanh lý tài sản của công ty phá sản."
+        },
+        {
+          "key": "E",
+          "text": "Gồm a, c và d."
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "80",
+      "number": "80",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Xét trên mức độ rủi ro thì cổ phiếu ưu đãi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rủi ro hơn cổ phiếu phổ thông."
+        },
+        {
+          "key": "B",
+          "text": "Ít rủi ro hơn cổ phiếu phổ thông."
+        },
+        {
+          "key": "C",
+          "text": "Rủi ro hơn trái phiếu."
+        },
+        {
+          "key": "D",
+          "text": "Không có phương án đúng."
+        },
+        {
+          "key": "E",
+          "text": "Gồm b và c."
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "81",
+      "number": "81",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Một nông dân trồng lúa mỳ sẽ bán lúa mỳ sau 3 tháng nữa, lo ngại về giá lúa mỳ sẽ giảm trong thời gian tới, người này có thể :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đối mặt với rủi ro không thể quản trị được bằng công cụ phái sinh"
+        },
+        {
+          "key": "B",
+          "text": "Là một người đầu cơ"
+        },
+        {
+          "key": "C",
+          "text": "Sẽ bán tương lai một hợp đồng lúa mỳ để phòng vệ rủi ro"
+        },
+        {
+          "key": "D",
+          "text": "Sẽ mua tương lai một hợp đồng lúa mỳ để phòng vệ rủi ro"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "82",
+      "number": "82",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Nếu giá tài sản gốc giảm, giá trị của hợp đồng quyền chọn mua sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm"
+        },
+        {
+          "key": "B",
+          "text": "Tăng"
+        },
+        {
+          "key": "C",
+          "text": "Không đổi"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "83",
+      "number": "83",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Nếu giá tài sản gốc giảm, giá trị hợp đồng quyền chọn bán sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm"
+        },
+        {
+          "key": "B",
+          "text": "Tăng"
+        },
+        {
+          "key": "C",
+          "text": "Không đổi"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "84",
+      "number": "84",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "true_false",
+      "question": "Giá trị hợp đồng quyền chọn bán và giá trị hợp đồng quyền chọn mua sẽ dịch chuyển ngược chiều khi giá của tài sản gốc thay đổi :",
+      "answer": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "85",
+      "number": "85",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Một cổ phiếu đươc dự tính sẽ trả cổ tức 1,25 \\$ vào cuối năm thứ nhất và 1,5 \\$ vào cuối năm thứ hai. Hết năm thứ hai, nhà đầu tư sẽ bán cổ phiếu với giá 42,5 \\$. Hỏi giá cao nhất mà nhà đầu tư sẵn sàng bỏ ra để mua cổ phiếu này vào thời điểm hiện tại nếu tỷ suất sinh lợi yêu cầu là 12% ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "\\$ 30"
+        },
+        {
+          "key": "B",
+          "text": "\\$ 32,56"
+        },
+        {
+          "key": "C",
+          "text": "\\$ 36,19"
+        },
+        {
+          "key": "D",
+          "text": "\\$ 42,50"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Giá tối đa = giá trị hiện tại các dòng tiền (\\$):\n$$P_0 = \\frac{1{,}25}{1{,}12} + \\frac{1{,}5 + 42{,}5}{1{,}12^2} \\approx 1{,}116 + 35{,}077 \\approx 36{,}19$$",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "86",
+      "number": "86",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Một thương nhân cà phê ký hợp đồng bán tương lai cà phê giao hàng vào tháng 6 năm XX, hợp đồng này có dạng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hợp đồng OTC"
+        },
+        {
+          "key": "B",
+          "text": "Hợp đồng thoả thuận trực tiếp"
+        },
+        {
+          "key": "C",
+          "text": "Hợp đồng ký tại sở giao dịch"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "87",
+      "number": "87",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Một ngân hàng thương mại bán tín phiếu cho một ngân hàng thương mại khác rồi mua lại sau 30 ngày, đây là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giao dịch tín phiếu kỳ hạn"
+        },
+        {
+          "key": "B",
+          "text": "Giao dịch hợp đồng mua lại (RP)"
+        },
+        {
+          "key": "C",
+          "text": "Giao dịch tương lai"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "88",
+      "number": "88",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Người mua hợp đồng quyền chọn bán có thể",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có quyền bán tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "B",
+          "text": "Có quyền mua tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "C",
+          "text": "Phải mua tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "D",
+          "text": "Phải bán tài sản gốc tại mức giá lựa chọn"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "89",
+      "number": "89",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Người mua hợp đồng quyền chọn mua có thể",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có quyền bán tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "B",
+          "text": "Có quyền mua tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "C",
+          "text": "Phải mua tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "D",
+          "text": "Phải bán tài sản gốc tại mức giá lựa chọn"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "90",
+      "number": "90",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Người bán hợp đồng quyền chọn bán có thể",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có quyền bán tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "B",
+          "text": "Có quyền mua tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "C",
+          "text": "Phải mua tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "D",
+          "text": "Phải bán tài sản gốc tại mức giá lựa chọn"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "91",
+      "number": "91",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Người mua hợp đồng quyền chọn bán có thể",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có quyền bán tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "B",
+          "text": "Có quyền mua tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "C",
+          "text": "Phải mua tài sản gốc tại mức giá lựa chọn"
+        },
+        {
+          "key": "D",
+          "text": "Phải bán tài sản gốc tại mức giá lựa chọn"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "92",
+      "number": "92",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Một hợp đồng tương lai có thể kết thúc trước ngày đáo hạn, điều này",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng vì Sở giao dịch có thể hủy ngang giao dịch mà không báo trước"
+        },
+        {
+          "key": "B",
+          "text": "Đúng vì người giao dịch có thể hủy giao dịch bằng cách bù vị thế"
+        },
+        {
+          "key": "C",
+          "text": "Sai vì người giao dịch cần đợi tới ngày đáo hạn để kết thúc hợp đồng"
+        },
+        {
+          "key": "D",
+          "text": "Sai vì Sở giao dịch không cho phép kết thúc hợp đồng khi chưa đáo hạn"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "93",
+      "number": "93",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Người mua hợp đồng quyền chọn",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không phải trả phí quyền chọn"
+        },
+        {
+          "key": "B",
+          "text": "Không lo thiệt hại khi giá biến động bất lợi"
+        },
+        {
+          "key": "C",
+          "text": "Không được lợi khi giá biến động có lợi"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "94",
+      "number": "94",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Đôla Châu Âu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền được sử dụng tại châu Âu"
+        },
+        {
+          "key": "B",
+          "text": "Tiền được sử dụng ở Mỹ"
+        },
+        {
+          "key": "C",
+          "text": "Đồng đôla Mỹ đang được gửi tại ngân hàng ở ngoài biên giới nước Mỹ trong đó có cả chi nhánh ngân hàng Mỹ ở nước ngoài."
+        },
+        {
+          "key": "D",
+          "text": "Đồng tiền đôla của các nước châu Âu"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "95",
+      "number": "95",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Cổ phiếu ưu đãi khác với cổ phiếu thường ở chỗ: cổ tức thu được từ cổ phiếu ưu đãi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có sự thay đổi lớn"
+        },
+        {
+          "key": "B",
+          "text": "Cố định"
+        },
+        {
+          "key": "C",
+          "text": "Biến động theo lãi suất"
+        },
+        {
+          "key": "D",
+          "text": "Được điều chỉnh bởi tỷ lệ lạm phát"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "96",
+      "number": "96",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Trong trường hợp phá sản hoặc giải thể doanh nghiệp",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người nắm giữ trái phiếu được trả trước cổ phiếu"
+        },
+        {
+          "key": "B",
+          "text": "Người nắm giữ trái phiếu được đảm bảo rằng mình sẽ thu hồi được vốn cho vay"
+        },
+        {
+          "key": "C",
+          "text": "Người nắm giữ cổ phiếu phổ thông được trả trước cổ phiếu ưu đãi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "97",
+      "number": "97",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Trên Sở giao dịch chứng khoán Thành phố Hồ chí minh, giá tham chiếu được xác định bằng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá mở cửa của ngày hôm trước"
+        },
+        {
+          "key": "B",
+          "text": "Giá đóng cửa của ngày hôm trước"
+        },
+        {
+          "key": "C",
+          "text": "Giá bình quân của ngày hôm trước"
+        },
+        {
+          "key": "D",
+          "text": "Giá bình quân của ngày liền kề ngày hôm trước"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "98",
+      "number": "98",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Trái phiếu Chính phủ Việt Nam:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chưa được phát hành ra thị trường vốn quốc tế mà chỉ lưu hành trong nước."
+        },
+        {
+          "key": "B",
+          "text": "Đã được phát hành ra thị trường vốn quốc tế"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "99",
+      "number": "99",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Trong các hành vi sau đây, hành vi nào bị cấm trên thị trường chứng khoán Việt Nam:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mua bán một loại CK mà không thực hiện việc chuyển quyền sở hữu CK"
+        },
+        {
+          "key": "B",
+          "text": "Ủy thác cho người khác thực hiện việc mua bán trên tài khoản của mình"
+        },
+        {
+          "key": "C",
+          "text": "Giao dịch nội gián"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "100",
+      "number": "100",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Mục đích quan trọng nhất của quản lý Nhà nước đối với hệ thống tài chính là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đảm bảo việc làm cho nhân viên làm việc tại các trung gian tài chính"
+        },
+        {
+          "key": "B",
+          "text": "Đảm bảo lợi ích của các chủ sở hữu các tổ chức trung gian tài chính"
+        },
+        {
+          "key": "C",
+          "text": "Đảm bảo sự ổn định của thị trường tài chính"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "101",
+      "number": "101",
+      "section": "III. Tổng quan về thị trường tiền tệ và thị trường vốn",
+      "type": "single",
+      "question": "Mục đích quan trọng nhất của các quy định Nhà nước đối với thị trường tài chính là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hạn chế lợi nhuận thu được của các trung gian tài chính"
+        },
+        {
+          "key": "B",
+          "text": "Tăng sự cạnh tranh giữa các tổ chức trung gian tài chính"
+        },
+        {
+          "key": "C",
+          "text": "Nhằm đảm bảo cung cấp thông tin cho các cổ đông, người gửi tiền và công chúng"
+        },
+        {
+          "key": "D",
+          "text": "Nhằm đảm bảo mức lãi suất tối đa đối với các khoản tiền gửi"
+        },
+        {
+          "key": "E",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về thị trường tiền tệ và thị trường vốn"
+      ],
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -11,6 +11,7 @@ flashcard, luyện tập, thi thử, ôn ngắt quãng, trò chơi… Không c�
 4. File dài: AI sẽ chia phần và ghi “Còn tiếp — gõ 'tiếp'”. Gõ `tiếp`, dán phần sau, chọn **Gộp vào** bộ đề cũ.
 
 Muốn thử ngay: bấm **✨ Dùng thử đề mẫu** → chọn một đề trong danh sách đề mẫu.
+Hiện có: **Kinh tế lượng** (8 đề) và **Tài chính tiền tệ** (8 chương, 565 câu trắc nghiệm, đáp án theo file gốc). Ô tìm kiếm ở trang Đề mẫu lọc được theo tên môn.
 
 ## Thêm đề mẫu
 

@@ -1,0 +1,2991 @@
+{
+  "format": "qa-maker",
+  "version": 1,
+  "title": "Chương V. Tài chính doanh nghiệp",
+  "subject": "Tài chính tiền tệ",
+  "description": "Chương V. Tài chính doanh nghiệp trong file “AAA Class – Đề trắc nghiệm Tài chính Tiền tệ” (Tiền tệ ngân hàng – ĐH Ngoại thương, studocu). 85 câu trắc nghiệm; đáp án theo chữ đỏ đánh dấu trong file, số câu giữ nguyên như trong file để dễ đối chiếu.",
+  "language": "vi",
+  "passages": [],
+  "questions": [
+    {
+      "id": "1",
+      "number": "1",
+      "section": "I. Tổng quan về tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Nhân tố nào ảnh hưởng đến tổ chức tài chính doanh nghiệp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình thức pháp lý tổ chức doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Đặc điểm kinh tế, kỹ thuật của ngành kinh doanh"
+        },
+        {
+          "key": "C",
+          "text": "Môi trường kinh doanh"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "a, b và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "2",
+      "number": "2",
+      "section": "I. Tổng quan về tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Cổ đông nắm giữ cổ phiếu phổ thông của công ty không có quyền gì sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bỏ phiếu bầu Hội đồng quản trị"
+        },
+        {
+          "key": "B",
+          "text": "Quyền hưởng lợi thu nhập và tài sản ròng"
+        },
+        {
+          "key": "C",
+          "text": "Nhận cổ tức"
+        },
+        {
+          "key": "D",
+          "text": "Được tuyển dụng vào làm việc tại công ty sau khi mua cổ phiếu"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "3",
+      "number": "3",
+      "section": "I. Tổng quan về tài chính doanh nghiệp",
+      "type": "true_false",
+      "question": "Trách nhiệm pháp lý của chủ sở hữu công ty tư nhân bị giới hạn bởi số lượng vốn đầu tư của họ trong công ty.",
+      "answer": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "4",
+      "number": "4",
+      "section": "I. Tổng quan về tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Trong các loại hình doanh nghiệp sau đây, loại hình doanh nghiệp nào được phép phát hành chứng khoán vốn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Công ty TNHH 1 thành viên"
+        },
+        {
+          "key": "B",
+          "text": "Công ty TNHH từ 2 thành viên trở lên"
+        },
+        {
+          "key": "C",
+          "text": "Công ty hợp danh"
+        },
+        {
+          "key": "D",
+          "text": "Công ty cổ phần"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "5",
+      "number": "5",
+      "section": "I. Tổng quan về tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Số vốn tối thiểu cần thiết cần phải có để thành lập công ty do pháp luật quy định đối với một số ngành nghề kinh doanh là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vốn chủ sở hữu"
+        },
+        {
+          "key": "B",
+          "text": "Vốn pháp định"
+        },
+        {
+          "key": "C",
+          "text": "Vốn điều lệ"
+        },
+        {
+          "key": "D",
+          "text": "Vốn kinh doanh"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "6",
+      "number": "6",
+      "section": "I. Tổng quan về tài chính doanh nghiệp",
+      "type": "true_false",
+      "question": "Trách nhiệm pháp lý của các chủ sở hữu công ty cổ phần bị giới hạn bởi số lượng vốn đầu tư của họ trong công ty.",
+      "answer": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "7",
+      "number": "7",
+      "section": "I. Tổng quan về tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Công ty cổ phần bắt buộc phải có:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cổ phiếu phổ thông."
+        },
+        {
+          "key": "B",
+          "text": "Cổ phiếu ưu đãi."
+        },
+        {
+          "key": "C",
+          "text": "Trái phiếu công ty."
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án trên."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "8",
+      "number": "8",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Bảng cân đối kế toán của doanh nghiệp cho biết:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kết quả kinh doanh của doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Tài sản của doanh nghiệp được tài trợ như thế nào"
+        },
+        {
+          "key": "C",
+          "text": "Quy mô vốn kinh doanh của doanh nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        },
+        {
+          "key": "E",
+          "text": "Cả a,b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "9",
+      "number": "9",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Tài sản nào sau đây KHÔNG phải là tài sản cố định của doanh nghiệp theo pháp luật hiện hành của Việt Nam:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ô-tô tải dùng cho SXKD"
+        },
+        {
+          "key": "B",
+          "text": "Nhà xưởng"
+        },
+        {
+          "key": "C",
+          "text": "Máy vi tính (giá 7 triệu đồng) dùng cho quản lý DN"
+        },
+        {
+          "key": "D",
+          "text": "Chứng khoán đầu tư dài hạn của DN"
+        },
+        {
+          "key": "E",
+          "text": "c và d"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "10",
+      "number": "10",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Thông thường, những doanh nghiệp có máy móc thiết bị có tốc độ hao mòn vô hình lớn sẽ lựa chọn phương pháp khấu hao nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khấu hao nhanh"
+        },
+        {
+          "key": "B",
+          "text": "Phương pháp khấu hao không ảnh hưởng đến kết quả kinh doanh"
+        },
+        {
+          "key": "C",
+          "text": "Khấu hao theo đường thẳng"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "11",
+      "number": "11",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Trong bảng cân đối kế toán, hình thức nào sau đây làm tăng nguồn vốn chủ sở hữu của doanh nghiệp?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận để lại"
+        },
+        {
+          "key": "B",
+          "text": "Phát hành cổ phiếu"
+        },
+        {
+          "key": "C",
+          "text": "Phát hành trái phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Chia cổ tức cho cổ đông"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "12",
+      "number": "12",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Tài sản ngắn hạn của doanh nghiệp sẽ tăng khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp mua nguyên vật liệu thanh toán sau"
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp vay ngắn hạn từ ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "13",
+      "number": "13",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Tài sản ngắn hạn của doanh nghiệp sẽ giảm khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp mua nguyên vật liệu thanh toán ngay"
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp trả nợ ngắn hạn cho ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "14",
+      "number": "14",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khi vốn lưu động thường xuyên ròng (net working capital) của doanh nghiệp là số âm, điều đó có nghĩa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp đã dùng nguồn vốn dài hạn tài trợ cho các tài sản ngắn hạn"
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp đã dùng nguồn vốn ngắn hạn tài trợ cho các tài sản dài hạn."
+        },
+        {
+          "key": "C",
+          "text": "Giảm nhẹ nhu cầu thanh toán nợ ngắn hạn của doanh nghiệp"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "15",
+      "number": "15",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khi tổng giá trị tài sản ròng của doanh nghiệp định giá theo tiêu chuẩn kế toán mới cao hơn trước:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trị của mỗi cổ phần doanh nghiệp tăng lên theo"
+        },
+        {
+          "key": "B",
+          "text": "Giá trị ghi sổ của mỗi cổ phần doanh nghiệp không thay đổi"
+        },
+        {
+          "key": "C",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "16",
+      "number": "16",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khi tổng giá trị tài sản ròng của doanh nghiệp định giá theo tiêu chuẩn kế toán mới thấp hơn trước:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trị ghi sổ của mỗi cổ phần doanh nghiệp giảm theo"
+        },
+        {
+          "key": "B",
+          "text": "Giá trị thị trường của mỗi cổ phần doanh nghiệp giảm theo"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "17",
+      "number": "17",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khi tổng giá trị tài sản ròng của doanh nghiệp định giá theo tiêu chuẩn kế toán mới cao hơn trước:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị giá của mỗi cổ phần doanh nghiệp tăng lên theo"
+        },
+        {
+          "key": "B",
+          "text": "Giá trị ghi sổ của mỗi cổ phần doanh nghiệp sẽ tăng lên theo"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "18",
+      "number": "18",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khi tổng giá trị tài sản ròng của doanh nghiệp định giá theo tiêu chuẩn kế toán mới thấp hơn trước:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trị ghi sổ của mỗi cổ phần doanh nghiệp giảm theo"
+        },
+        {
+          "key": "B",
+          "text": "Giá trị thị trường của mỗi cổ phần doanh nghiệp không thay đổi"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "19",
+      "number": "19",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Tiền nộp bảo hiểm xã hội cho công nhân đứng máy được doanh nghiệp tính vào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Chi phí sản xuất"
+        },
+        {
+          "key": "C",
+          "text": "Quỹ phúc lợi khen thưởng"
+        },
+        {
+          "key": "D",
+          "text": "Chi phí quản lý doanh nghiệp"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "20",
+      "number": "20",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Tiền nộp bảo hiểm xã hội cho giám đốc doanh nghiệp được doanh nghiệp tính vào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Chi phí sản xuất"
+        },
+        {
+          "key": "C",
+          "text": "Quỹ phúc lợi khen thưởng"
+        },
+        {
+          "key": "D",
+          "text": "Chi phí quản lý doanh nghiệp"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "21",
+      "number": "21",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Tài sản ngắn hạn của doanh nghiệp sẽ KHÔNG thay đổi khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp mua nguyên vật liệu thanh toán ngay"
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp bán chịu hàng hoá"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "22",
+      "number": "22",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khi doanh nghiệp vay ngân hàng để mua máy móc thiết bị, bảng cân đối kế toán sẽ thay đổi như thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tài sản tăng, nguồn vốn giảm"
+        },
+        {
+          "key": "B",
+          "text": "Tài sản giảm, nguồn vốn giảm"
+        },
+        {
+          "key": "C",
+          "text": "Tài sản tăng, nguồn vốn tăng"
+        },
+        {
+          "key": "D",
+          "text": "Tài sản giảm, nguồn vốn tăng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "23",
+      "number": "23",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khi doanh nghiệp trả nợ vay dài hạn thì tài sản, nguồn vốn nào thay đổi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vay dài hạn"
+        },
+        {
+          "key": "B",
+          "text": "Tài sản bằng tiền"
+        },
+        {
+          "key": "C",
+          "text": "Nợ dài hạn đến hạn trả"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "24",
+      "number": "24",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Xét trong dài hạn, nguồn nào sau đây hình thành nên nguồn vốn chủ sở hữu của doanh nghiệp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận để lại"
+        },
+        {
+          "key": "B",
+          "text": "Phát hành trái phiếu"
+        },
+        {
+          "key": "C",
+          "text": "Vốn vay từ công ty mẹ"
+        },
+        {
+          "key": "D",
+          "text": "Phát hành cổ phiếu"
+        },
+        {
+          "key": "E",
+          "text": "a và d"
+        },
+        {
+          "key": "F",
+          "text": "a, c và d"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "25",
+      "number": "25",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khoản nợ phải trả nào dưới đây của doanh nghiệp KHÔNG phải là khoản vay:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nợ ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Nợ thuế"
+        },
+        {
+          "key": "C",
+          "text": "Nợ trái phiếu"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "26",
+      "number": "26",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Doanh nghiệp lập dự phòng khoản phải thu khó đòi, khoản này sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm quy mô tài sản doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Không ảnh hưởng đến quy mô tài sản của doanh nghiệp."
+        },
+        {
+          "key": "C",
+          "text": "Tính vào chi phí sản xuất"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        },
+        {
+          "key": "E",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "27",
+      "number": "27",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Doanh nghiệp lập dự phòng giảm giá hàng tồn kho, khoản này sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm quy mô tài sản doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Không ảnh hưởng đến quy mô tài sản của doanh nghiệp."
+        },
+        {
+          "key": "C",
+          "text": "Tính vào chi phí sản xuất"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        },
+        {
+          "key": "E",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "28",
+      "number": "28",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Tài sản nào có tính lỏng cao nhất trong số các tài sản sau?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu"
+        },
+        {
+          "key": "B",
+          "text": "Nguyên liệu trong kho"
+        },
+        {
+          "key": "C",
+          "text": "Hàng gửi bán chưa thu tiền"
+        },
+        {
+          "key": "D",
+          "text": "Phải thu của khách hàng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "29",
+      "number": "29",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Công cụ lao động chưa đạt tiêu chuẩn của TSCĐ khi định khoản vào bảng cân đối kế toán sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được phân loại vào nhóm tài sản dài hạn"
+        },
+        {
+          "key": "B",
+          "text": "Được phân loại vào nhóm tài sản ngắn hạn"
+        },
+        {
+          "key": "C",
+          "text": "Được xếp vào tài sản ngoại bảng"
+        },
+        {
+          "key": "D",
+          "text": "Được xếp sang nguồn vốn"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "30",
+      "number": "30",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khi doanh nghiệp phát hành trái phiếu để mua sắm máy móc thiết bị thì tài sản và nguồn vốn nào của doanh nghiệp thay đổi và thay đổi như thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tài sản, Nguồn vốn doanh nghiệp không đổi"
+        },
+        {
+          "key": "B",
+          "text": "Tài sản cố định tăng, Nợ dài hạn tăng"
+        },
+        {
+          "key": "C",
+          "text": "Tài sản ngắn hạn tăng, Nguồn Vốn chủ sở hữu tăng"
+        },
+        {
+          "key": "D",
+          "text": "Tài sản đầu tư tài chính tăng, Nguồn vốn chủ sở hữu tăng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "31",
+      "number": "31",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Của cải của một chủ thể kinh tế (Gia đình, công ty…) là phần chênh lệch giữa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thu nhập và Các nghĩa vụ trả nợ"
+        },
+        {
+          "key": "B",
+          "text": "Tổng Tài sản và Nợ phải trả"
+        },
+        {
+          "key": "C",
+          "text": "Nguồn lực và nhu cầu"
+        },
+        {
+          "key": "D",
+          "text": "Ngân quỹ và dòng tiền chi ra"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "32",
+      "number": "32",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Thước đo của cải (sự giàu có) của một chủ thể kinh tế được thể hiện:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quy mô Tài sản ròng"
+        },
+        {
+          "key": "B",
+          "text": "Doanh thu"
+        },
+        {
+          "key": "C",
+          "text": "Thu nhập"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "33",
+      "number": "33",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Đặc điểm nào KHÔNG đúng với hình thức thuê hoạt động sau khi kết thức thời gian thuê :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người đi thuê được thuê tiếp tài sản"
+        },
+        {
+          "key": "B",
+          "text": "Tài sản được trả lại cho người cho thuê"
+        },
+        {
+          "key": "C",
+          "text": "Chuyển giao quyền sở hữu tài sản cho người đi thuê"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 phương án trên"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "34",
+      "number": "34",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Nguyên nhân chủ yếu dẫn đến hao mòn vô hình của TSCĐ là :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời gian"
+        },
+        {
+          "key": "B",
+          "text": "Khí hậu, thời tiết không thuận lợi"
+        },
+        {
+          "key": "C",
+          "text": "Do sử dụng với cường độ quá mức"
+        },
+        {
+          "key": "D",
+          "text": "Do tiến bộ khoa học và công nghệ"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "35",
+      "number": "35",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Điểm bất lợi chủ yếu đối với doanh nghiệp khi sử dụng thuê tài chính là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phải tập trung một lượng vốn lớn trong khi doanh nghiệp đang gặp khó khăn về tài chính"
+        },
+        {
+          "key": "B",
+          "text": "Phải chịu chi phí cao hơn so với đi vay thông thường"
+        },
+        {
+          "key": "C",
+          "text": "Việc mở rộng sản xuất kinh doanh bị hạn chế"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "36",
+      "number": "36",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Vốn kinh doanh của doanh nghiệp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhằm giúp đạt tới mục tiêu sinh lời"
+        },
+        {
+          "key": "B",
+          "text": "Sử dụng cho mục đích tích lũy"
+        },
+        {
+          "key": "C",
+          "text": "Luôn thay đổi hình thái biểu hiện"
+        },
+        {
+          "key": "D",
+          "text": "Gồm a và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "37",
+      "number": "37",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Vốn kinh doanh của doanh nghiệp được biểu hiện dưới hình thái:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhà xưởng, máy móc, thiết bị, nguyên vật liệu dùng cho sản xuất, kinh doanh."
+        },
+        {
+          "key": "B",
+          "text": "Tài sản hữu hình"
+        },
+        {
+          "key": "C",
+          "text": "Tài sản vô hình"
+        },
+        {
+          "key": "D",
+          "text": "Biểu hiện bằng tiền của các tài sản mà doanh nghiệp đang sử dụng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "38",
+      "number": "38",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khoản mục nào dưới đây không thuộc danh mục tài sản của doanh nghiệp",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chứng khoán"
+        },
+        {
+          "key": "B",
+          "text": "Nợ phải trả nhà cung cấp (accounts payable)"
+        },
+        {
+          "key": "C",
+          "text": "Khoản phải thu (accounts receivable)"
+        },
+        {
+          "key": "D",
+          "text": "Nguyên vật liệu"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "39",
+      "number": "39",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Điều nào dưới đây có thể xảy ra khi giá trị tài sản thực của doanh nghiệp bị giảm xuống",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trị thị trường (market value) của doanh nghiệp bằng không"
+        },
+        {
+          "key": "B",
+          "text": "Giá trị thị trường (market value) lớn hơn giá trị kế toán trên sổ sách (book value)"
+        },
+        {
+          "key": "C",
+          "text": "Giá trị kế toán lớn hơn giá trị thị trường"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "40",
+      "number": "40",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khấu hao TSCĐ hợp lý có ý nghĩa kinh tế lớn đối với doanh nghiệp, bởi vì",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giúp doanh nghiệp bảo toàn vốn cố định"
+        },
+        {
+          "key": "B",
+          "text": "Tập trung vốn kịp thời đổi mới thiết bị công nghệ"
+        },
+        {
+          "key": "C",
+          "text": "Góp phần xác định đúng đắn chi phí và giá thành sản phẩm"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 phương án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "41",
+      "number": "41",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Sự khác biệt cơ bản giữa nguồn vốn Nợ phải trải và nguồn vốn Chủ sở hữu :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quyền bầu cử"
+        },
+        {
+          "key": "B",
+          "text": "Lãi vay được coi là chi phí, cổ tức không được coi là chi phí"
+        },
+        {
+          "key": "C",
+          "text": "Nợ không trả có thể dẫn doanh nghiệp tới nguy cơ phá sản, cổ tức không gặp nguy cơ này."
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 các đáp án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "42",
+      "number": "42",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Giá trị thị trường của vốn chủ sở hữu của doanh nghiệp bằng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị giá của cổ phiếu nhân với lượng cổ phiếu có trển thị trường"
+        },
+        {
+          "key": "B",
+          "text": "Tổng thị giá của trái phiếu và cổ phiếu"
+        },
+        {
+          "key": "C",
+          "text": "Mệnh giá của cổ phiếu nhân với lượng cổ phiếu có trên thị trường"
+        },
+        {
+          "key": "D",
+          "text": "Thị giá của cổ phiếu trừ đi lợi nhuận giữ lại"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "43",
+      "number": "43",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Sắp xếp theo trình tự ưu tiên nào sau đây thông thường là hợp lý hơn cả trong quyết định lựa chọn tìm nguồn huy động vốn của doanh nghiệp(với 1- Tạo vốn tự có; 2- Vay nợ ngân hàng; 3- Phát hành trái phiếu, trái phiếu có khả năng chuyển đổi; 4- Phát hành cổ phiếu):",
+      "options": [
+        {
+          "key": "A",
+          "text": "1-2-4-3"
+        },
+        {
+          "key": "B",
+          "text": "1-3-2-4"
+        },
+        {
+          "key": "C",
+          "text": "1-2-3-4"
+        },
+        {
+          "key": "D",
+          "text": "2-1-3-4"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "44",
+      "number": "44",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Nguồn vốn nào sau đây sẽ được doanh nghiệp ưu tiên sử dụng đầu tiên trong quá trình tài trợ cho các dự án đầu tư của bản thân doanh nghiệp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cổ phiếu thông thường."
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu chuyển đổi."
+        },
+        {
+          "key": "C",
+          "text": "Lợi nhuận để lại."
+        },
+        {
+          "key": "D",
+          "text": "Nợ vay ngân hàng."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "35-2",
+      "number": "35",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Mục đích chủ yếu của việc phát hành chứng khoán ra công chúng là :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để chứng tỏ công ty hoạt động có hiệu quả."
+        },
+        {
+          "key": "B",
+          "text": "Huy động vốn để mở rộng sản xuất kinh doanh và nâng cao năng lực sản suất."
+        },
+        {
+          "key": "C",
+          "text": "Tăng số lượng cổ đông của công ty."
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b."
+        },
+        {
+          "key": "E",
+          "text": "Không có đáp án nào đúng."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "File đánh số trùng: đây là câu 35 thứ 2 trong chương (nằm sau câu 44).",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "46",
+      "number": "46",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Khi công ty tuyên bố phá sản, cổ đông phổ thông được:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhận lại phần vốn đầu tư ban đầu."
+        },
+        {
+          "key": "B",
+          "text": "Không nhận được gì."
+        },
+        {
+          "key": "C",
+          "text": "Nhận được phần giá trị ghi trong sổ sách."
+        },
+        {
+          "key": "D",
+          "text": "Nhận phần còn lại (nếu có) sau khi công ty thanh toán các khoản nợ và các cổ đông ưu đãi."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "47",
+      "number": "47",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Việc phát hành cổ phiếu phổ thông có ưu điểm là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí phát hành thấp."
+        },
+        {
+          "key": "B",
+          "text": "Có thêm cổ đông mới."
+        },
+        {
+          "key": "C",
+          "text": "Không chịu áp lực trả lãi và vốn đúng hạn"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các phương án trên."
+        },
+        {
+          "key": "E",
+          "text": "Không có phương án nào đúng."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "48",
+      "number": "48",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Thặng dư vốn cổ phần trong bảng Cân Đối Kế Toán là do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có chệnh lệch giá giữa giá bán cổ phiếu khi phát hành với mệnh giá của nó."
+        },
+        {
+          "key": "B",
+          "text": "Là phần lợi nhuận giữ lại sau khi chi trả cổ tức cho cổ đông phổ thông."
+        },
+        {
+          "key": "C",
+          "text": "Không có phương án nào đúng."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "49",
+      "number": "49",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "single",
+      "question": "Chi phí vay nợ thấp hơn so với chi phí phát hành cổ phiếu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng"
+        },
+        {
+          "key": "B",
+          "text": "Sai"
+        },
+        {
+          "key": "C",
+          "text": "Chưa đủ cơ sở để đưa ra nhận định trên"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "50",
+      "number": "50",
+      "section": "II. Tài sản và nguồn vốn của doanh nghiệp",
+      "type": "true_false",
+      "question": "Trong cơ cấu vốn, tỷ trọng nợ càng cao thì thu nhập trên một cổ phiếu càng lớn",
+      "answer": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tài sản và nguồn vốn của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "51",
+      "number": "51",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Để lập quỹ dự phòng bắt buộc, doanh nghiệp phải lấy từ nguồn nào sau đây",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh thu"
+        },
+        {
+          "key": "B",
+          "text": "Vốn chủ sở hữu"
+        },
+        {
+          "key": "C",
+          "text": "Lợi nhuận ròng"
+        },
+        {
+          "key": "D",
+          "text": "Vốn pháp định"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "52",
+      "number": "52",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Giá thành sản phẩm chứa đựng chi phí nào sau đây",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí sản xuất"
+        },
+        {
+          "key": "B",
+          "text": "Chi phí quản lý doanh nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Chi phí bán hàng"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 chi phí trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "53",
+      "number": "53",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Sau khi bù đắp các chi phí, doanh nghiệp có thể sử dụng lợi nhuận để",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nộp thuế thu nhập doanh nghiệp cho Nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Trả lãi vay ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Trả cổ tức cho cổ đông"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "54",
+      "number": "54",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Ở Việt Nam, những thu nhập nào sau đây KHÔNG được sử dụng làm cơ sở tính thuế",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thu nhập do doanh nghiệp bán TSCĐ sau khi đã khấu hao hết"
+        },
+        {
+          "key": "B",
+          "text": "Thu nhập do doanh nghiệp sử dụng nguồn vốn tạm thời nhàn rỗi đầu tư trên thị trường tài chính"
+        },
+        {
+          "key": "C",
+          "text": "Thu nhập do doanh nghiệp đã bán hàng, nhưng thực tế chưa thu tiền về"
+        },
+        {
+          "key": "D",
+          "text": "Tiền do doanh nghiệp thu tiền bán hàng năm trước"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "55",
+      "number": "55",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Một cơ sở sản xuất bia có các tài liệu một quý như sau: tiền thuê nhà cửa: 8 triệu đồng, thuế TTĐB phải nộp mỗi quý (khoán) là 10 triệu đồng, các loại chi phí cố định khác: 12 triệu đồng. chi phí sản xuất ra một chai bia là 2.500 đồng, đơn giá bán một chai bia là 5.000 đồng, số lượng bia sản xuất trong quý là 20.000 chai. Vậy doanh thu hoà vốn là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 triệu đồng"
+        },
+        {
+          "key": "B",
+          "text": "60 triệu đồng"
+        },
+        {
+          "key": "C",
+          "text": "80 triệu đồng"
+        },
+        {
+          "key": "D",
+          "text": "30 triệu đồng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Định phí $F = 8 + 10 + 12 = 30$ triệu. Tỷ lệ lãi trên biến phí $= (5\\,000 - 2\\,500)/5\\,000 = 50\\%$. Doanh thu hoà vốn $= 30 / 50\\% = 60$ triệu đồng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "56",
+      "number": "56",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Khoản nào sau đây KHÔNG được coi là chi phí hợp lý được trừ khi tính thu nhập chịu thuế",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền bồi thường cho khách hàng do nhân viên doanh nghiệp chiếm dụng bỏ trốn"
+        },
+        {
+          "key": "B",
+          "text": "Khấu hao TSCĐ sau khi đã hết hạn khấu hao"
+        },
+        {
+          "key": "C",
+          "text": "Dự phòng giảm giá hàng tồn kho"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "57",
+      "number": "57",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Khoản nào sau đây được coi là chi phí kinh doanh trong năm của doanh nghiệp",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nộp thuế giá trị gia tăng"
+        },
+        {
+          "key": "B",
+          "text": "Chi phí nguyên vật liệu"
+        },
+        {
+          "key": "C",
+          "text": "Số tiền doanh nghiệp chi mua sắm tài sản cố định"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "b và c"
+        },
+        {
+          "key": "F",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "58",
+      "number": "58",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Phân tích báo cáo kết quả kinh doanh của doanh nghiệp dựa trên kết quả nghiên cứu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh thu, chi phí"
+        },
+        {
+          "key": "B",
+          "text": "Thu chi bằng tiền"
+        },
+        {
+          "key": "C",
+          "text": "Cả hai phương án trên"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "59",
+      "number": "59",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Doanh thu của doanh nghiệp bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toàn bộ tiền thu từ bán hàng"
+        },
+        {
+          "key": "B",
+          "text": "Toàn bộ tiền thu từ bán hàng và các khoản thu khác"
+        },
+        {
+          "key": "C",
+          "text": "Toàn bộ tiền thu từ bán hàng và cung cấp dịch vụ"
+        },
+        {
+          "key": "D",
+          "text": "Toàn bộ thu nhập từ hoạt động sản xuất kinh doanh trong một thời kỳ nhất định"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "60",
+      "number": "60",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Lợi nhuận là nguồn để:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trích lập quỹ khen thưởng, phúc lợi"
+        },
+        {
+          "key": "B",
+          "text": "Hình thành quỹ lương"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "61",
+      "number": "61",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Lợi nhuận là nguồn để :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trích lập quỹ dự phòng tài chính"
+        },
+        {
+          "key": "B",
+          "text": "Hình thành quỹ lương"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "62",
+      "number": "62",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Khoản nào sau đây không phải là chi phí tính đuợc bằng tiền:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phí bảo hiểm định kì"
+        },
+        {
+          "key": "B",
+          "text": "Trả lãi cho các khoản nợ"
+        },
+        {
+          "key": "C",
+          "text": "Sự trượt giá"
+        },
+        {
+          "key": "D",
+          "text": "Thuế phải nộp"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "63",
+      "number": "63",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Lợi nhuận giữ lại là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng tiền mặt doanh nghiệp đã tiết kiệm"
+        },
+        {
+          "key": "B",
+          "text": "Sự khác biệt giữa lợi nhuận ròng và cổ tức chi trả trong một năm"
+        },
+        {
+          "key": "C",
+          "text": "Sự khác biệt giữa thị giá và giá trị ghi sổ của cổ phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "64",
+      "number": "64",
+      "section": "III. Thu nhập và chi phí của doanh nghiệp",
+      "type": "single",
+      "question": "Vay nợ tác động đến hoạt động của doanh nghiệp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng mức độ biến động của EBIT"
+        },
+        {
+          "key": "B",
+          "text": "Giảm mức độ biến động của EBIT"
+        },
+        {
+          "key": "C",
+          "text": "Giảm mức độ biến động của lợi nhuận ròng"
+        },
+        {
+          "key": "D",
+          "text": "Tăng mức độ biến động của lợi nhuận ròng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu nhập và chi phí của doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "65",
+      "number": "65",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Để đánh giá khả năng thanh toán của doanh nghiệp, người ta đem so sánh giá trị của các tài sản có tính lỏng cao với",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nợ phải trả"
+        },
+        {
+          "key": "B",
+          "text": "Tổng nguồn vốn"
+        },
+        {
+          "key": "C",
+          "text": "Nợ ngắn hạn"
+        },
+        {
+          "key": "D",
+          "text": "Nguồn vốn dài hạn"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "66",
+      "number": "66",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Tỷ lệ nợ của doanh nghiệp được đo bằng cách nào là dễ so sánh nhất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nợ/ Tổng vốn"
+        },
+        {
+          "key": "B",
+          "text": "(Nợ/ Tổng vốn) x 100%"
+        },
+        {
+          "key": "C",
+          "text": "Nợ/ Vốn chủ sở hữu"
+        },
+        {
+          "key": "D",
+          "text": "(Nợ/ Tổng nguồn vốn) x 100%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "67",
+      "number": "67",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Khi tỷ số phản ánh khả năng thanh toán của doanh nghiệp có xu hướng giảm xuống qua các kì kinh doanh, điều đó thể hiện",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp đang có tình hình tài chính lành mạnh và tốt lên"
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp đang có tình hình tài chính ngày càng xấu đi"
+        },
+        {
+          "key": "C",
+          "text": "Giá trị tài sản ngắn hạn có tốc độ tăng chậm hơn nợ ngắn hạn"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "68",
+      "number": "68",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Căn cứ so sánh tốt nhất để đánh giá tình hình tài chính của doanh nghiệp là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ số kỳ trước của doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ tiêu kế hoạch của doanh nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ số bình quân của ngành"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        },
+        {
+          "key": "E",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "69",
+      "number": "69",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Xác định vòng quay vốn của một doanh nghiệp biết ROA = 8%, tỷ suất lợi nhuận ròng = 5%, tổng tài sản = 8 tỷ VNĐ",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.60"
+        },
+        {
+          "key": "B",
+          "text": "2.05"
+        },
+        {
+          "key": "C",
+          "text": "2.50"
+        },
+        {
+          "key": "D",
+          "text": "4.00"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "$ROA = \\text{Tỷ suất lợi nhuận ròng} \\times \\text{Vòng quay tài sản} \\Rightarrow$ vòng quay $= 8\\% / 5\\% = 1{,}6$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "70",
+      "number": "70",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Xác định vòng quay vốn của một doanh nghiệp biết ROA = 7%, tỷ suất lợi nhuận ròng = 3,5%, tổng tài sản = 8 tỷ VNĐ",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.60"
+        },
+        {
+          "key": "B",
+          "text": "2.00"
+        },
+        {
+          "key": "C",
+          "text": "2.50"
+        },
+        {
+          "key": "D",
+          "text": "4.00"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Vòng quay $= ROA / \\text{tỷ suất lợi nhuận ròng} = 7\\% / 3{,}5\\% = 2$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "71",
+      "number": "71",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Xác định vòng quay vốn của một doanh nghiệp biết ROA = 9%, tỷ suất lợi nhuận ròng = 3%, tổng tài sản = 8 tỷ VNĐ",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.60"
+        },
+        {
+          "key": "B",
+          "text": "2.05"
+        },
+        {
+          "key": "C",
+          "text": "2.50"
+        },
+        {
+          "key": "D",
+          "text": "3.00"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Vòng quay $= ROA / \\text{tỷ suất lợi nhuận ròng} = 9\\% / 3\\% = 3$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "72",
+      "number": "72",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Mọi yếu tố khác không đổi, khi doanh số bán hàng khách hàng nợ doanh nghiệp ngày càng tăng lên, chỉ tiêu nào sau đây thay đổi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kỳ thu tiền bình quân"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ số khả năng thanh toán hiện thời"
+        },
+        {
+          "key": "C",
+          "text": "Vòng quay hàng tồn kho"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "73",
+      "number": "73",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Để đánh giá hiệu quả kinh doanh, chỉ tiêu nào sau đây phản ánh đầy đủ nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận sau thuế"
+        },
+        {
+          "key": "B",
+          "text": "Lợi nhuận/Doanh thu"
+        },
+        {
+          "key": "C",
+          "text": "Doanh thu/Vốn đầu tư"
+        },
+        {
+          "key": "D",
+          "text": "Lợi nhuận/Vốn đầu tư"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "74",
+      "number": "74",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Chỉ tiêu đánh giá khả năng thanh toán của doanh nghiệp sử dụng mức độ tính lỏng cao nhất của tài sản:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khả năng thanh toán nhanh"
+        },
+        {
+          "key": "B",
+          "text": "Khả năng thanh toán bằng tiền"
+        },
+        {
+          "key": "C",
+          "text": "Khả năng thanh toán hiện thời"
+        },
+        {
+          "key": "D",
+          "text": "Không có phương án đúng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "75",
+      "number": "75",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "true_false",
+      "question": "Tính lỏng của tài sản là cơ sở để sắp xếp các chỉ tiêu khả năng thanh toán.",
+      "answer": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "76",
+      "number": "76",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Chỉ số nào là đặc trưng cho khả năng hoạt động của các doanh nghiệp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ nợ"
+        },
+        {
+          "key": "B",
+          "text": "Vòng quay tài sản"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ suất lợi nhuận"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "77",
+      "number": "77",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Vào ngày 31/12/20X4, công ty A dự báo doanh thu trong 3 tháng quý I năm 20X5 như sau (Đơn vị: triệu \\$): tháng 1: 60; tháng 2: 80; tháng 3: 100, trong đó 60% doanh thu theo tháng được khách hàng thanh toán ngay, 40% còn lại khách hàng sẽ thanh toán vào cuối tháng tiếp theo. Đến 31/3/20X5, số tiền thu được trong tháng 3 của công ty X sẽ là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "40 triệu \\$"
+        },
+        {
+          "key": "B",
+          "text": "92 triệu \\$"
+        },
+        {
+          "key": "C",
+          "text": "100 triệu \\$"
+        },
+        {
+          "key": "D",
+          "text": "60 triệu \\$"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tiền thu trong tháng 3 = 60% doanh thu tháng 3 + 40% doanh thu tháng 2 $= 60\\% \\times 100 + 40\\% \\times 80 = 60 + 32 = 92$ triệu \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "78",
+      "number": "78",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Linked Twist, Inc. có tỷ lệ lợi nhuận trên tổng tài sản là 8%, tổng giá trị tài sản là 300,000 và tỷ suất lợi nhuận biên ròng là 5%, doanh thu của công ty là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "\\$3,750,000"
+        },
+        {
+          "key": "B",
+          "text": "\\$480,000"
+        },
+        {
+          "key": "C",
+          "text": "\\$300,000"
+        },
+        {
+          "key": "D",
+          "text": "\\$1,500,000"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lợi nhuận ròng $= 8\\% \\times 300\\,000 = 24\\,000$; doanh thu $= 24\\,000 / 5\\% = 480\\,000$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "79",
+      "number": "79",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Hoạt động nào dưới đây không cải thiện khả năng thanh toán hiện thời?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vay ngắn hạn để mua tài sản cố định."
+        },
+        {
+          "key": "B",
+          "text": "Phát hành nợ dài hạn để mua công cụ sản xuất."
+        },
+        {
+          "key": "C",
+          "text": "Phát hành cổ phiếu phổ thông để trả nợ."
+        },
+        {
+          "key": "D",
+          "text": "Bán tài sản cố định để trả nợ khách hàng."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "80",
+      "number": "80",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Hành động nào dưới đây làm giảm tỷ lệ nợ trên tổng tài sản",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vay nợ thêm"
+        },
+        {
+          "key": "B",
+          "text": "Chuyển nợ ngắn hạn thành nợ dài hạn"
+        },
+        {
+          "key": "C",
+          "text": "Chuyển nợ dài hạn thành nợ ngắn hạn"
+        },
+        {
+          "key": "D",
+          "text": "Phát hành thêm cổ phiếu phổ thông"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "81",
+      "number": "81",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Việc so sánh chỉ số của doanh nghiệp theo một chỉ tiêu khác gì khi so với chỉ số của ngành",
+      "options": [
+        {
+          "key": "A",
+          "text": "So sánh theo chỉ tiêu có thể thay đổi theo từng năm, so sánh với ngành thì không"
+        },
+        {
+          "key": "B",
+          "text": "So sánh với ngành có thể thay đổi theo từng năm, chỉ tiêu thì không"
+        },
+        {
+          "key": "C",
+          "text": "So sánh với ngành phản ánh tính tương quan, so sánh với chỉ tiêu thì không"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "82",
+      "number": "82",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Nhóm chỉ số nào thể hiện mức độ phụ thuộc của công ty vào vay nợ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các chỉ số thanh khoản."
+        },
+        {
+          "key": "B",
+          "text": "Các chỉ số nợ."
+        },
+        {
+          "key": "C",
+          "text": "Các chỉ số sinh lợi của vốn vay."
+        },
+        {
+          "key": "D",
+          "text": "Các chỉ số sinh lợi."
+        },
+        {
+          "key": "E",
+          "text": "Các chỉ số hoạt động."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "83",
+      "number": "83",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Doanh thu của công ty là 250 triệu USD, tổng tài sản của công ty là 120 triệu USD, tỷ suất lợi nhuận của công ty là 8%, lợi nhuận của công ty là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "20 triệu USD"
+        },
+        {
+          "key": "B",
+          "text": "9,6 triệu USD"
+        },
+        {
+          "key": "C",
+          "text": "13 triệu USD"
+        },
+        {
+          "key": "D",
+          "text": "8 triệu USD"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lợi nhuận $=$ doanh thu $\\times$ tỷ suất lợi nhuận $= 250 \\times 8\\% = 20$ triệu USD.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "84",
+      "number": "84",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Công ty có vòng quay tài sản lưu động là 2,5; giá trị tài sản cố định là 120 triệu USD; tổng nguồn vốn của công ty là 160 triệu; doanh thu của công ty là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "400 triệu USD"
+        },
+        {
+          "key": "B",
+          "text": "300 triệu USD"
+        },
+        {
+          "key": "C",
+          "text": "250 triệu USD"
+        },
+        {
+          "key": "D",
+          "text": "100 triệu USD"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tài sản lưu động $= 160 - 120 = 40$ triệu; doanh thu $= 2{,}5 \\times 40 = 100$ triệu USD.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "85",
+      "number": "85",
+      "section": "IV. Phân tích tài chính doanh nghiệp",
+      "type": "single",
+      "question": "Công ty A có lợi nhuận ròng là 120 triệu, thuế thu nhập doanh nghiệp là 40%, chi phí lãi của công ty là 30 triệu USD. Xác định lợi nhuận trước lãi và thuế (EBIT) của doanh nghiệp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "170 triệu USD"
+        },
+        {
+          "key": "B",
+          "text": "200 triệu USD"
+        },
+        {
+          "key": "C",
+          "text": "230 triệu USD"
+        },
+        {
+          "key": "D",
+          "text": "250 triệu USD"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lợi nhuận trước thuế $= 120 / (1 - 40\\%) = 200$ triệu; $EBIT = 200 + 30 = 230$ triệu USD.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân tích tài chính doanh nghiệp"
+      ],
+      "difficulty": "medium"
+    }
+  ]
+}

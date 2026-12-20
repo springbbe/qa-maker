@@ -1,0 +1,3845 @@
+{
+  "format": "qa-maker",
+  "version": 1,
+  "title": "Chương II. Lãi suất và giá trị thời gian tiền tệ",
+  "subject": "Tài chính tiền tệ",
+  "description": "Chương II. Lãi suất và giá trị thời gian tiền tệ trong file “AAA Class – Đề trắc nghiệm Tài chính Tiền tệ” (Tiền tệ ngân hàng – ĐH Ngoại thương, studocu). 110 câu trắc nghiệm; đáp án theo chữ đỏ đánh dấu trong file, số câu giữ nguyên như trong file để dễ đối chiếu.",
+  "language": "vi",
+  "passages": [],
+  "questions": [
+    {
+      "id": "1",
+      "number": "1",
+      "section": "I. Tổng quan về lãi suất",
+      "type": "single",
+      "question": "Lãi suất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phản ánh chi phí của việc vay vốn"
+        },
+        {
+          "key": "B",
+          "text": "Phản ánh mức sinh lời từ đồng vốn cho vay"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "2",
+      "number": "2",
+      "section": "I. Tổng quan về lãi suất",
+      "type": "single",
+      "question": "Đối với người đi vay lãi suất được coi là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một phần chi phí vốn vay"
+        },
+        {
+          "key": "B",
+          "text": "Yêu cầu tối thiểu về lợi ích của khoản vay"
+        },
+        {
+          "key": "C",
+          "text": "Sự đền bù đối với việc hy sinh quyền sử dụng tiền"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "3",
+      "number": "3",
+      "section": "I. Tổng quan về lãi suất",
+      "type": "single",
+      "question": "Trong trường hợp nào lãi suất ngoại tệ cao hơn lãi suất nội tệ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đồng nội tệ dự tính sẽ lên giá so với ngoại tệ"
+        },
+        {
+          "key": "B",
+          "text": "Đồng ngoại tệ dự tính sẽ tăng giá so với nội tệ"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b đều sai"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "4",
+      "number": "4",
+      "section": "I. Tổng quan về lãi suất",
+      "type": "single",
+      "question": "Lãi suất thị trường tăng thể hiện",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cung vốn vay đang tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Cầu vốn vay đang tăng lên"
+        },
+        {
+          "key": "C",
+          "text": "Sự can thiệp của Nhà nước vào thị trường đang rõ rệt hơn"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "5",
+      "number": "5",
+      "section": "I. Tổng quan về lãi suất",
+      "type": "single",
+      "question": "Khi nền kinh tế đang tăng trưởng, lãi suất thị trường có thể",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cao hơn do nhu cầu đầu tư cao hơn"
+        },
+        {
+          "key": "B",
+          "text": "Thấp hơn do nhu cầu vay vốn thấp hơn"
+        },
+        {
+          "key": "C",
+          "text": "Cao hơn do nhu cầu gửi tiết kiệm giảm xuống"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "6",
+      "number": "6",
+      "section": "I. Tổng quan về lãi suất",
+      "type": "single",
+      "question": "Khi nền kinh tế đang suy thoái, lãi suất thị trường có thể",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cao hơn do nhu cầu vay vốn cao hơn"
+        },
+        {
+          "key": "B",
+          "text": "Thấp hơn do nhu cầu vay vốn để đầu tư thấp hơn"
+        },
+        {
+          "key": "C",
+          "text": "Cao hơn do nhu cầu gửi tiết kiệm giảm xuống"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "7",
+      "number": "7",
+      "section": "I. Tổng quan về lãi suất",
+      "type": "single",
+      "question": "Trong trường hợp nào lãi suất tiền gửi VND cao hơn lãi suất tiền gửi USD",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ giá VND/USD dự tính tăng trong thời gian tới"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ giá VND/USD dự tính giảm trong thời gian tới"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b đều sai"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "8",
+      "number": "8",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Lãi suất tái chiết khấu phải đảm bảo:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thấp hơn lãi suất chiết khấu"
+        },
+        {
+          "key": "B",
+          "text": "cao hơn lãi suất chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b đều sai"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "9",
+      "number": "9",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Lãi suất tiền gửi tiết kiệm kỳ hạn 3 tháng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sẽ cố định trong suốt kỳ hạn đó"
+        },
+        {
+          "key": "B",
+          "text": "Sẽ thay đổi tuỳ theo lãi suất trên thị trường"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b đều sai"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "10",
+      "number": "10",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Khi dự kiến lạm phát sẽ tăng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất thực có thể sẽ giảm đi"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất danh nghĩa có thể sẽ tăng lên"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất danh nghĩa có thể sẽ giảm đi"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "11",
+      "number": "11",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Loại lãi suất nào được sử dụng trong trường hợp trả lãi trước:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất của khoản cho vay chiết khấu"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất của khoản cho vay ứng trước"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "12",
+      "number": "12",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Loại lãi suất nào áp dụng phương pháp trả lãi trước:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất bao thanh toán"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "13",
+      "number": "13",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Nhà nước phát hành trái phiếu kho bạc thời hạn 5 năm, trả lãi hàng năm, đó là lãi suất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đơn và danh nghĩa"
+        },
+        {
+          "key": "B",
+          "text": "Đơn và thực"
+        },
+        {
+          "key": "C",
+          "text": "Ghép và danh nghĩa"
+        },
+        {
+          "key": "D",
+          "text": "Ghép và thực"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "14",
+      "number": "14",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Lãi suất thực có nghĩa là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất ghi trên các hợp đồng vay vốn"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất chiết khấu hay tái chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất danh nghĩa sau khi đã loại bỏ tỷ lệ lạm phát"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất trên thị trường liên ngân hàng như LIBOR, SIBOR…"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "15",
+      "number": "15",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Trong nền kinh tế thị trường, giả định các yếu tố khác không thay đổi, khi lạm phát được dự đoán sẽ tăng lên thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất danh nghĩa sẽ tăng"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất danh nghĩa sẽ giảm"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất thực sẽ tăng"
+        },
+        {
+          "key": "D",
+          "text": "Không có cơ sở để xác định"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "16",
+      "number": "16",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Lãi suất thực có nghĩa là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất ghi trên các hợp đồng vay vốn"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất chiết khấu hay tái chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất danh nghĩa sau khi đã loại bỏ tỷ lệ lạm phát"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất trên thị trường liên ngân hàng như LIBOR, SIBOR…"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "17",
+      "number": "17",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Trong tín dụng Nhà nước, Nhà nước xuất hiện với tư cách",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người môi giới"
+        },
+        {
+          "key": "B",
+          "text": "Người đi vay"
+        },
+        {
+          "key": "C",
+          "text": "Người cho vay"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        },
+        {
+          "key": "E",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "18",
+      "number": "18",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Khi có lạm phát xảy ra :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người cho vay được lợi do lãi suất thực tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Người cho vay được lợi do lãi suất thực giảm xuống"
+        },
+        {
+          "key": "C",
+          "text": "Người đi vay được lợi do lãi suất thực tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Người đi vay được lợi do lãi suất thực giảm xuống"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "19",
+      "number": "19",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Lãi suất thực là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất ghi trên các hợp đồng kinh tế"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất danh nghĩa sau khi đã loại bỏ tỷ lệ lạm phát"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất chiết khấu hoặc lãi suất tái chiết khấu"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "20",
+      "number": "20",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Giả định các yếu tố khác không thay đổi, khi lạm phát được dự đoán sẽ tăng lên thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất danh nghĩa sẽ tăng"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất danh nghĩa sẽ giảm"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất thực sẽ tăng"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất thực sẽ giảm"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "21",
+      "number": "21",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "So với lãi suất cho vay, lãi suất huy động vốn của các ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luôn lớn hơn"
+        },
+        {
+          "key": "B",
+          "text": "Luôn nhỏ hơn"
+        },
+        {
+          "key": "C",
+          "text": "Lớn hơn hoặc bằng"
+        },
+        {
+          "key": "D",
+          "text": "Nhỏ hơn hoặc bằng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "22",
+      "number": "22",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Đâu là mối quan hệ giữa lãi suất danh nghĩa và lãi suất thực tế",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất thực tế = Lãi suất danh nghĩa + tỷ lệ lạm phát dự tính"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất danh nghĩa = Lãi suất thực tế + tỷ lệ dạm phát dự tính"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ lạm phát thực tế = Lãi suất danh nghĩa + lãi suất thực tế"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất danh nghĩa = Lãi suất thực tế - Tỷ lệ lạm phát dự tính"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "23",
+      "number": "23",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Lãi suất thực thường nhỏ hơn lãi suất danh nghĩa vì có yếu tố :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lạm phát."
+        },
+        {
+          "key": "B",
+          "text": "Khấu hao."
+        },
+        {
+          "key": "C",
+          "text": "Thâm hụt cán cân vãng lai."
+        },
+        {
+          "key": "D",
+          "text": "Gồm a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "24",
+      "number": "24",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Trong điều kiện nào sau đây việc đi vay là có lợi nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất là 20% và lạm phát dự kiến là 15%"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất là 12% và lạm phát dự kiến là 10%"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất là 10% và lạm phát dự kiến là 5%"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất là 4% và lạm phát dự kiến là 1%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "25",
+      "number": "25",
+      "section": "II. Phân loại lãi suất",
+      "type": "single",
+      "question": "Lãi suất danh nghĩa tăng lên có thể do",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lạm phát dự kiến đã tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất thực đã tăng lên"
+        },
+        {
+          "key": "C",
+          "text": "Đáp án a và b"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "26",
+      "number": "26",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Bạn gửi vào ngân hàng một triệu đồng với lãi suất 10%/năm ghép lãi hàng năm, tổng số tiền gốc và lãi bạn nhận được sau 3 năm sẽ là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.300.000 đ"
+        },
+        {
+          "key": "B",
+          "text": "1.331.000đ"
+        },
+        {
+          "key": "C",
+          "text": "1.302.000đ"
+        },
+        {
+          "key": "D",
+          "text": "1.210.000đ"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "$FV = 1\\,000\\,000 \\times (1+10\\%)^3 = 1\\,331\\,000$ đ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "27",
+      "number": "27",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Cho vay 10 triệu đồng trong 1 năm, ghép lãi nửa năm. Vốn và lãi trả cuối kỳ. Lãi suất là 8%/năm. Tổng số tiền nhận được sau 1 năm sẽ là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10.817.000 đồng"
+        },
+        {
+          "key": "B",
+          "text": "10.816.000 đồng"
+        },
+        {
+          "key": "C",
+          "text": "10.815.000 đồng"
+        },
+        {
+          "key": "D",
+          "text": "10.814.000 đong"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Ghép lãi nửa năm: lãi suất mỗi kỳ $8\\%/2 = 4\\%$, 2 kỳ. $FV = 10 \\times 1{,}04^2 = 10{,}816$ triệu đồng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "29",
+      "number": "29",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Khi bạn dự đoán lãi suất có xu hướng tăng lên trong tương lai, nếu bạn có 10 triệu đồng, hình thức đầu tư sinh lời nào sau đây bạn chọn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mua tín phiếu kho bạc thời hạn 6 tháng với lãi suất 8,1%/năm"
+        },
+        {
+          "key": "B",
+          "text": "Mua trái phiếu chính phủ thời hạn 2 năm với lãi suất 8,3%/năm"
+        },
+        {
+          "key": "C",
+          "text": "Gửi tiền tiết kiệm thời hạn 2 năm với lãi suất 8,35%/ năm"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Khi dự đoán lãi suất sẽ tăng, nên đầu tư kỳ hạn ngắn để sớm thu hồi vốn và tái đầu tư với lãi suất cao hơn → chọn tín phiếu 6 tháng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "30",
+      "number": "30",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Hình thức đầu tư nào có mức sinh lời cao hơn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mua kỳ phiếu ngân hàng kỳ hạn 12 tháng, lãi suất 0,7%/tháng, thanh toán cả gốc và lãi một lần vào cuối kỳ, nửa năm ghép lãi một lần."
+        },
+        {
+          "key": "B",
+          "text": "Gửi tiết kiệm ngân hàng kỳ hạn 1 năm với lãi suất 8,5%/năm, vốn và lãi trả cuối kỳ"
+        },
+        {
+          "key": "C",
+          "text": "Không xác định được"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Kỳ phiếu: mỗi nửa năm lãi $0{,}7\\% \\times 6 = 4{,}2\\%$, ghép 2 lần: $(1{,}042)^2 - 1 \\approx 8{,}58\\% > 8{,}5\\%$ → phương án a sinh lời cao hơn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "31",
+      "number": "31",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Gửi tiết kiệm 1.000.000đ kỳ hạn 6 tháng (lãi trả cuối kỳ) với lãi suất 0,8%/tháng. Sẽ thu được:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.048.970đ sau 6 tháng"
+        },
+        {
+          "key": "B",
+          "text": "1.100.338đ sau 1 năm"
+        },
+        {
+          "key": "C",
+          "text": "1.098.304đ sau 1 năm"
+        },
+        {
+          "key": "D",
+          "text": "Cả a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "Theo đáp án của file (ghép lãi hàng tháng): $1\\,000\\,000 \\times 1{,}008^6 \\approx 1\\,048\\,970$ đ.",
+      "answerSource": "document",
+      "note": "Nếu tính lãi đơn (lãi trả cuối kỳ, không ghép) thì sau 6 tháng chỉ nhận 1.048.000đ; đáp án của file ngầm hiểu ghép lãi hàng tháng.",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "32",
+      "number": "32",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Bạn vay 10.000 USD để mua xe trong 3 năm với lãi suất 6%/năm. Theo hợp đồng vay, bạn phải trả làm ba lần bằng nhau (cả gốc lẫn lãi) vào cuối mỗi năm trong ba năm. Vậy, mỗi năm bạn phải trả:",
+      "options": [
+        {
+          "key": "A",
+          "text": "3.933 USD"
+        },
+        {
+          "key": "B",
+          "text": "2.763 USD"
+        },
+        {
+          "key": "C",
+          "text": "3.741 USD"
+        },
+        {
+          "key": "D",
+          "text": "3.970 USD"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Niên kim cuối kỳ: $A = \\dfrac{PV \\cdot r}{1-(1+r)^{-n}} = \\dfrac{10\\,000 \\times 0{,}06}{1 - 1{,}06^{-3}} \\approx 3\\,741$ USD.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "33",
+      "number": "33",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Dự án A có lãi suất hoàn vốn (YTM) cao hơn dự án B, thông thường khi đó:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự án A có lợi hơn"
+        },
+        {
+          "key": "B",
+          "text": "Dự án B có lợi hơn"
+        },
+        {
+          "key": "C",
+          "text": "Không có kết luận gì"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "34",
+      "number": "34",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Nếu lãi suất chiết khấu là 5%/ năm, xác định giá trị của một cổ phiếu được trả cổ tức cố định vĩnh viễn là \\$100.",
+      "options": [
+        {
+          "key": "A",
+          "text": "\\$20,000"
+        },
+        {
+          "key": "B",
+          "text": "\\$300"
+        },
+        {
+          "key": "C",
+          "text": "\\$2 000"
+        },
+        {
+          "key": "D",
+          "text": "\\$ 200"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Cổ phiếu trả cổ tức cố định vĩnh viễn: $P = \\dfrac{D}{r} = \\dfrac{100}{5\\%} = 2\\,000$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "35",
+      "number": "35",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Nếu lãi suất chiết khấu là 10%/ năm, xác định giá trị của một cổ phiếu được trả cổ tức cố định vĩnh viễn là \\$100.",
+      "options": [
+        {
+          "key": "A",
+          "text": "\\$100"
+        },
+        {
+          "key": "B",
+          "text": "\\$ 10 000"
+        },
+        {
+          "key": "C",
+          "text": "\\$ 1000"
+        },
+        {
+          "key": "D",
+          "text": "\\$ 2 000"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "$P = \\dfrac{D}{r} = \\dfrac{100}{10\\%} = 1\\,000$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "36",
+      "number": "36",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Nếu lãi suất chiết khấu là 20%/ năm, xác định giá trị của một cổ phiếu được trả cổ tức cố định vĩnh viễn là \\$100.",
+      "options": [
+        {
+          "key": "A",
+          "text": "\\$50"
+        },
+        {
+          "key": "B",
+          "text": "\\$100"
+        },
+        {
+          "key": "C",
+          "text": "\\$500"
+        },
+        {
+          "key": "D",
+          "text": "\\$1000"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "$P = \\dfrac{D}{r} = \\dfrac{100}{20\\%} = 500$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "37",
+      "number": "37",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Một tín phiếu kho bạc kì hạn một năm mệnh giá \\$100 đang được bán với mức lợi tức 15%/ năm. Thị giá của trái phiếu này là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "\\$90.00"
+        },
+        {
+          "key": "B",
+          "text": "\\$86.96"
+        },
+        {
+          "key": "C",
+          "text": "\\$85.00"
+        },
+        {
+          "key": "D",
+          "text": "\\$80.00"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "$P = \\dfrac{100}{1 + 15\\%} \\approx 86{,}96$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "38",
+      "number": "38",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Bạn phải gửi 1 số tiền vào NH là bao nhiêu nếu sau 7 năm nữa bạn sẽ nhận được 50000\\$ (cho biết lãi suất NH là 10%/1năm).",
+      "options": [
+        {
+          "key": "A",
+          "text": "25 000,00"
+        },
+        {
+          "key": "B",
+          "text": "25 659,91"
+        },
+        {
+          "key": "C",
+          "text": "28 223,70"
+        },
+        {
+          "key": "D",
+          "text": "29 411,76"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "$PV = \\dfrac{50\\,000}{(1+10\\%)^7} \\approx 25\\,658$ \\$ (gần nhất với phương án b).",
+      "answerSource": "document",
+      "note": "Tính chính xác được khoảng 25 657,9; phương án b (25 659,91) là gần nhất (sai số làm tròn).",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "39",
+      "number": "39",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Một trái phiếu có mệnh giá 100 triệu, kỳ hạn 5 năm, tỷ suất coupon là 8%. Các trái phiếu tương tự đang được bán với mức lợi tức là 15%. Thị giá của trái phiếu này là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 triệu"
+        },
+        {
+          "key": "B",
+          "text": "76,54 triệu"
+        },
+        {
+          "key": "C",
+          "text": "80,01 triệu"
+        },
+        {
+          "key": "D",
+          "text": "84,02 triệu"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Coupon $C = 8\\% \\times 100 = 8$ triệu, $n = 5$, $L = 15\\%$. Thị giá (triệu):\n$$P = C \\cdot \\frac{1-(1+L)^{-n}}{L} + \\frac{MG}{(1+L)^n} = 8 \\times 3{,}3522 + \\frac{100}{1{,}15^5} \\approx 26{,}82 + 49{,}72 = 76{,}54$$",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "40",
+      "number": "40",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Bạn sẽ tích lũy được bao nhiêu trong vòng 3 năm nếu bạn gửi ngân hàng với số vốn ban đầu là 10 triệu đồng, lãi suất ngân hàng 18%/năm, tính lãi theo quý?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10.107.690 VND"
+        },
+        {
+          "key": "B",
+          "text": "13.310.000 VND"
+        },
+        {
+          "key": "C",
+          "text": "134.490.000 VND"
+        },
+        {
+          "key": "D",
+          "text": "16.959.000 VND"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi theo quý: $r = 18\\%/4 = 4{,}5\\%$, $n = 3 \\times 4 = 12$ kỳ. $FV = 10 \\times 1{,}045^{12} \\approx 16{,}959$ triệu đồng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "41",
+      "number": "41",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Bạn sẽ tích lũy được bao nhiêu tiền lương hưu nếu bạn tiết kiệm hàng năm là 2,000 USD, bắt đầu sau 1 năm tính từ ngày hôm nay, và tài khoản này sinh ra 10% lãi kép hàng năm trong vòng 10 năm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "37,200.00 USD"
+        },
+        {
+          "key": "B",
+          "text": "47,761.86 USD"
+        },
+        {
+          "key": "C",
+          "text": "31,874.85 USD"
+        },
+        {
+          "key": "D",
+          "text": "32,453.01 USD"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Niên kim cuối kỳ: $FV = A \\cdot \\dfrac{(1+r)^n - 1}{r} = 2\\,000 \\times \\dfrac{1{,}1^{10} - 1}{0{,}1} \\approx 31\\,874{,}85$ USD.\n(Nếu gửi đầu kỳ thì nhân thêm $(1+r)$.)",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "42",
+      "number": "42",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Bạn sẽ kiếm được bao nhiêu tiền lãi vào cuối năm thứ ba với khoản tiết kiệm 1000 USD và với mức lãi suất ghép hàng năm là 7%?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1,225.04 USD"
+        },
+        {
+          "key": "B",
+          "text": "1227.05 USD"
+        },
+        {
+          "key": "C",
+          "text": "1280.14 USD"
+        },
+        {
+          "key": "D",
+          "text": "1105.62 USD"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "$FV = 1\\,000 \\times 1{,}07^3 \\approx 1\\,225{,}04$ USD.",
+      "answerSource": "document",
+      "note": "Đề hỏi \"tiền lãi\" nhưng đáp án của file (1.225,04 USD) là tổng gốc + lãi; riêng tiền lãi là 225,04 USD.",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "43",
+      "number": "43",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Bạn phải chờ bao lâu (cho tới năm gần nhất) cho một khoản đầu tư ban đầu là 1000 USD để tăng gấp 2 lần giá trị của nó nếu khoản đầu tư này sinh lãi ghép là 8% một năm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "9 năm"
+        },
+        {
+          "key": "B",
+          "text": "10 năm"
+        },
+        {
+          "key": "C",
+          "text": "8 năm"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Cần $1{,}08^n \\ge 2$: $1{,}08^9 \\approx 1{,}999$ → khoảng 9 năm (quy tắc 72: $72/8 = 9$).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "44",
+      "number": "44",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Một tài khoản thẻ tín dụng có mức lãi suất 1,25% / tháng sẽ tạo ra tỷ lệ lãi suất kép (Equivalent annually compounded rate - EAR) hàng năm là …… và một APR (Tỷ lệ phần trăm hàng năm – Annual Percentage Rate) là …..",
+      "options": [
+        {
+          "key": "A",
+          "text": "16.0755%; 15.00%"
+        },
+        {
+          "key": "B",
+          "text": "14.55%; 16.08%"
+        },
+        {
+          "key": "C",
+          "text": "12.68%; 15.00%"
+        },
+        {
+          "key": "D",
+          "text": "15.00%; 14.55%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "$APR = 1{,}25\\% \\times 12 = 15\\%$; $EAR = (1 + 1{,}25\\%)^{12} - 1 \\approx 16{,}0755\\%$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "45",
+      "number": "45",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Nếu bạn cho một người mượn số tiền ban đầu là 1000 USD và người ấy hứa sẽ trả bạn 1900 USD sau 9 năm tính từ bây giờ thì lãi suất hoàn vốn mà bạn nhận được sẽ là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "5.26%"
+        },
+        {
+          "key": "B",
+          "text": "7.39%"
+        },
+        {
+          "key": "C",
+          "text": "9.00%"
+        },
+        {
+          "key": "D",
+          "text": "10.00%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "$1\\,000 \\times (1+r)^9 = 1\\,900 \\Rightarrow r = 1{,}9^{1/9} - 1 \\approx 7{,}39\\%$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "46",
+      "number": "46",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Bạn sẽ phải trả bao nhiêu cho một trái phiếu 1,000 USD với tỷ suất coupon là 10% chi trả hàng năm và kỳ hạn thanh toán là 5 năm. Giả sử mức lợi tức thị trường yêu cầu là 12%?",
+      "options": [
+        {
+          "key": "A",
+          "text": "927.90 USD"
+        },
+        {
+          "key": "B",
+          "text": "981.40 USD"
+        },
+        {
+          "key": "C",
+          "text": "1,000.00 USD"
+        },
+        {
+          "key": "D",
+          "text": "1,075.82 USD"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "$P = 100 \\times \\dfrac{1 - 1{,}12^{-5}}{0{,}12} + \\dfrac{1\\,000}{1{,}12^5} \\approx 360{,}48 + 567{,}43 = 927{,}90$ USD.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "47",
+      "number": "47",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "true_false",
+      "question": "Giá trị hiện tại ròng (NPV) là giá trị hiện tại của các dòng tiền thu được trừ đi vốn đầu tư ban đầu?",
+      "answer": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "48",
+      "number": "48",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Nhận định nào sau đây ĐÚNG với một kế hoạch triển khai dự án đầu tư có NPV dương?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất hoàn vốn nội bộ (IRR – Internal Rate of Return) thấp hơn chi phí vốn."
+        },
+        {
+          "key": "B",
+          "text": "Chấp nhận kế hoạch để triển khai dự án"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất chiết khấu vượt quá chi phí vốn."
+        },
+        {
+          "key": "D",
+          "text": "Dòng tiền thu về bằng số vốn bỏ ra."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "49",
+      "number": "49",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Nguyên tắc quyết định giá trị hiện tại thuần (NPV) là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chấp nhận các dự án với dòng tiền mặt vượt quá chi phí ban đầu."
+        },
+        {
+          "key": "B",
+          "text": "Loại bỏ các dự án với tỷ suất lợi nhuận vượt quá chi phí cơ hội."
+        },
+        {
+          "key": "C",
+          "text": "Chấp nhận các dự án có giá trị hiện tại ròng dương (positive NPV)."
+        },
+        {
+          "key": "D",
+          "text": "Bác bỏ những dự án kéo dài hơn 10 năm."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "50",
+      "number": "50",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "So với lãi suất, tỷ suất lợi tức :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luôn lớn hơn"
+        },
+        {
+          "key": "B",
+          "text": "Luôn nhỏ hơn"
+        },
+        {
+          "key": "C",
+          "text": "Lớn hơn nếu có lãi vốn"
+        },
+        {
+          "key": "D",
+          "text": "Nhỏ hơn nếu có lãi vốn"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "51",
+      "number": "51",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Tỷ suất chiết khấu tăng lên sẽ làm cho :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trị hiện tại tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Giá trị hiện tại giảm xuống"
+        },
+        {
+          "key": "C",
+          "text": "Việc tính toán giá trị hiện tại đơn giản hơn"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "52",
+      "number": "52",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Tỷ suất chiết khấu giảm xuống sẽ làm cho :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trị hiện tại tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Giá trị hiện tại giảm xuống"
+        },
+        {
+          "key": "C",
+          "text": "Việc tính toán giá trị hiện tại đơn giản hơn"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "53",
+      "number": "53",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Một dự án có NPV dương :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sẽ được nhà đầu tư chấp nhận"
+        },
+        {
+          "key": "B",
+          "text": "Sẽ không được nhà đầu tư chấp nhận"
+        },
+        {
+          "key": "C",
+          "text": "Là một dự án hoà vốn"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "54",
+      "number": "54",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Một dự án có NPV cao hơn so với dự án còn lại :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sẽ được nhà đầu tư chấp nhận"
+        },
+        {
+          "key": "B",
+          "text": "Sẽ không được nhà đầu tư chấp nhận"
+        },
+        {
+          "key": "C",
+          "text": "Là một dự án có tính sinh lợi"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "55",
+      "number": "55",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Tỷ suất hoàn vốn nội bộ (IRR) :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm cho dự án có tính sinh lợi"
+        },
+        {
+          "key": "B",
+          "text": "Làm cho NPV của dự án là bằng không"
+        },
+        {
+          "key": "C",
+          "text": "Làm cho dự án không có tính sinh lợi"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "56",
+      "number": "56",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Nhà đầu tư sẽ mong muốn tỷ suất hoàn vốn nội bộ (IRR) :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Càng thấp càng tốt"
+        },
+        {
+          "key": "B",
+          "text": "Càng cao càng tốt"
+        },
+        {
+          "key": "C",
+          "text": "Không quá thấp"
+        },
+        {
+          "key": "D",
+          "text": "Không quá cao"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "57",
+      "number": "57",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Giá trị hiện tại của một loạt các dòng tiền :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trung bình trọng số của các giá trị hiện tại của từng dòng tiền riêng lẻ"
+        },
+        {
+          "key": "B",
+          "text": "Tổng giá trị hiện tại của từng dòng tiền riêng lẻ"
+        },
+        {
+          "key": "C",
+          "text": "Luôn lớn hơn giá trị hiện tại của khoản đầu tư"
+        },
+        {
+          "key": "D",
+          "text": "Trung bình giá trị chiết khấu của từng dòng tiền riêng lẻ"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "58",
+      "number": "58",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Đối với một khoản đầu tư nhất định, nhận định nào sau đây ĐÚNG :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không xét tới lãi suất, tăng tần số ghép lãi sẽ làm giảm giá trị tương lai"
+        },
+        {
+          "key": "B",
+          "text": "Không xét tới lãi suất, tăng tần số ghép lãi sẽ làm tăng giá trị tương lai"
+        },
+        {
+          "key": "C",
+          "text": "Khi lãi suất cao, tăng tần số ghép lãi sẽ làm giảm giá trị tương lai"
+        },
+        {
+          "key": "D",
+          "text": "Khi và chỉ khi lãi suất cao, tăng tần số ghép lãi sẽ làm tăng giá trị tương lai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "59",
+      "number": "59",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Công ty A phát hành trái phiếu zero - coupon mệnh giá 1000\\$. Thị giá của trái phiếu là bao nhiêu nếu tỷ lệ chiết khấu là 4% và kỳ hạn trái phiếu là 4 năm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "\\$ 925.60"
+        },
+        {
+          "key": "B",
+          "text": "\\$ 854.80"
+        },
+        {
+          "key": "C",
+          "text": "\\$ 1000"
+        },
+        {
+          "key": "D",
+          "text": "\\$ 835.9"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Trái phiếu zero-coupon: $P = \\dfrac{1\\,000}{1{,}04^4} \\approx 854{,}80$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "60",
+      "number": "60",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Thị giá của trái phiếu kỳ hạn………… sẽ dao dộng …………. so với trái phiếu kỳ hạn ……… khi lãi suất thay đổi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngắn hơn, ít hơn, dài hơn"
+        },
+        {
+          "key": "B",
+          "text": "Ngắn hơn, nhiếu hơn, dài hơn"
+        },
+        {
+          "key": "C",
+          "text": "Dài hơn, ít hơn, ngắn hơn"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "61",
+      "number": "61",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Một cổ phiếu được trả cổ tức 10 \\$ trong năm đầu tiên và 11\\$ trong năm thứ hai. Cổ phiếu sẽ được bán sau 2 năm với giá là 120\\$. Với tỷ lệ chiết khấu là 9%, thị giá hiện tại của cổ phiếu là bao nhiêu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "114\\$"
+        },
+        {
+          "key": "B",
+          "text": "119\\$"
+        },
+        {
+          "key": "C",
+          "text": "124\\$"
+        },
+        {
+          "key": "D",
+          "text": "129\\$"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Thị giá hiện tại (\\$):\n$$P_0 = \\frac{D_1}{1+r} + \\frac{D_2 + P_2}{(1+r)^2} = \\frac{10}{1{,}09} + \\frac{11 + 120}{1{,}09^2} \\approx 9{,}17 + 110{,}26 \\approx 119$$",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "62",
+      "number": "62",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Đối với nguồn thu nhập trong tương lai nhất định, nhận định nào sau đây ĐÚNG:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không xét tới lãi suất, tăng tần số ghép lãi sẽ làm giảm giá trị hiện tại"
+        },
+        {
+          "key": "B",
+          "text": "Không xét tới lãi suất, tăng tần số ghép lãi sẽ làm tăng giá trị hiện tại"
+        },
+        {
+          "key": "C",
+          "text": "Khi và chỉ khi lãi suất cao, tăng tần số ghép lãi sẽ làm giảm giá trị hiện tại"
+        },
+        {
+          "key": "D",
+          "text": "Khi lãi suất cao, tăng tần số ghép lãi sẽ làm tăng giá trị hiện tại"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "63",
+      "number": "63",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Công ty A trả cổ tức năm nay là 1\\$, năm sau dự kiến là 1.03\\$. Tỷ lệ tăng trưởng dự kiến sẽ tiếp tục duy trì theo tỷ lệ như trên. Hỏi giá cổ phiếu của công ty A sẽ là bao nhiêu sau khi chia cổ tức biết tỷ lệ chiết khấu là 5%",
+      "options": [
+        {
+          "key": "A",
+          "text": "\\$ 20"
+        },
+        {
+          "key": "B",
+          "text": "\\$ 21"
+        },
+        {
+          "key": "C",
+          "text": "\\$ 34"
+        },
+        {
+          "key": "D",
+          "text": "\\$ 51.5"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tốc độ tăng trưởng $g = 1{,}03/1 - 1 = 3\\%$. Mô hình Gordon: $P_0 = \\dfrac{D_1}{r - g} = \\dfrac{1{,}03}{5\\% - 3\\%} = 51{,}5$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "64",
+      "number": "64",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Lãi suất đáo hạn là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ làm cân bằng giá trái phiếu và dòng tiền chiết khấu"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ sinh lợi dự kiến nếu giữ trái phiếu tới khi đáo hạn"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ dùng để xác định thị giá trái phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "65",
+      "number": "65",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Giá trái phiếu và lợi tức thu được từ việc nắm giữ trái phiếu đó:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Độc lập với nhau."
+        },
+        {
+          "key": "B",
+          "text": "Thay đổi cùng chiều nhau."
+        },
+        {
+          "key": "C",
+          "text": "Thay đổi ngược chiều nhau."
+        },
+        {
+          "key": "D",
+          "text": "Lợi tức thu được từ việc nắm giữ trái phiếu đó không thay đổi do trái tức là cố định"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "Đáp án theo file. Nếu hiểu \"lợi tức\" là lợi suất (YTM) thì giá trái phiếu và lợi suất biến động ngược chiều (phương án C).",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "66",
+      "number": "66",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Khi tỷ suất coupon của trái phiếu nhỏ hơn lãi suất hoàn vốn (Yield To Maturity-YTM):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu được bán chiết khấu (discount)"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu được bán thặng dư (premium)"
+        },
+        {
+          "key": "C",
+          "text": "Trái phiếu sẽ có tỷ suất sinh lợi âm"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "67",
+      "number": "67",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Trái phiếu chiết khấu có thời hạn 90 ngày, bán với giá 98.50\\$, mệnh giá 100\\$ có tỷ suất sinh lợi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.5%"
+        },
+        {
+          "key": "B",
+          "text": "4.8%"
+        },
+        {
+          "key": "C",
+          "text": "6%"
+        },
+        {
+          "key": "D",
+          "text": "4.94%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tính theo lợi suất chiết khấu (năm 360 ngày): $\\dfrac{100 - 98{,}5}{100} \\times \\dfrac{360}{90} = 6\\%$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "69",
+      "number": "69",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Giá trị hiện tại của một khoản tiền là 1301,69\\$, giá trị tương lai của khoản tiền này sau 7 năm 7 tháng là 2569,26 \\$. Nếu lãi tính theo năm và trả một lần khi đáo hạn, lãi suất danh nghĩa tính theo năm là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "9%"
+        },
+        {
+          "key": "B",
+          "text": "10%"
+        },
+        {
+          "key": "C",
+          "text": "11%"
+        },
+        {
+          "key": "D",
+          "text": "12%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "$\\dfrac{2569{,}26}{1301{,}69} \\approx 1{,}9738$. Với lãi suất danh nghĩa 9%/năm ghép theo tháng trong 91 tháng: $(1 + 9\\%/12)^{91} \\approx 1{,}974$ → khớp.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "70",
+      "number": "70",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Nếu lãi suất là 0%, giá trị của một khoản niên kim 100 \\$ sau 10 năm sẽ là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 \\$"
+        },
+        {
+          "key": "B",
+          "text": "900 \\$"
+        },
+        {
+          "key": "C",
+          "text": "1100 \\$"
+        },
+        {
+          "key": "D",
+          "text": "1000 \\$"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất 0% thì không có giá trị thời gian: $FV = 100 \\times 10 = 1\\,000$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "71",
+      "number": "71",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Giá một cổ phiếu vào thời điểm hiện tại là 75\\$. Giả sử cổ phiếu này được bán cách đây 1 năm với giá 60\\$ và cổ tức là 1,5 \\$. Tỷ suất sinh lợi của cổ phiếu này là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "27,5 %"
+        },
+        {
+          "key": "B",
+          "text": "24 %"
+        },
+        {
+          "key": "C",
+          "text": "22 %"
+        },
+        {
+          "key": "D",
+          "text": "2,5 %"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tỷ suất lợi tức $= \\dfrac{P_1 - P_0 + D}{P_0} = \\dfrac{75 - 60 + 1{,}5}{60} = 27{,}5\\%$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "72",
+      "number": "72",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Một tín phiếu Kho bạc mệnh giá 10000 \\$, kỳ hạn 40 ngày đang được bán với giá là 9900 \\$. Tỷ suất sinh lợi của tín phiếu trong giai đoạn này là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1%"
+        },
+        {
+          "key": "B",
+          "text": "1,01 %"
+        },
+        {
+          "key": "C",
+          "text": "9 %"
+        },
+        {
+          "key": "D",
+          "text": "9,6 %"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Theo lợi suất chiết khấu quy năm (360 ngày): $\\dfrac{10\\,000 - 9\\,900}{10\\,000} \\times \\dfrac{360}{40} = 9\\%$.",
+      "answerSource": "document",
+      "note": "Đáp án theo file (lợi suất chiết khấu quy năm). Nếu tính tỷ suất sinh lợi thực tế trong 40 ngày thì là 100/9900 ≈ 1,01% (phương án B).",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "73",
+      "number": "73",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Một khoản đầu tư trị giá 1000 \\$ được tiến hành vào đầu năm với lãi suất hàng năm là 48 %, lãi cộng dồn hàng quý. Giá trị của khoản đầu tư này vào cuối năm là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1048 \\$"
+        },
+        {
+          "key": "B",
+          "text": "1096 \\$"
+        },
+        {
+          "key": "C",
+          "text": "4798 \\$"
+        },
+        {
+          "key": "D",
+          "text": "1574 \\$"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi theo quý $48\\%/4 = 12\\%$, 4 kỳ: $1\\,000 \\times 1{,}12^4 \\approx 1\\,574$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "74",
+      "number": "74",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Một khoản đầu tư trị giá 1000 \\$, lãi suất 12% cộng dồn hàng tháng. Tìm giá trị tương lai của khoản đầu tư này sau 1 năm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1120 \\$"
+        },
+        {
+          "key": "B",
+          "text": "1121,35 \\$"
+        },
+        {
+          "key": "C",
+          "text": "1126,83 \\$"
+        },
+        {
+          "key": "D",
+          "text": "1133,25 \\$"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi theo tháng $12\\%/12 = 1\\%$, 12 kỳ: $1\\,000 \\times 1{,}01^{12} \\approx 1\\,126{,}83$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "75",
+      "number": "75",
+      "section": "III. Phương pháp đo lường lãi suất",
+      "type": "single",
+      "question": "Một người gửi 4000 \\$ vào ngân hàng với lãi suất 7,5%, lãi tính hàng năm. Số tiền cả gốc lẫn lãi người này nhận được sau 12 năm là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "9358 \\$"
+        },
+        {
+          "key": "B",
+          "text": "9527 \\$"
+        },
+        {
+          "key": "C",
+          "text": "7600 \\$"
+        },
+        {
+          "key": "D",
+          "text": "5850 \\$"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "$4\\,000 \\times 1{,}075^{12} \\approx 9\\,527$ \\$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phương pháp đo lường lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "76",
+      "number": "76",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Thay đổi của yếu tố nào sau đây ảnh hưởng đến lãi suất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ suất lợi nhuận bình quân"
+        },
+        {
+          "key": "B",
+          "text": "Tình trạng thâm hụt ngân sách nhà nước"
+        },
+        {
+          "key": "C",
+          "text": "Lạm phát dự tính"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "77",
+      "number": "77",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Giá của một trái phiếu đang lưu hành sẽ tăng lên khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một NHTM đứng ra đảm bảo thanh toán cho nó"
+        },
+        {
+          "key": "B",
+          "text": "Lợi nhuận của công ty phát hành trái phiếu dự tính sẽ tăng"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "78",
+      "number": "78",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Giá của một trái phiếu đang lưu hành sẽ giảm xuống khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận của công ty phát hành trái phiếu dự tính sẽ giảm"
+        },
+        {
+          "key": "B",
+          "text": "Lạm phát dự tính tăng lên"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "79",
+      "number": "79",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Lãi suất hoàn vốn của một trái phiếu coupon đang lưu hành sẽ giảm xuống khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận của công ty giảm"
+        },
+        {
+          "key": "B",
+          "text": "Giá trái phiếu đó tăng"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "80",
+      "number": "80",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Giả định các yếu tố khác không thay đổi, khi lãi suất trên thị trường tăng, thị giá của trái phiếu sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm"
+        },
+        {
+          "key": "C",
+          "text": "Không thay đổi"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "81",
+      "number": "81",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Một trái phiếu có tỷ suất coupon bằng với lãi suất trên thị trường sẽ được bán với giá bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thấp hơn mệnh giá"
+        },
+        {
+          "key": "B",
+          "text": "Cao hơn mệnh giá"
+        },
+        {
+          "key": "C",
+          "text": "Bằng mệnh giá"
+        },
+        {
+          "key": "D",
+          "text": "Không xác định được giá"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tỷ suất coupon = lãi suất thị trường → giá trái phiếu bằng mệnh giá.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "82",
+      "number": "82",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Một trái phiếu có tỷ suất coupon cao hơn lãi suất trên thị trường sẽ được bán với giá bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thấp hơn mệnh giá"
+        },
+        {
+          "key": "B",
+          "text": "Cao hơn mệnh giá"
+        },
+        {
+          "key": "C",
+          "text": "Bằng mệnh giá"
+        },
+        {
+          "key": "D",
+          "text": "Không xác định được giá"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Coupon cao hơn lãi suất thị trường → trái phiếu hấp dẫn hơn → bán cao hơn mệnh giá (premium).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "83",
+      "number": "83",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Một trái phiếu có tỷ suất coupon thấp hơn lãi suất trên thị trường sẽ được bán với giá bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thấp hơn mệnh giá"
+        },
+        {
+          "key": "B",
+          "text": "Cao hơn mệnh giá"
+        },
+        {
+          "key": "C",
+          "text": "Bằng mệnh giá"
+        },
+        {
+          "key": "D",
+          "text": "Không xác định được giá"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Coupon thấp hơn lãi suất thị trường → bán thấp hơn mệnh giá (discount).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "84",
+      "number": "84",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Khi thời gian đáo hạn càng dài, công cụ tài chính có độ rủi ro:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Càng cao"
+        },
+        {
+          "key": "B",
+          "text": "Càng thấp"
+        },
+        {
+          "key": "C",
+          "text": "Không thay đổi"
+        },
+        {
+          "key": "D",
+          "text": "Phương án a hoặc c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "85",
+      "number": "85",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Trong số các nhân tố sau, nhân tố nào quyết định tới giá cả của trái phiếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận của doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Độ rủi ro của trái phiếu"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất thị trường"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "86",
+      "number": "86",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Một trái phiếu coupon hiện tại đang được bán với giá cao hơn mệnh giá, thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi tức của trái phiếu coupon cao hơn tỷ suất coupon"
+        },
+        {
+          "key": "B",
+          "text": "Lợi tức của trái phiếu coupon bằng với tỷ suất coupon"
+        },
+        {
+          "key": "C",
+          "text": "Lợi tức của trái phiếu coupon thấp hơn tỷ suất coupon"
+        },
+        {
+          "key": "D",
+          "text": "Không xác định được tỷ suất trái phiếu"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "87",
+      "number": "87",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Một trái phiếu coupon hiện tại đang được bán với giá thấp hơn mệnh giá, thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi tức của trái phiếu coupon cao hơn tỷ suất coupon"
+        },
+        {
+          "key": "B",
+          "text": "Lợi tức của trái phiếu coupon bằng với tỷ suất coupon"
+        },
+        {
+          "key": "C",
+          "text": "Lợi tức của trái phiếu coupon thấp hơn tỷ suất coupon"
+        },
+        {
+          "key": "D",
+          "text": "Không xác định được tỷ suất trái phiếu"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "88",
+      "number": "88",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Một trái phiếu coupon hiện tại đang được bán với giá ngang bằng với mệnh giá, thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi tức của trái phiếu coupon cao hơn tỷ suất coupon"
+        },
+        {
+          "key": "B",
+          "text": "Lợi tức của trái phiếu coupon bằng với tỷ suất coupon"
+        },
+        {
+          "key": "C",
+          "text": "Lợi tức của trái phiếu coupon thấp hơn tỷ suất coupon"
+        },
+        {
+          "key": "D",
+          "text": "Không xác định được tỷ suất trái phiếu"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "89",
+      "number": "89",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Giả định các yếu tố khác không thay đổi, trong điều kiện nền kinh tế thị trường, khi nhiều người muốn cho vay vốn trong khi chỉ có ít người muốn đi vay thì lãi suất sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm"
+        },
+        {
+          "key": "C",
+          "text": "Không thay đổi"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "90",
+      "number": "90",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Giả định các yếu tố khác không thay đổi, trong điều kiện nền kinh tế thị trường, khi nhiều người muốn vay vốn trong khi chỉ có ít người muốn cho vay thì lãi suất sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm"
+        },
+        {
+          "key": "C",
+          "text": "Không thay đổi"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "91",
+      "number": "91",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Công cụ nào sau đây có lãi suất thấp nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu Chính phủ"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu doanh nghiệp xếp hạng Aaa"
+        },
+        {
+          "key": "C",
+          "text": "Trái phiếu doanh nghiệp xếp hạng Bbb"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "92",
+      "number": "92",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "true_false",
+      "question": "Nếu có sự đảm bảo chắc chắn rằng trạng thái kinh tế đang ở thời điểm bùng nổ và sẽ bước vào suy thoái, doanh nghiệp có nhu cầu vốn nên sử dụng vốn ngắn hạn chứ không phải vốn dài hạn. Điều này :",
+      "answer": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "93",
+      "number": "93",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Lãi suất tín dụng sẽ có xu hướng tăng lên nếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lạm phát tăng"
+        },
+        {
+          "key": "B",
+          "text": "CSTT là thắt chặt"
+        },
+        {
+          "key": "C",
+          "text": "Bội chi NSNN tăng cao"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 phương án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "94",
+      "number": "94",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Nhà nước cấp tín dụng nhằm, mục đích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thu lợi nhuận"
+        },
+        {
+          "key": "B",
+          "text": "Hỗ trợ cho các doanh nghiệp cá nhân"
+        },
+        {
+          "key": "C",
+          "text": "Nhằm cả hai mục đích trên"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "95",
+      "number": "95",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Giả sử các yếu tố khác không thay đổi, khi rủi ro của một khoản vay càng cao thì lãi suất cho vay:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Càng cao"
+        },
+        {
+          "key": "B",
+          "text": "Càng thấp"
+        },
+        {
+          "key": "C",
+          "text": "Không thay đổi"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "96",
+      "number": "96",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Khi lãi suất đang có xu hướng đi xuống, thông thường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời hạn cho vay dài có lãi suất cao hơn thời hạn cho vay ngắn"
+        },
+        {
+          "key": "B",
+          "text": "Thời hạn cho vay dài có lãi suất thấp hơn thời hạn cho vay ngắn"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "97",
+      "number": "97",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Tác động của lãi suất tái chiết khấu tăng đối với các ngân hàng thương mại là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm cho các ngân hàng thương mại tăng cung tín dụng"
+        },
+        {
+          "key": "B",
+          "text": "Làm cho các ngân hàng thương mại giảm cung tín dụng"
+        },
+        {
+          "key": "C",
+          "text": "Không ảnh hưởng tới các quyết định của ngân hàng thương mại"
+        },
+        {
+          "key": "D",
+          "text": "Phụ thuộc vào từng thời kỳ"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "98",
+      "number": "98",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Phần bù rủi ro (risk premium):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luôn dương"
+        },
+        {
+          "key": "B",
+          "text": "Luôn âm"
+        },
+        {
+          "key": "C",
+          "text": "Thông thường là dương"
+        },
+        {
+          "key": "D",
+          "text": "Thông thường là âm"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "99",
+      "number": "99",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Giả định các yếu tố khác không thay đổi, khi lãi suất trên thị trường tăng, giá của trái phiếu sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm"
+        },
+        {
+          "key": "C",
+          "text": "Không thay đổi"
+        },
+        {
+          "key": "D",
+          "text": "Không kết luận được"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "100",
+      "number": "100",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Trái phiếu kho bạc có mức lãi cao hơn mức lãi của tín phiếu kho bạc vì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rủi ro không trả được nợ cao hơn."
+        },
+        {
+          "key": "B",
+          "text": "Có ít tài sản đảm bảo hơn."
+        },
+        {
+          "key": "C",
+          "text": "Tính thanh khoản cao hơn."
+        },
+        {
+          "key": "D",
+          "text": "Rủi ro cao hơn do thời hạn dài hơn."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "101",
+      "number": "101",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Khả năng vỡ nợ cao hơn của trái phiếu sẽ làm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất dự kiến cao hơn"
+        },
+        {
+          "key": "B",
+          "text": "Giá trái phiếu cao hơn"
+        },
+        {
+          "key": "C",
+          "text": "Lãi coupon cao hơn"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a, b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "102",
+      "number": "102",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Đường cong lãi suất thể hiện",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất của những trái phiếu có rủi ro vỡ nợ khác nhau"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất của những trái phiếu có thuế suất khác nhau"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất của những trái phiếu có kỳ hạn khác nhau"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất của những trái phiếu có mệnh giá khác nhau"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "103",
+      "number": "103",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Khi xếp hạng tín dụng của trái phiếu được cải thiện",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất tăng và giá tăng"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất tăng và giá giảm"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất giảm và giá giảm"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất giảm và giá tăng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "104",
+      "number": "104",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Xét một nhóm trái phiếu với các kỳ hạn khác nhau và đều được bán bằng mệnh giá. Giả sử lãi suất giảm, trái phiếu nào sẽ có giá thấp nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu kỳ hạn 5 năm"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu kỳ hạn 10 năm"
+        },
+        {
+          "key": "C",
+          "text": "Trái phiếu kỳ hạn 20 năm"
+        },
+        {
+          "key": "D",
+          "text": "Trái phiếu kỳ hạn 30 năm"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất giảm thì giá mọi trái phiếu đều tăng; kỳ hạn càng ngắn giá càng ít nhạy → trái phiếu 5 năm tăng ít nhất, có giá thấp nhất.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "105",
+      "number": "105",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Xét một nhóm trái phiếu với các kỳ hạn khác nhau và đều được bán bằng mệnh giá. Giả sử lãi suất tăng, trái phiếu nào sẽ có giá thấp nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu kỳ hạn 5 năm"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu kỳ hạn 10 năm"
+        },
+        {
+          "key": "C",
+          "text": "Trái phiếu kỳ hạn 20 năm"
+        },
+        {
+          "key": "D",
+          "text": "Trái phiếu kỳ hạn 30 năm"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất tăng thì giá giảm; kỳ hạn càng dài giá giảm càng mạnh → trái phiếu 30 năm có giá thấp nhất.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "106",
+      "number": "106",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Khi NHTW mua vào trái phiếu trong nước, phần bù rủi ro của trái phiếu trong nước:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm"
+        },
+        {
+          "key": "C",
+          "text": "Không thay đổi"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "107",
+      "number": "107",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Khi thâm hụt ngân sách tăng lên và được tài trợ bởi việc phát hành tín phiếu Kho bạc, phần bù rủi ro của tín phiếu Kho bạc sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm"
+        },
+        {
+          "key": "C",
+          "text": "Không thay đổi"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "108",
+      "number": "108",
+      "section": "IV. Các nhân tố ảnh hưởng tới lãi suất",
+      "type": "single",
+      "question": "Hiện nay, Việt nam áp dụng cơ chế lãi suất cho vay nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quy định trần lãi suất cho vay"
+        },
+        {
+          "key": "B",
+          "text": "Cho vay theo lãi suất thoả thuận"
+        },
+        {
+          "key": "C",
+          "text": "Cho vay dựa trên lãi suất cơ bản + biên độ"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b, c đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các nhân tố ảnh hưởng tới lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "bs-1",
+      "number": "1",
+      "section": "Bổ sung",
+      "type": "single",
+      "question": "Phần bù rủi ro đối với trái phiếu của công tu nhỏ hơn nếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rủi ro đối với trái phiếu công ty tăng"
+        },
+        {
+          "key": "B",
+          "text": "Rủi ro đối với trái phiếu công ty giảm"
+        },
+        {
+          "key": "C",
+          "text": "Tính thanh khoản của trái phiếu công ty tăng"
+        },
+        {
+          "key": "D",
+          "text": "Tính thanh khoản của trái phiếu công ty giảm"
+        },
+        {
+          "key": "E",
+          "text": "a và b"
+        },
+        {
+          "key": "F",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "F"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Bổ sung"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "bs-2",
+      "number": "2",
+      "section": "Bổ sung",
+      "type": "single",
+      "question": "Kho bạc NN vào thị trường tiền tệ nhằm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bù đắp thâm hụt NSNN"
+        },
+        {
+          "key": "B",
+          "text": "Bù đắp thâm hụt tạm thời NSNN"
+        },
+        {
+          "key": "C",
+          "text": "Không nhớ"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án trên"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "Phương án C trong file ghi nguyên văn \"Không nhớ\".",
+      "tags": [
+        "Bổ sung"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "bs-3",
+      "number": "3",
+      "section": "Bổ sung",
+      "type": "single",
+      "question": "Thay đổi tỷ lệ dự trữ bắt buộc là công cụ ít được sử dụng vì",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tác động mạnh"
+        },
+        {
+          "key": "B",
+          "text": "Tác động yếu"
+        },
+        {
+          "key": "C",
+          "text": "Các NH sẽ gặp khó khăn về vốn"
+        },
+        {
+          "key": "D",
+          "text": "A và C"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Bổ sung"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "bs-4",
+      "number": "4",
+      "section": "Bổ sung",
+      "type": "single",
+      "question": "Khi lãi suất trái phiếu .... so với lãi suất tối ưu thì trên thị trường xuất hiện hiện tượng dư thừa về .... dẫn đến lãi suất .....",
+      "options": [
+        {
+          "key": "A",
+          "text": "thấp hơn, cầu, giảm"
+        },
+        {
+          "key": "B",
+          "text": "thấp hơn, cung, tăng"
+        },
+        {
+          "key": "C",
+          "text": "thấp hơn, cầu , tăng"
+        },
+        {
+          "key": "D",
+          "text": "cao hơn, cung, giảm"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Bổ sung"
+      ],
+      "difficulty": "easy"
+    }
+  ]
+}

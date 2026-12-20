@@ -1,0 +1,1373 @@
+{
+  "format": "qa-maker",
+  "version": 1,
+  "title": "Chương VI. Trung gian tài chính",
+  "subject": "Tài chính tiền tệ",
+  "description": "Chương VI. Trung gian tài chính trong file “AAA Class – Đề trắc nghiệm Tài chính Tiền tệ” (Tiền tệ ngân hàng – ĐH Ngoại thương, studocu). 40 câu trắc nghiệm; đáp án theo chữ đỏ đánh dấu trong file, số câu giữ nguyên như trong file để dễ đối chiếu.",
+  "language": "vi",
+  "passages": [],
+  "questions": [
+    {
+      "id": "1",
+      "number": "1",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Rào cản cho việc lưu chuyển vốn trực tiếp qua thị trường tài chính là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí thông tin"
+        },
+        {
+          "key": "B",
+          "text": "Chi phí giao dịch"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "2",
+      "number": "2",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Vấn đề sự lựa chọn đối nghịch giúp chúng ta giải thích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hầu hết các doanh nghiệp huy động vốn chủ yếu từ ngân hàng và các trung gian tài chính khác thay vì huy động vốn từ thị trường chứng khoán."
+        },
+        {
+          "key": "B",
+          "text": "Kênh tài chính gián tiếp quan trọng hơn trong việc tài trợ vốn cho các doanh nghiệp so với kênh tài chính trực tiếp"
+        },
+        {
+          "key": "C",
+          "text": "Tại sao những người vay tiền sẵn sàng dùng tài sản thế chấp nhằm đảm bảo lời hứa trả nợ"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "3",
+      "number": "3",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Vấn đề sự lựa chọn đối nghịch giúp chúng ta giải thích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tại sao các ngân hàng thích cho vay đảm bảo bằng tài sản thế chấp hơn là cho vay tín chấp"
+        },
+        {
+          "key": "B",
+          "text": "Kênh tài chính gián tiếp quan trọng hơn trong việc tài trợ vốn cho các doanh nghiệp so với kênh tài chính trực tiếp"
+        },
+        {
+          "key": "C",
+          "text": "Tại sao những người vay tiền sẵn sàng dùng tài sản thế chấp nhằm đảm bảo lời hứa trả nợ"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "4",
+      "number": "4",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Nhận định : “Chỉ có các doanh nghiệp uy tín, quy mô lớn mới có thể tiếp cận được nguồn vốn từ thị trường chứng khoán”",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giải thích tại sao tài chính gián tiếp quan trọng trong việc tài trợ vốn cho hầu hết các doanh nghiệp trong nền kinh tế"
+        },
+        {
+          "key": "B",
+          "text": "Có thể được giải thích bởi vấn đề sự lựa chọn đối nghịch"
+        },
+        {
+          "key": "C",
+          "text": "Có thể giải thích bởi quy định pháp luật cấm các doanh nghiệp nhỏ được phép huy động vốn trên thị trường chứng khoán"
+        },
+        {
+          "key": "D",
+          "text": "Có thể giải thích bởi tất cả các yếu tổ a, b và c trên"
+        },
+        {
+          "key": "E",
+          "text": "Có thể giải thích bởi yếu tố a và b ở trên"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "5",
+      "number": "5",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Các trung gian tài chính cung cấp cho khách hàng của mình những lợi ích nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm chi phí giao dịch"
+        },
+        {
+          "key": "B",
+          "text": "Đa dạng hóa sản phẩm và giảm rủi ro"
+        },
+        {
+          "key": "C",
+          "text": "Tăng khả năng thanh khoản"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "6",
+      "number": "6",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Sự giảm chi phí giao dịch tính trên mỗi đồng đầu tư khi quy mô giao dịch tăng lên được gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi thế về quy mô kinh tế"
+        },
+        {
+          "key": "B",
+          "text": "Đa dạng hóa danh mục đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "Chiết khấu"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "7",
+      "number": "7",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Người đi vay thông thường có nhiều thông tin về thu nhập và rủi ro đối với việc sử dụng vốn vay hơn là người cho vay. Sự không cân bằng về thông tin này được gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rủi ro đạo đức"
+        },
+        {
+          "key": "B",
+          "text": "Thông tin không cân xứng"
+        },
+        {
+          "key": "C",
+          "text": "Sự lựa chọn đối nghịch"
+        },
+        {
+          "key": "D",
+          "text": "Rủi ro không được đảm bảo"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "8",
+      "number": "8",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Những người đi vay có nhiều khả năng không trả được nợ là những người tích cực tìm vay nhất và do vậy họ có khả năng được lựa chọn nhất. Hiện tượng này được gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rủi ro đạo đức"
+        },
+        {
+          "key": "B",
+          "text": "Sự lựa chọn đối nghịch"
+        },
+        {
+          "key": "C",
+          "text": "Thông tin không cân xứng"
+        },
+        {
+          "key": "D",
+          "text": "Ăn theo thông tin"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "9",
+      "number": "9",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Khi ngân hàng quyết định cho vay đối với một khách hàng mới và mong giảm thiểu được sự lựa chọn đối nghịch, ngân hàng đó sẽ mong muốn người vay tiền:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có nhiều triển vọng và vừa tốt nghiệp đại học"
+        },
+        {
+          "key": "B",
+          "text": "Có nhiều tài sản ròng"
+        },
+        {
+          "key": "C",
+          "text": "Thể hiện có nhu cầu cao đối với khoản vay"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "10",
+      "number": "10",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Rủi ro nảy sinh do thông tin không cân xứng xuất hiện **trước** khi giao dịch được gọi là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự lựa chọn đối nghịch"
+        },
+        {
+          "key": "B",
+          "text": "Rủi ro đạo đức"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "11",
+      "number": "11",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Rủi ro nảy sinh do thông tin không cân xứng xảy ra **sau** khi giao dịch được gọi là :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự lựa chọn đối nghịch"
+        },
+        {
+          "key": "B",
+          "text": "Rủi ro đạo đức"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "12",
+      "number": "12",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Khái niệm nào sau đây là không chính xác",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các ngân hàng là trung gian tài chính"
+        },
+        {
+          "key": "B",
+          "text": "Hiệp hội tiết kiệm và cho vay là trung gian tài chính"
+        },
+        {
+          "key": "C",
+          "text": "Tất cả các trung gian tài chính là các công ty bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "Các trung gian tài chính làm tăng tính hiệu quả của nền kinh tế"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "13",
+      "number": "13",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Chức năng nào sau đây không phải là chức năng của công cụ tài chính:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chia sẻ rủi ro"
+        },
+        {
+          "key": "B",
+          "text": "Huy động nguồn vốn nhàn rỗi."
+        },
+        {
+          "key": "C",
+          "text": "Cung cấp tính thanh khoản."
+        },
+        {
+          "key": "D",
+          "text": "Cung cấp thông tin."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "14",
+      "number": "14",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Yếu tố nào sau đây giúp các NHTM xử lý được vấn đề rủi ro đạo đức?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thẩm định năng lực tài chính và kinh doanh của khách hàng."
+        },
+        {
+          "key": "B",
+          "text": "Yêu cầu tài sản thế chấp."
+        },
+        {
+          "key": "C",
+          "text": "Theo dõi và quản lý dòng tiền của khách hàng."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các phương án trên."
+        },
+        {
+          "key": "E",
+          "text": "Chỉ a và b."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "15",
+      "number": "15",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Tổ chức nào dưới đây không phải là một trung gian tài chính?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Wisconsin S&L, một hiệp hội S&L"
+        },
+        {
+          "key": "B",
+          "text": "Strong Capital Appreciation, một quỹ tương hỗ"
+        },
+        {
+          "key": "C",
+          "text": "Wal-mart, tập đoàn bán lẻ"
+        },
+        {
+          "key": "D",
+          "text": "College Credit, một hiệp hội tín dụng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "16",
+      "number": "16",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Khi một người đã mua bảo hiểm, người đó sẽ ít cẩn thận hơn đối với đối tượng bảo hiểm, điều này do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rủi ro đạo đức"
+        },
+        {
+          "key": "B",
+          "text": "Lựa chọn đối nghịch"
+        },
+        {
+          "key": "C",
+          "text": "Tính kinh tế nhờ quy mô"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a, b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "17",
+      "number": "17",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Các định chế tài chính cung cấp tất cả các dịch vụ sau, TRỪ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đa dạng hoá rủi ro"
+        },
+        {
+          "key": "B",
+          "text": "Tập trung nguồn lực của các nhà tiết kiệm lẻ"
+        },
+        {
+          "key": "C",
+          "text": "Tăng chi phí giao dịch"
+        },
+        {
+          "key": "D",
+          "text": "Tạo ra tính thanh khoản"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "18",
+      "number": "18",
+      "section": "I. Tổng quan trung gian tài chính",
+      "type": "single",
+      "question": "Đâu là vấn đề liên quan tới lựa chọn đối nghịch",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người cho vay không xác định được đâu là người đi vay tốt và người đi vay không tốt"
+        },
+        {
+          "key": "B",
+          "text": "Người cho vay không xác định được người đi vay có sử dụng tiền vay đúng mục đích không"
+        },
+        {
+          "key": "C",
+          "text": "Sau khi mua bảo hiểm nhân thọ, khách hàng sẽ đi chơi nhảy Bungee"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án nào đúng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "19",
+      "number": "19",
+      "section": "II. Các tổ chức nhận tiền gửi",
+      "type": "single",
+      "question": "Những tổ chức nào sau đây được làm trung gian thanh toán:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngân hàng thương mại"
+        },
+        {
+          "key": "B",
+          "text": "Quỹ đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "Công ty tài chính"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các tổ chức nhận tiền gửi"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "20",
+      "number": "20",
+      "section": "II. Các tổ chức nhận tiền gửi",
+      "type": "single",
+      "question": "So với người tiết kiệm cá nhân hoặc người đi vay tiền kinh doanh, các trung gian tài chính có thể giảm đáng kể chi phí giao dịch nhờ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi thế về quy mô kinh tế"
+        },
+        {
+          "key": "B",
+          "text": "Có mối quan hệ chính trị"
+        },
+        {
+          "key": "C",
+          "text": "Có danh tiếng tốt"
+        },
+        {
+          "key": "D",
+          "text": "Vị trí giao dịch thuận lợi"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các tổ chức nhận tiền gửi"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "21",
+      "number": "21",
+      "section": "II. Các tổ chức nhận tiền gửi",
+      "type": "single",
+      "question": "Các tổ chức nhận tiền gửi không bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngân hàng thương mại"
+        },
+        {
+          "key": "B",
+          "text": "Quỹ hưu trí"
+        },
+        {
+          "key": "C",
+          "text": "Tổ chức liên hiệp tín dụng"
+        },
+        {
+          "key": "D",
+          "text": "Ngân hàng tương trợ"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các tổ chức nhận tiền gửi"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "22",
+      "number": "22",
+      "section": "II. Các tổ chức nhận tiền gửi",
+      "type": "single",
+      "question": "Các định chế tài chính phi tiền gửi bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các quỹ hưu trí"
+        },
+        {
+          "key": "B",
+          "text": "Các quỹ tín dụng"
+        },
+        {
+          "key": "C",
+          "text": "Các quỹ tiết kiệm và cho vay"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các tổ chức nhận tiền gửi"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "23",
+      "number": "23",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "single",
+      "question": "Định chế tài chính nào sau đây không có chức năng cho vay tín dụng ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các ngân hàng thương mại."
+        },
+        {
+          "key": "B",
+          "text": "Các công ty bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Các công ty tài chính."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "24",
+      "number": "24",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "single",
+      "question": "Quỹ tài chính của công ty bảo hiểm thương mại KHÔNG hình thành từ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự hỗ trợ của ngân sách nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Phí bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Lãi đầu tư"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "25",
+      "number": "25",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "single",
+      "question": "Thông thường, trên thế giới, bảo hiểm xã hội",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mang tính tự nguyện"
+        },
+        {
+          "key": "B",
+          "text": "Mang tính bắt buộc"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "26",
+      "number": "26",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "true_false",
+      "question": "Khi mua **bảo hiểm tài sản**, có thể tuỳ ý lựa chọn số tiền bảo hiểm.",
+      "answer": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "27",
+      "number": "27",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "true_false",
+      "question": "Khi mua **bảo hiểm con người**, có thể tuỳ ý lựa chọn số tiền bảo hiểm.",
+      "answer": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "28",
+      "number": "28",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "single",
+      "question": "Trong bảo hiểm tài sản, sự xuất hiện của bên thứ ba có liên quan tới:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một trách nhiệm cho bên mua bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Một quyền lợi của bên mua bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Một trách nhiệm của công ty BH"
+        },
+        {
+          "key": "D",
+          "text": "Một quyền lợi của công ty BH"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "29",
+      "number": "29",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "single",
+      "question": "Người tham gia bảo hiểm phải là người:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bất kể người nào có thu nhập và việc làm ổn định"
+        },
+        {
+          "key": "B",
+          "text": "Có quyền lợi bảo hiểm đối với đối tượng bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Có quyền nuôi dạy con cái"
+        },
+        {
+          "key": "D",
+          "text": "Bất kể người nào có chỗ ở và thu nhập ổn định."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "30",
+      "number": "30",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "single",
+      "question": "Người mà vì tài sản, tính mạng, sức khoẻ hay trách nhiệm dân sự của người đó khiến người tham gia bảo hiểm đi đến ký kết hợp đồng bảo hiểm được gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Người được thụ hưởng quyền lợi bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Người được bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "Người thứ 3"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "31",
+      "number": "31",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "single",
+      "question": "Với bảo hiểm phi nhân thọ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời hạn hợp đồng bảo hiểm thường không quá 1 năm"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ bao gồm bảo hiểm tài sản và bảo hiểm trách nhiệm dân sự"
+        },
+        {
+          "key": "C",
+          "text": "Số tiền bảo hiểm được ấn định trong hợp đồng bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "Số tiền bảo hiểm không giới hạn"
+        },
+        {
+          "key": "E",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "32",
+      "number": "32",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "single",
+      "question": "Công ty bảo hiểm tài sản giữ các tài sản có thời hạn ngắn hơn so với công ty bảo hiểm nhân thọ bởi vì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các tài sản kỳ hạn ngắn hơn có lợi suất cao hơn"
+        },
+        {
+          "key": "B",
+          "text": "Công ty bảo hiểm nhân thọ có thể sẽ phải thanh lý hợp đồng một cách đột ngột"
+        },
+        {
+          "key": "C",
+          "text": "Công ty bảo hiểm tài sản có thể sẽ phải thanh lý hợp đồng một cách đột ngột"
+        },
+        {
+          "key": "D",
+          "text": "Công ty bảo hiểm nhân thọ nói chung phải chịu nhiều rủi ro hơn so với công ty bảo hiểm tài sản"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "33",
+      "number": "33",
+      "section": "III. Các trung gian tiết kiệm theo hợp đồng",
+      "type": "single",
+      "question": "Hợp đồng bảo hiểm trong bảo hiểm xe cơ giới là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự chuyển dịch rủi ro từ công ty bảo hiểm sang người mua"
+        },
+        {
+          "key": "B",
+          "text": "Sự chuyển dịch rủi ro từ người mua sang công ty bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Một dạng tiền"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian tiết kiệm theo hợp đồng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "34",
+      "number": "34",
+      "section": "IV. Các trung gian đầu tư",
+      "type": "single",
+      "question": "Quỹ đầu tư nào chấp nhận việc mua lại chứng chỉ quỹ của mình khi nhà đầu tư yêu cầu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quỹ đầu tư mở"
+        },
+        {
+          "key": "B",
+          "text": "Quỹ đầu tư đóng"
+        },
+        {
+          "key": "C",
+          "text": "Không có quỹ đầu tư nào cho phép như vậy"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian đầu tư"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "33-2",
+      "number": "33",
+      "section": "IV. Các trung gian đầu tư",
+      "type": "single",
+      "question": "Các quỹ đầu tư đóng không mua lại chứng chỉ quỹ, do vậy:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các nhà đầu tư không thể mua đi bán lại chứng chỉ quỹ đóng"
+        },
+        {
+          "key": "B",
+          "text": "Các nhà đầu tư sẽ không thích tham gia quỹ đóng"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường phái sinh với chứng chỉ quỹ này phát triển mạnh"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "File đánh số trùng: đây là câu 33 thứ 2 trong chương (nằm sau câu 34).",
+      "tags": [
+        "Các trung gian đầu tư"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "34-2",
+      "number": "34",
+      "section": "IV. Các trung gian đầu tư",
+      "type": "single",
+      "question": "Các công ty tài chính chuyên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Huy động các khoản vốn lớn rồi chia nhỏ ra để cho vay"
+        },
+        {
+          "key": "B",
+          "text": "Tập hợp các khoản vốn nhỏ lại thành khoản lớn để cho vay"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "File đánh số trùng: đây là câu 34 thứ 2 trong chương (nằm sau câu 33).",
+      "tags": [
+        "Các trung gian đầu tư"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "35",
+      "number": "35",
+      "section": "IV. Các trung gian đầu tư",
+      "type": "single",
+      "question": "Các công ty chứng khoán Việt Nam không được phép thực hiện hoạt động nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quản lý danh mục vốn đầu tư"
+        },
+        {
+          "key": "B",
+          "text": "Bảo lãnh phát hành chứng khoán"
+        },
+        {
+          "key": "C",
+          "text": "Cho vay để mua chứng khoán"
+        },
+        {
+          "key": "D",
+          "text": "Tư vấn đầu tư chứng khoán"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian đầu tư"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "36",
+      "number": "36",
+      "section": "IV. Các trung gian đầu tư",
+      "type": "single",
+      "question": "Quỹ đầu tư tương trợ (mutual fund) cung cấp cho các nhà đầu tư riêng lẻ những lợi ích nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm chi phí giao dịch"
+        },
+        {
+          "key": "B",
+          "text": "Đa dạng hóa danh mục đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "Lợi thế về quy mô kinh tế"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian đầu tư"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "37",
+      "number": "37",
+      "section": "IV. Các trung gian đầu tư",
+      "type": "single",
+      "question": "Quỹ tương trợ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là một thị trường tài chính mà các doanh nghiệp nhỏ bán cổ phiếu và trái phiếu nhằm tăng quỹ"
+        },
+        {
+          "key": "B",
+          "text": "Là quỹ do chính phủ thành lập nhằm cấp vốn cho các doanh nghiệp nhỏ muốn đầu tư vào các dự án có lợi cho doanh nghiệp và cộng đồng"
+        },
+        {
+          "key": "C",
+          "text": "Bán cổ phiếu và trái phiếu cho các công ty nhỏ, ít tên tuổi để giúp các công ty này tiết kiệm chi phí lãi suất nếu phải vay vốn ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Là một tổ chức chuyên bán cổ phần ra công chúng và sử dụng số tiền thu được mua các loại cổ phiếu, trái phiếu trên thị trường chứng khoán"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian đầu tư"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "38",
+      "number": "38",
+      "section": "IV. Các trung gian đầu tư",
+      "type": "single",
+      "question": "Tự doanh chứng khoán là :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Công ty chứng khoán mua bán chứng khoán cho khách hàng."
+        },
+        {
+          "key": "B",
+          "text": "Công ty chứng khoán mua bán chứng khoán cho chính mình."
+        },
+        {
+          "key": "C",
+          "text": "Công ty chứng khoán quản lý vốn của khách hàng và nắm giữ chứng khoán của khách hàng."
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 phương án trên."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các trung gian đầu tư"
+      ],
+      "difficulty": "easy"
+    }
+  ]
+}

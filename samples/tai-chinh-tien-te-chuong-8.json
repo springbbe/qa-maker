@@ -1,0 +1,1119 @@
+{
+  "format": "qa-maker",
+  "version": 1,
+  "title": "Chương VIII. Ngân hàng thương mại",
+  "subject": "Tài chính tiền tệ",
+  "description": "Chương VIII. Ngân hàng thương mại trong file “AAA Class – Đề trắc nghiệm Tài chính Tiền tệ” (Tiền tệ ngân hàng – ĐH Ngoại thương, studocu). 32 câu trắc nghiệm; đáp án theo chữ đỏ đánh dấu trong file, số câu giữ nguyên như trong file để dễ đối chiếu.",
+  "language": "vi",
+  "passages": [],
+  "questions": [
+    {
+      "id": "1",
+      "number": "1",
+      "section": "I. Khái niệm NHTM",
+      "type": "single",
+      "question": "Ngân hàng thương mại ngày nay:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được xem là cầu nối giữa người đi vay và cho vay"
+        },
+        {
+          "key": "B",
+          "text": "Được phép phát hành tiền giấy"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Khái niệm NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "2",
+      "number": "2",
+      "section": "I. Khái niệm NHTM",
+      "type": "single",
+      "question": "Các ngân hàng thương mại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cung cấp tín dụng chủ yếu cho lĩnh vực thương mại và công nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Huy động vốn chủ yếu thông qua các dịch vụ gửi tiền và thanh toán"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Khái niệm NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "3",
+      "number": "3",
+      "section": "I. Khái niệm NHTM",
+      "type": "single",
+      "question": "Ngân hàng huy động vốn dài hạn nhiều nhất từ chủ thể nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Các cá nhân và hộ gia đình"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Khái niệm NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "4",
+      "number": "4",
+      "section": "I. Khái niệm NHTM",
+      "type": "single",
+      "question": "Chức năng nào sau đây KHÔNG phải là chức năng của NHTM:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chức năng trung gian tín dụng"
+        },
+        {
+          "key": "B",
+          "text": "Chức năng trung gian thanh toán"
+        },
+        {
+          "key": "C",
+          "text": "Chức năng ổn định tiền tệ"
+        },
+        {
+          "key": "D",
+          "text": "Chức năng “tạo tiền”"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Khái niệm NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "5",
+      "number": "5",
+      "section": "I. Khái niệm NHTM",
+      "type": "single",
+      "question": "Đối với các ngân hàng thương mại, nguồn vốn nào sau đây chiếm tỷ trọng lớn nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nguồn vốn huy động tiền gửi c. Vốn tự có"
+        },
+        {
+          "key": "B",
+          "text": "Vốn đi vay từ NHTW d. Vay từ các tổ chức tài chính khác"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Khái niệm NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "6",
+      "number": "6",
+      "section": "I. Khái niệm NHTM",
+      "type": "single",
+      "question": "Số nhân tiền tăng lên khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các giao dịch thanh toán bằng tiền mặt tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Ngân hàng thương mại giảm dự trữ vượt mức"
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động thanh toán bằng thẻ trở nên phổ biến hơn"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Khái niệm NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "7",
+      "number": "7",
+      "section": "I. Khái niệm NHTM",
+      "type": "single",
+      "question": "Ngày nay, xu thế các ngân hàng cạnh tranh với nhau chủ yếu dựa trên việc:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm thấp lãi suất cho vay và nâng lãi suất huy động"
+        },
+        {
+          "key": "B",
+          "text": "Tăng cường cải tiến công nghệ và sản phẩm dịch vụ ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Tranh thủ tìm kiếm sự ưu đãi của Nhà nước"
+        },
+        {
+          "key": "D",
+          "text": "Chạy theo các dự án lớn có lợi ích cao dù có mạo hiểm"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Khái niệm NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "8",
+      "number": "8",
+      "section": "I. Khái niệm NHTM",
+      "type": "single",
+      "question": "Khi ngân hàng huy động vốn từ tiết kiệm dân cư thì chủ thể quyết định lãi suất vay là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Người cho vay"
+        },
+        {
+          "key": "C",
+          "text": "Bên môi giới"
+        },
+        {
+          "key": "D",
+          "text": "Ngân hàng và người cho vay cùng thỏa thuận"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Khái niệm NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "9",
+      "number": "9",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Theo bạn nghiệp vụ nào KHÔNG nằm trong nội dung hoạt động của các NHTM cổ phần:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hoạt động không vì mục đích lợi nhuận"
+        },
+        {
+          "key": "B",
+          "text": "Thu lợi nhuận từ các hoạt động huy động vốn"
+        },
+        {
+          "key": "C",
+          "text": "Thu lợi nhuận từ các hoạt động tín dụng"
+        },
+        {
+          "key": "D",
+          "text": "Thu lợi nhuận từ việc cung cấp các dịch vụ thanh toán và ngân quỹ"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "10",
+      "number": "10",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Tài khoản tiền gửi thanh toán:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cho phép người gửi tiền được phép rút ra bất cứ lúc nào"
+        },
+        {
+          "key": "B",
+          "text": "Trả lãi thấp nhất trong các dạng tiền gửi"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "11",
+      "number": "11",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Vốn điều lệ của ngân hàng thương mại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tối thiểu phải bằng vốn pháp định"
+        },
+        {
+          "key": "B",
+          "text": "Không được phép thay đổi trong suốt quá trình hoạt động"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "12",
+      "number": "12",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Trong bảng tổng kết tài sản của một NHTM, khoản mục nào sau đây KHÔNG thuộc Tài sản nợ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền gửi, tiền vay các NHTM khác c. Cho vay và đầu tư chứng khoán"
+        },
+        {
+          "key": "B",
+          "text": "Tiền gửi tiết kiệm của khách hàng d. Vốn tự có và các quỹ"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "13",
+      "number": "13",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Trong bảng tổng kết tài sản của ngân hàng, khoản mục nào không thuộc Tài sản Nợ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền gửi, tiền vay các Ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Tiền gửi tiết kiệm của khách hàng"
+        },
+        {
+          "key": "C",
+          "text": "Cho vay và kinh doanh với khách hàng"
+        },
+        {
+          "key": "D",
+          "text": "Vốn và các quỹ."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "14",
+      "number": "14",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Nguồn vốn nào trong bảng cân đối kế toán của NHTM có chi phí vốn thấp nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vay từ các NHTM khác."
+        },
+        {
+          "key": "B",
+          "text": "Tiền gửi không kỳ hạn"
+        },
+        {
+          "key": "C",
+          "text": "Tiền gửi tiết kiệm."
+        },
+        {
+          "key": "D",
+          "text": "Tiền gửi có kỳ hạn."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "15",
+      "number": "15",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Trong hoạt động quản lý tài sản của NHTM, việc nắm giữ công cụ tài chính nào sau đây sẽ đảm bảo tính thanh khoản cao nhất cho ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu doanh nghiệp."
+        },
+        {
+          "key": "B",
+          "text": "Chấp phiếu ngân hàng."
+        },
+        {
+          "key": "C",
+          "text": "Thương phiếu doanh nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "Tín phiếu kho bạc"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "16",
+      "number": "16",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Nếu tài sản nợ của ngân hàng nhạy cảm với lãi suất hơn so với tài sản có, khi lãi suất tăng sẽ dẫn đến:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận giảm"
+        },
+        {
+          "key": "B",
+          "text": "Lợi nhuận tăng"
+        },
+        {
+          "key": "C",
+          "text": "Lợi nhuận không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Ngân hàng không thể có lợi nhuận"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "17",
+      "number": "17",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Nếu tài sản nợ của ngân hàng nhạy cảm với lãi suất hơn so với tài sản có, khi lãi suất giảm sẽ dẫn đến:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận giảm"
+        },
+        {
+          "key": "B",
+          "text": "Lợi nhuận tăng"
+        },
+        {
+          "key": "C",
+          "text": "Lợi nhuận không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Ngân hàng không thể có lợi nhuận"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "18",
+      "number": "18",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Trong bảng cân đối kế toán của một ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần Tài sản nợ cho biết việc sử dụng các quỹ và phần Tài sản Có cho biết nguồn gốc của các quỹ"
+        },
+        {
+          "key": "B",
+          "text": "Phần Tài sản Nợ cho biết nguồn gốc của các quỹ và phần Tài sản Có cho biết việc sử dụng các quỹ"
+        },
+        {
+          "key": "C",
+          "text": "Giá trị tài sản ròng cho biết nguồn gốc của các quỹ và Tài sản Nợ cho biết việc sử dụng các quỹ"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "19",
+      "number": "19",
+      "section": "II. Phân loại NHTM",
+      "type": "single",
+      "question": "Khoản mục nào dưới đây sẽ thuộc phần Tài sản Nợ trong bảng cân đối kế toán của ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các khoản cho vay thế chấp"
+        },
+        {
+          "key": "B",
+          "text": "Các khoản tiền gửi tiết kiệm"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Phân loại NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "20",
+      "number": "20",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Tài sản nào KHÔNG phải là Tài sản CÓ của ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ vượt mức"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Tài khoản vãng lai"
+        },
+        {
+          "key": "D",
+          "text": "Cho vay thế chấp"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "21",
+      "number": "21",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Tài sản nào KHÔNG phải là Tài sản CÓ của ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ vượt mức"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Vốn tự có"
+        },
+        {
+          "key": "D",
+          "text": "Cho vay thế chấp"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "22",
+      "number": "22",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Tài sản nào KHÔNG phải là Tài sản CÓ của ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ vượt mức"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Tiền gửi tiết kiệm từ dân cư"
+        },
+        {
+          "key": "D",
+          "text": "Cho vay thế chấp"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "23",
+      "number": "23",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Tài sản nào KHÔNG phải là Tài sản CÓ của ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ vượt mức"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Tiền gửi thanh toán của doanh nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "Cho vay thế chấp"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "24",
+      "number": "24",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Tài sản nào KHÔNG phải là Tài sản CÓ của ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ vượt mức"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Vay trên thị trường liên ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Cho vay thế chấp"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "25",
+      "number": "25",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Các khoản cho vay có đảm bảo là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoản cho vay có vật thế chấp"
+        },
+        {
+          "key": "B",
+          "text": "Khoản cho vay không có vật thế chấp"
+        },
+        {
+          "key": "C",
+          "text": "Khoản cho vay có bảo lãnh"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        },
+        {
+          "key": "E",
+          "text": "Đáp án b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "26",
+      "number": "26",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Bất động sản dùng để đảm bảo người vay nợ thực hiện nghĩa vụ trả tiền cho người cho vay được gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tài sản thế chấp"
+        },
+        {
+          "key": "B",
+          "text": "Tiền lãi"
+        },
+        {
+          "key": "C",
+          "text": "Tiền phúc lợi"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "27",
+      "number": "27",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Bất động sản dùng để đảm bảo người vay nợ thực hiện nghĩa vụ trả tiền cho người cho vay được gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tài sản cầm cố"
+        },
+        {
+          "key": "B",
+          "text": "Tài sản thế chấp"
+        },
+        {
+          "key": "C",
+          "text": "Tiền phúc lợi"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "28",
+      "number": "28",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Cho vay có tài sản đảm bảo là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đặc điểm phổ biến đối với các khoản cho vay hộ gia đình"
+        },
+        {
+          "key": "B",
+          "text": "Đặc điểm phổ biến đối với các khoản cho vay kinh doanh"
+        },
+        {
+          "key": "C",
+          "text": "Là hình thức cho vay trong đó tài sản được dùng để thế chấp hoặc cầm cố hoặc được sự bảo lãnh của bên thứ ba có uy tín nhằm đảm bảo người đi vay thực hiện nghĩa vụ trả tiền"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "29",
+      "number": "29",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Bằng việc tập trung cho vay một vài loại hình tín dụng chuyên biệt, NHTM",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tối đa hoá sự đa dạng trong danh mục các khoản cho vay"
+        },
+        {
+          "key": "B",
+          "text": "Không cần đòi hỏi vật đảm bảo"
+        },
+        {
+          "key": "C",
+          "text": "Có thể dễ dàng theo dõi và kiểm soát các khách hàng tiềm năng và hiện tại hơn"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "29b",
+      "number": "29b",
+      "section": "III. Nghiệp vụ tài sản có của NHTM",
+      "type": "single",
+      "question": "Khoản mục nào dưới đây sẽ thuộc phần Tài sản Có trong bảng cân đối kế toán của ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các khoản cho vay thế chấp"
+        },
+        {
+          "key": "B",
+          "text": "Các khoản tiền gửi tiết kiệm"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "Câu này không được đánh số trong file (nằm ngay sau câu 29).",
+      "tags": [
+        "Nghiệp vụ tài sản có của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "30",
+      "number": "30",
+      "section": "IV. Hoạt động ngoại bảng của NHTM",
+      "type": "single",
+      "question": "Các hoạt động sử dụng vốn của ngân hàng thương mại bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cung cấp các dịch vụ thanh toán"
+        },
+        {
+          "key": "B",
+          "text": "Cho vay ngắn hạn và dài hạn"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Hoạt động ngoại bảng của NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "31",
+      "number": "31",
+      "section": "IV. Hoạt động ngoại bảng của NHTM",
+      "type": "single",
+      "question": "Nghiệp vụ nào KHÔNG phải là nghiệp vụ trung gian của NHTM:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghiệp vụ hối đoái"
+        },
+        {
+          "key": "B",
+          "text": "Nghiệp vụ thư tín dụng"
+        },
+        {
+          "key": "C",
+          "text": "Nghiệp vụ tín thác"
+        },
+        {
+          "key": "D",
+          "text": "Nghiệp vụ cho vay"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Hoạt động ngoại bảng của NHTM"
+      ],
+      "difficulty": "easy"
+    }
+  ]
+}

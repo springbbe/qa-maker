@@ -44,6 +44,8 @@ Thêm đề mẫu: thả file JSON vào `samples/` và thêm tên file vào `sam
 
 Đề mẫu hiện có: 8 đề Kinh tế lượng (`kinh-te-luong-de-*.json`) tách từ file PDF “ĐỀ ÔN THI KINH TẾ LƯỢNG CUỐI KỲ” (studocu, ĐH Ngoại thương), mỗi tiêu đề đề trong file là một bộ đề, tên đề giữ như trong file, thứ tự trong `index.json` theo thứ tự trong file. `id` = `number` = số câu in trong file (file đánh số tiếp từ Đề 4198: 41–80, 4199: 81–120, 4200: 121–160) để dễ đối chiếu. Đáp án lấy theo đánh dấu của file (tô vàng/xanh, in đậm nghiêng); câu file đánh dấu sai/thiếu vẫn giữ đáp án của file và ghi lý do vào `note`.
 
+Đề mẫu Tài chính tiền tệ: 8 bộ (`tai-chinh-tien-te-chuong-<số chương>.json`, 565 câu) tách từ file PDF “AAA Class – Đề trắc nghiệm Tài chính Tiền tệ” (studocu, ĐH Ngoại thương), **mỗi chương một bộ đề**, thứ tự trong `index.json` theo thứ tự trong file (file để Chương VIII trước Chương VII). `section` = mục La Mã trong chương (viết thường lại, giữ NHTM/NHTW/NSNN), riêng mục “BỔ SUNG” cuối Chương II có `id` `bs-1`…`bs-4`. `id` = `number` = số câu in trong file (đánh số lại từ 1 mỗi chương); câu bị file đánh số trùng có `id` `<số>-2`, câu không đánh số có `number`/`id` `<số câu trước>b`; ghi chú trong `note`. Đáp án = phương án in chữ đỏ (2 câu file tô đỏ 2 phương án → `multiple`); câu chỉ có “Đúng/Sai” → `true_false`. `explanation` mới chỉ viết cho câu tính toán (đã kiểm tra lại phép tính); câu nghi file đánh dấu sai vẫn giữ đáp án của file và ghi lý do vào `note`.
+
 Tiến độ mỗi câu (`qam:prog:<deckId>` → `{ [qid]: {...} }`): `a` số lần làm, `c` đúng, `w` sai, `last` (1/0), `t` thời điểm, `known` (flashcard), `star`, `srs {reps,int,ef,due}`.
 
 ## Kiểm thử

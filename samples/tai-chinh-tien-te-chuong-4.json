@@ -1,0 +1,2138 @@
+{
+  "format": "qa-maker",
+  "version": 1,
+  "title": "Chương IV. Ngân sách nhà nước",
+  "subject": "Tài chính tiền tệ",
+  "description": "Chương IV. Ngân sách nhà nước trong file “AAA Class – Đề trắc nghiệm Tài chính Tiền tệ” (Tiền tệ ngân hàng – ĐH Ngoại thương, studocu). 60 câu trắc nghiệm; đáp án theo chữ đỏ đánh dấu trong file, số câu giữ nguyên như trong file để dễ đối chiếu.",
+  "language": "vi",
+  "passages": [],
+  "questions": [
+    {
+      "id": "1",
+      "number": "1",
+      "section": "I. Tổng quan ngân sách nhà nước",
+      "type": "single",
+      "question": "NSNN là công cụ :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phân bổ gián tiếp nguồn tài chính quốc gia"
+        },
+        {
+          "key": "B",
+          "text": "Phân bổ trực tiếp nguồn tài chính quốc gia"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "2",
+      "number": "2",
+      "section": "I. Tổng quan ngân sách nhà nước",
+      "type": "single",
+      "question": "Những đặc điểm nào sau đây KHÔNG đúng với bản chất của NSNN",
+      "options": [
+        {
+          "key": "A",
+          "text": "NSNN luôn gắn chặt với sở hữu Nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "NSNN nhằm phục vụ lợi ích toàn xã hội"
+        },
+        {
+          "key": "C",
+          "text": "NSNN luôn vận động thường xuyên, liên tục"
+        },
+        {
+          "key": "D",
+          "text": "Hoạt động thu, chi NSNN luôn luôn được thực hiện theo nguyên tắc không hoàn trả trực tiếp"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "3",
+      "number": "3",
+      "section": "I. Tổng quan ngân sách nhà nước",
+      "type": "single",
+      "question": "Những đặc điểm nào sau đây không đúng với tính chất không hoàn trả trực tiếp của NSNN",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần giá trị mà người đó được hưởng thụ có thể nhiều hơn khoản đóng góp mà họ đã nộp vào NSNN."
+        },
+        {
+          "key": "B",
+          "text": "Phần giá trị mà người đó được hưởng thụ luôn ít hơn khoản đóng góp mà họ đã nộp vào NSNN."
+        },
+        {
+          "key": "C",
+          "text": "Người nộp thuế không có quyền đòi hỏi Nhà nước phải cung cấp hàng hoá, dịch vụ công cộng trực tiếp cho mình mới nộp thuế cho Nhà nước;"
+        },
+        {
+          "key": "D",
+          "text": "cả b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "4",
+      "number": "4",
+      "section": "I. Tổng quan ngân sách nhà nước",
+      "type": "single",
+      "question": "Năm ngân sách là quá trình:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thực hiện và quyết toán ngân sách Nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Lập và thực hiện ngân sách Nhà nước"
+        },
+        {
+          "key": "C",
+          "text": "Lập, thực hiện và quyết toán ngân sách Nhà nước"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "5",
+      "number": "5",
+      "section": "I. Tổng quan ngân sách nhà nước",
+      "type": "single",
+      "question": "Tài chính công có vai trò:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khắc phục thất bại thị trường."
+        },
+        {
+          "key": "B",
+          "text": "Tái phân phối thu nhập xã hội."
+        },
+        {
+          "key": "C",
+          "text": "Cả hai đáp án trên."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "6",
+      "number": "6",
+      "section": "I. Tổng quan ngân sách nhà nước",
+      "type": "single",
+      "question": "Chính phủ có thể áp dụng biện pháp nào sau đây để giảm bớt sự chênh lệch về thu nhập giữa các tầng lớp dân cư trong xã hội",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đánh thuế Tiêu thụ đặc biệt"
+        },
+        {
+          "key": "B",
+          "text": "Đánh thuế thu nhập cá nhân"
+        },
+        {
+          "key": "C",
+          "text": "Trợ cấp"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "7",
+      "number": "7",
+      "section": "I. Tổng quan ngân sách nhà nước",
+      "type": "single",
+      "question": "Để thu hẹp khoảng cách về thu nhập trong xã hội, qua việc sử dụng công cụ thuế, Nhà nước sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng thuế đối với hàng hóa thiết yếu"
+        },
+        {
+          "key": "B",
+          "text": "Tăng thuế đối với hàng hóa xa xỉ"
+        },
+        {
+          "key": "C",
+          "text": "Giảm thuế đối với hàng hóa xa xỉ"
+        },
+        {
+          "key": "D",
+          "text": "Giảm thuế đối với mọi mặt hàng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "8",
+      "number": "8",
+      "section": "II. Thu ngân sách nhà nước",
+      "type": "single",
+      "question": "Phí là khoản thu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhằm bù đắp một phần chi phí Nhà nước bỏ ra"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ áp dụng với những người được hưởng lợi ích"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "9",
+      "number": "9",
+      "section": "II. Thu ngân sách nhà nước",
+      "type": "single",
+      "question": "Phí thuộc ngân sách nhà nước thu về:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đủ để bù đắp chi phí đã bỏ ra"
+        },
+        {
+          "key": "B",
+          "text": "Vượt quá chi phí đã bỏ ra"
+        },
+        {
+          "key": "C",
+          "text": "Không đủ bù đắp chi phí đã bỏ ra"
+        },
+        {
+          "key": "D",
+          "text": "Không tính tới chi phí đã bỏ ra"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "10",
+      "number": "10",
+      "section": "II. Thu ngân sách nhà nước",
+      "type": "single",
+      "question": "Nhận định nào đúng về lệ phí:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Việc thu lệ phí chỉ nhằm bù đắp một phần chi phí Nhà nước bỏ ra"
+        },
+        {
+          "key": "B",
+          "text": "Lệ phí mang tính hoàn trả trực tiếp cho người nộp"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "11",
+      "number": "11",
+      "section": "II. Thu ngân sách nhà nước",
+      "type": "true_false",
+      "question": "Có một số loại lệ phí không phải là nguồn thu cho NSNN",
+      "answer": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "12",
+      "number": "12",
+      "section": "II. Thu ngân sách nhà nước",
+      "type": "single",
+      "question": "Khoản thu nào dưới đây chiếm tỷ trọng lớn nhất trong tổng thu Ngân sách Nhà nước ở Việt Nam",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế"
+        },
+        {
+          "key": "B",
+          "text": "Phí"
+        },
+        {
+          "key": "C",
+          "text": "Lệ phí"
+        },
+        {
+          "key": "D",
+          "text": "Nguồn thu từ các hoạt động kinh tế của Nhà nước"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "13",
+      "number": "13",
+      "section": "II. Thu ngân sách nhà nước",
+      "type": "single",
+      "question": "Tại Việt Nam, khoản thu nào là nguồn thu 100% của ngân sách Trung ương",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế nhập khẩu"
+        },
+        {
+          "key": "B",
+          "text": "Thuế giá trị gia tăng đối với hàng nhập khẩu"
+        },
+        {
+          "key": "C",
+          "text": "Lệ phí trước bạ"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "14",
+      "number": "14",
+      "section": "II. Thu ngân sách nhà nước",
+      "type": "single",
+      "question": "Những khoản thu nào KHÔNG THUỘC khoản mục thu thường xuyên trong cân đối ngân sách Nhà nước",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phí, lệ phí"
+        },
+        {
+          "key": "B",
+          "text": "Phát hành trái phiếu Chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Vay nợ nước ngoài"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        },
+        {
+          "key": "E",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "15",
+      "number": "15",
+      "section": "II. Thu ngân sách nhà nước",
+      "type": "single",
+      "question": "Thông thường việc xác định mức động viên (thu) vào NSNN căn cứ vào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mức độ thâm hụt NSNN"
+        },
+        {
+          "key": "B",
+          "text": "Thu nhập GDP bình quân đầu người"
+        },
+        {
+          "key": "C",
+          "text": "Mức độ viện trợ của nước ngoài"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "16",
+      "number": "16",
+      "section": "II. Thu ngân sách nhà nước",
+      "type": "single",
+      "question": "Khi xác định khối lượng trái phiếu chính phủ cần phát hành trong kỳ, Chính phủ phải căn cứ vào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mức độ thâm hụt NSNN"
+        },
+        {
+          "key": "B",
+          "text": "Mức độ viện trợ của nước ngoài"
+        },
+        {
+          "key": "C",
+          "text": "Nhu cầu mở rộng đầu tư công cộng"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "17",
+      "number": "17",
+      "section": "II. Thu ngân sách nhà nước",
+      "type": "single",
+      "question": "Khoản thu từ vay nợ của Chính phủ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mang tính hoàn trả trực tiếp"
+        },
+        {
+          "key": "B",
+          "text": "Không mang tính hoàn trả trực tiếp"
+        },
+        {
+          "key": "C",
+          "text": "Luôn nhằm mục đích bù đắp thâm hụt NSNN"
+        },
+        {
+          "key": "D",
+          "text": "Cả a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thu ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "18",
+      "number": "18",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Thuế:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khoản đóng góp không mang tính chất bắt buộc"
+        },
+        {
+          "key": "B",
+          "text": "Không mang tính hoàn trả trực tiếp"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "19",
+      "number": "19",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Trong thuế đánh vào hàng hoá, dịch vụ, người chịu thuế là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người bán hàng trung gian"
+        },
+        {
+          "key": "B",
+          "text": "Người bán hàng cuối cùng"
+        },
+        {
+          "key": "C",
+          "text": "Người mua hàng"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "20",
+      "number": "20",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Người nộp thuế là khái niệm dùng để chỉ người chịu thuế",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng"
+        },
+        {
+          "key": "B",
+          "text": "Sai (vì 2 kniem khác nhau)"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "21",
+      "number": "21",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Người nộp thuế và người chịu thuế là một trong:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế tài sản"
+        },
+        {
+          "key": "B",
+          "text": "Thuế hàng hoá, dịch vụ"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "22",
+      "number": "22",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Người nộp thuế và người chịu thuế là một trong:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế tài sản"
+        },
+        {
+          "key": "B",
+          "text": "Thuế thu nhập"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "23",
+      "number": "23",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Vai trò quan trọng nhất của thuế tiêu thụ đặc biệt là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng thu ngân sách nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Hạn chế tiêu dùng các mặt hàng không khuyến khích"
+        },
+        {
+          "key": "C",
+          "text": "Kích thích sản xuất"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "24",
+      "number": "24",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Thuế suất lũy tiến từng phần đảm bảo nguyên tắc đánh thuế nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nguyên tắc ổn định"
+        },
+        {
+          "key": "B",
+          "text": "Nguyên tắc công bằng"
+        },
+        {
+          "key": "C",
+          "text": "Nguyên tắc hiệu quả"
+        },
+        {
+          "key": "D",
+          "text": "Rõ ràng, minh bạch"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "25",
+      "number": "25",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Trong những câu sau đây, câu nào KHÔNG đúng với bản chất thu nhập chịu thuế thu nhập doanh nghiệp của một doanh nghiệp Việt Nam",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thu nhập chịu thuế là thu nhập nhận được sau khi đã trừ đi các chi phí thực tế trong kỳ"
+        },
+        {
+          "key": "B",
+          "text": "Thu nhập chịu thuế là thu nhập bao gồm cả giá trị tăng thêm của giá trị thị trường của doanh nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Thu nhập chịu thuế bao gồm cả thu nhập phát sinh ở nước ngoài"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "26",
+      "number": "26",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Thông thường giá tính thuế nhập khẩu được áp dụng theo",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảng giá tối thiểu của nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Giá thị trường"
+        },
+        {
+          "key": "C",
+          "text": "Giá hợp đồng"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "27",
+      "number": "27",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Thông thường giá tính thuế chuyển quyền sử dụng đất được áp dụng theo",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảng giá tối thiểu của Nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Giá thị trường"
+        },
+        {
+          "key": "C",
+          "text": "Giá hợp đồng"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "28",
+      "number": "28",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Loại thuế nào KHÔNG được tính vào **doanh thu thuần** của doanh nghiệp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế thu nhập doanh nghiệp"
+        },
+        {
+          "key": "B",
+          "text": "Thuế xuất khẩu"
+        },
+        {
+          "key": "C",
+          "text": "Thuế tiêu thụ đặc biệt"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "29",
+      "number": "29",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Chính sách ưu đãi thuế nhằm khuyến khích xuất khẩu qui định trong luật thuế giá trị gia tăng áp dụng cho hàng hoá xuất nhập khẩu được thể hiện",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp xuất khẩu không phải nộp thuế"
+        },
+        {
+          "key": "B",
+          "text": "Không thuộc đối tượng chịu thuế"
+        },
+        {
+          "key": "C",
+          "text": "Thuế suất bằng 0%"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "30",
+      "number": "30",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Khi mua hàng và nộp thuế giá trị gia tăng, giá tính thuế sẽ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá bán chưa có thuế"
+        },
+        {
+          "key": "B",
+          "text": "Giá bán đã có thuế"
+        },
+        {
+          "key": "C",
+          "text": "Giá thanh toán"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "31",
+      "number": "31",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Giá trị gia tăng để tính thuế GTGT của doanh nghiệp được tính bằng tổng doanh thu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trừ đi chi phí lao động và vốn"
+        },
+        {
+          "key": "B",
+          "text": "Trừ đi khấu hao"
+        },
+        {
+          "key": "C",
+          "text": "Trừ đi giá trị hàng hoá mua ngoài"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "32",
+      "number": "32",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Tính hiệu quả trong tiêu thức xây dựng hệ thống thuế hiện đại được hiểu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm tối thiểu những tác động tiêu cực của thuế trong phân bổ nguồn lực vốn đã đạt hiệu quả"
+        },
+        {
+          "key": "B",
+          "text": "Tổng số thuế thu được nhiều nhất với chi phí thu thuế của cơ quan thuế là thấp nhất"
+        },
+        {
+          "key": "C",
+          "text": "Chi phí gián tiếp của người nộp thuế là thấp nhất"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        },
+        {
+          "key": "E",
+          "text": "b và c"
+        },
+        {
+          "key": "F",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "F"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "33",
+      "number": "33",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Tính công bằng trong tiêu thức xây dựng hệ thống thuế hiện đại được hiểu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Công bằng theo lợi ích"
+        },
+        {
+          "key": "B",
+          "text": "Những người có thu nhập, điều kiện ngang nhau thì có gánh nặng thuế như nhau"
+        },
+        {
+          "key": "C",
+          "text": "Những người có thu nhập, điều kiện khác nhau thì có gánh nặng thuế khác nhau"
+        },
+        {
+          "key": "D",
+          "text": "Người giàu phải nộp thuế nhiều hơn người nghèo, tỷ lệ thuận với chênh lệch thu nhập"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "34",
+      "number": "34",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Luật thuế Thu nhập cá nhân quy định \"Người chi trả thu nhập cao có nghĩa vụ trích nộp thuế thu nhập cho nhà nước\" xuất phát từ nguyên tắc đánh thuế nào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nguyên tắc công bằng"
+        },
+        {
+          "key": "B",
+          "text": "Nguyên tắc đơn giản"
+        },
+        {
+          "key": "C",
+          "text": "Nguyên tắc trung lập"
+        },
+        {
+          "key": "D",
+          "text": "Nguyên tắc rõ ràng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "35",
+      "number": "35",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Đối tượng nào sau đâu KHÔNG thuộc diện chịu thuế nhập khẩu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hàng hoá nhập khẩu làm hàng mẫu, quảng cáo, dự hội chợ triển lãm"
+        },
+        {
+          "key": "B",
+          "text": "Hàng hoá từ nước ngoài nhập khẩu vào khu chế xuất, doanh nghiệp chế xuất"
+        },
+        {
+          "key": "C",
+          "text": "Hàng là quà biếu, quà tặng vượt quá tiêu chuẩn"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "36",
+      "number": "36",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Loại thuế nào sau đây áp dụng bảng giá tối thiểu khi tính thuế:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế đánh vào thu nhập chuyển quyền sử dụng đất"
+        },
+        {
+          "key": "B",
+          "text": "Thuế NK (cấy ni thì tính thuế thôi rồi, có khi 200% lun =))"
+        },
+        {
+          "key": "C",
+          "text": "Thuế giá trị gia tăng và thuế TTĐB"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        },
+        {
+          "key": "E",
+          "text": "a, b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "37",
+      "number": "37",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Thuế được coi là có vai trò quan trọng đối với nền kinh tế bởi vì",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế là nguồn thu chủ yếu của Ngân sách Nhà nước và là công cụ quản lý và điều tiết vĩ mô nền KTQD."
+        },
+        {
+          "key": "B",
+          "text": "Thuế là công cụ để kích thích nhập khẩu dây chuyền máy móc và thu hút đầu tư nước ngoài vào Việt Nam, đặc biệt trong giai đoạn công nghiệp hoá, hiện đại hoá hiện nay"
+        },
+        {
+          "key": "C",
+          "text": "Chính sách thuế là một trong những nội dung cơ bản của chính sách tài chính quốc gia"
+        },
+        {
+          "key": "D",
+          "text": "Việc quy định nghĩa vụ đóng góp về Thuế thường được Luật định"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "38",
+      "number": "38",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Khoản mục nào sau đây được đưa vào chi phí hợp lý của doanh nghiệp khi tính thu nhập chịu thuế",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế xuất nhập khẩu"
+        },
+        {
+          "key": "B",
+          "text": "Thuế thu nhập doanh nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Các khoản tiền phạt mà doanh nghiệp phải nộp"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "39",
+      "number": "39",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Nam mua chiếc xe đạp với giá thanh toán là 1.045.000 đồng, thuế suất thuế giá trị gia tăng đối với xe đạp là 10%. Số thuế giá trị gia tăng Nam phải chịu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "90.000"
+        },
+        {
+          "key": "B",
+          "text": "95.000"
+        },
+        {
+          "key": "C",
+          "text": "104.500"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Giá thanh toán đã gồm VAT 10%: giá chưa thuế $= 1\\,045\\,000 / 1{,}1 = 950\\,000$; VAT $= 950\\,000 \\times 10\\% = 95\\,000$ đồng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "40",
+      "number": "40",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Thuế GTGT có thể xếp cùng nhóm với sắc thuế nào sau đây",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế xuất nhập khẩu"
+        },
+        {
+          "key": "B",
+          "text": "Thuế thu nhập cá nhân"
+        },
+        {
+          "key": "C",
+          "text": "Thuế thu nhập doanh nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "Thuế nhà đất"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "41",
+      "number": "41",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Loại thuế nào dưới đây là thuế trực thu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế tiêu thụ đặc biệt"
+        },
+        {
+          "key": "B",
+          "text": "Thuế xuất nhập khẩu"
+        },
+        {
+          "key": "C",
+          "text": "Thuế thu nhập doanh nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "42",
+      "number": "42",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Thuế tài sản bao gồm loại thuế nào dưới đây",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế nhà đất"
+        },
+        {
+          "key": "B",
+          "text": "Thuế giá trị gia tăng"
+        },
+        {
+          "key": "C",
+          "text": "Thuế tiêu thụ đặc biệt"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "43",
+      "number": "43",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Đối tượng không thuộc diện chịu thuế được sự ưu đãi nào về thuế",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thấp nhất"
+        },
+        {
+          "key": "B",
+          "text": "Không được ưu đãi thuế"
+        },
+        {
+          "key": "C",
+          "text": "Cao nhất"
+        },
+        {
+          "key": "D",
+          "text": "Tuỳ theo từng luật thuế"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "44",
+      "number": "44",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Đối tượng được hoàn thuế được sự ưu đãi nào về thuế",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thấp nhất"
+        },
+        {
+          "key": "B",
+          "text": "Không được ưu đãi thuế"
+        },
+        {
+          "key": "C",
+          "text": "Cao nhất"
+        },
+        {
+          "key": "D",
+          "text": "Tuỳ theo từng luật thuế"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "45",
+      "number": "45",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Thuế suất thuế tiêu thụ đặc biệt là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế suất luỹ tiến từng phần"
+        },
+        {
+          "key": "B",
+          "text": "Thuế suất luỹ tiến toàn phần"
+        },
+        {
+          "key": "C",
+          "text": "Thuế suất cao"
+        },
+        {
+          "key": "D",
+          "text": "Thuế suất thấp"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "46",
+      "number": "46",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Những đặc điểm nào sau đây KHÔNG đúng với bản chất của thuế",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế mang tính cưỡng chế"
+        },
+        {
+          "key": "B",
+          "text": "Thuế là một phần thu nhập của các tầng lớp dân cư bắt buộc chuyển giao cho Nhà nước"
+        },
+        {
+          "key": "C",
+          "text": "Không mang tính chất hoàn trả trực tiếp."
+        },
+        {
+          "key": "D",
+          "text": "Thuế là một loại giá mà người dân phải trả khi sử dụng hàng hoá công cộng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "47",
+      "number": "47",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Để tăng thu NSNN về thuế, Nhà nước cần phải:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mở rộng diện đánh thuế"
+        },
+        {
+          "key": "B",
+          "text": "Tăng thuế suất càng cao càng tốt"
+        },
+        {
+          "key": "C",
+          "text": "cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "48",
+      "number": "48",
+      "section": "III. Thuế",
+      "type": "single",
+      "question": "Nguy cơ trốn thuế xuất hiện trong thuế thu nhập áp dụng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế suất lũy tiến từng phần"
+        },
+        {
+          "key": "B",
+          "text": "Thuế suất luỹ tiến toàn phần"
+        },
+        {
+          "key": "C",
+          "text": "Không có đáp án đúng"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Thuế"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "49",
+      "number": "49",
+      "section": "IV. Chi ngân sách nhà nước",
+      "type": "single",
+      "question": "Để đánh giá hiệu quả chi NSNN, người ta có thể sử dụng chỉ tiêu nào dưới đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời gian thu hồi vốn"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ suất lợi nhuận trên vốn đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "Sự ổn định chính trị-xã hội"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ số tăng GDP"
+        },
+        {
+          "key": "E",
+          "text": "Đáp án c và d"
+        },
+        {
+          "key": "F",
+          "text": "Cả a,b,c và d"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chi ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "50",
+      "number": "50",
+      "section": "IV. Chi ngân sách nhà nước",
+      "type": "single",
+      "question": "Để đánh giá hiệu quả chi NSNN, người ta dùng các chỉ tiêu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời gian thu hồi vốn;"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ số tăng GDP"
+        },
+        {
+          "key": "C",
+          "text": "Hiệu quả sử dụng vốn đầu tư ICOR"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chi ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "51",
+      "number": "51",
+      "section": "IV. Chi ngân sách nhà nước",
+      "type": "single",
+      "question": "Chi NSNN cho hoạt động đầu tư được phê chuẩn bởi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bộ Kế hoạch và Đầu tư"
+        },
+        {
+          "key": "B",
+          "text": "Quốc hội"
+        },
+        {
+          "key": "C",
+          "text": "Chính phủ"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chi ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "52",
+      "number": "52",
+      "section": "V. Cán cân ngân sách nhà nước",
+      "type": "single",
+      "question": "Nội dung của nguyên tắc cân đối NSNN là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổng thu lớn hơn tổng chi và có tích lũy"
+        },
+        {
+          "key": "B",
+          "text": "Tổng chi lớn hơn tổng thu"
+        },
+        {
+          "key": "C",
+          "text": "Chi thường xuyên lớn hơn thu thường xuyên"
+        },
+        {
+          "key": "D",
+          "text": "Thu thường xuyên lớn hơn chi thường xuyên và có tích luỹ"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Cán cân ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "53",
+      "number": "53",
+      "section": "V. Cán cân ngân sách nhà nước",
+      "type": "single",
+      "question": "Mức độ vay nợ của ngân sách nhà nước phụ thuộc trực tiếp vào những yếu tố nào sau đây",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhu cầu chi tiêu của chính phủ"
+        },
+        {
+          "key": "B",
+          "text": "Tổng sản phẩm quốc nội"
+        },
+        {
+          "key": "C",
+          "text": "Hiệu quả chi tiêu của chính phủ"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        },
+        {
+          "key": "E",
+          "text": "Đáp án a, b và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Cán cân ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "54",
+      "number": "54",
+      "section": "V. Cán cân ngân sách nhà nước",
+      "type": "single",
+      "question": "Biện pháp nào được sử dụng phổ biến nhất để bù đắp bội chi NSNN",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phát hành tiền"
+        },
+        {
+          "key": "B",
+          "text": "Phát hành tín phiếu kho bạc"
+        },
+        {
+          "key": "C",
+          "text": "Phát hành tín phiếu NHTW"
+        },
+        {
+          "key": "D",
+          "text": "Phát hành trái phiếu Chính phủ"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Cán cân ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "55",
+      "number": "55",
+      "section": "V. Cán cân ngân sách nhà nước",
+      "type": "single",
+      "question": "Biện pháp nào được sử dụng phổ biến nhất để bù đắp bội chi NSNN ở Việt Nam trong những năm 1990",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phát hành tiền"
+        },
+        {
+          "key": "B",
+          "text": "Thực hiện nghiệp vụ thị trường mở"
+        },
+        {
+          "key": "C",
+          "text": "Phát hành tín phiếu NHTW"
+        },
+        {
+          "key": "D",
+          "text": "Vay nợ"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Cán cân ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "56",
+      "number": "56",
+      "section": "V. Cán cân ngân sách nhà nước",
+      "type": "single",
+      "question": "Chỉ số bội chi NSNN đuợc đo bằng tỷ số giữa số vay nợ trong năm ngân sách với",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổng chi NSNN"
+        },
+        {
+          "key": "B",
+          "text": "Tổng thu nhập quốc nội (GDP)"
+        },
+        {
+          "key": "C",
+          "text": "Tổng thu nhập quốc dân"
+        },
+        {
+          "key": "D",
+          "text": "Tổng thu NSNN"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Cán cân ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "57",
+      "number": "57",
+      "section": "V. Cán cân ngân sách nhà nước",
+      "type": "single",
+      "question": "Bội chi ngân sách Nhà nước cao và liên tục trong nhiều năm có thể dẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cán cân thương mại nghiêng về phía nhập siêu"
+        },
+        {
+          "key": "B",
+          "text": "Cán cân thương mại nghiêng về phía xuất siêu"
+        },
+        {
+          "key": "C",
+          "text": "Không tác động đến cán cân thương mại"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Cán cân ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "58",
+      "number": "58",
+      "section": "V. Cán cân ngân sách nhà nước",
+      "type": "single",
+      "question": "Tác động của bội chi ngân sách Nhà nước cao và liên tục trong nhiều năm là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng lãi suất thị trường"
+        },
+        {
+          "key": "B",
+          "text": "Làm giảm lãi suất thị trường"
+        },
+        {
+          "key": "C",
+          "text": "Làm thâm hụt cán cân thương mại"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án b và c"
+        },
+        {
+          "key": "E",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Cán cân ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "59",
+      "number": "59",
+      "section": "V. Cán cân ngân sách nhà nước",
+      "type": "single",
+      "question": "Khoản thu nào dưới đây được dùng cho chi thường xuyên",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tín phiếu Kho bạc"
+        },
+        {
+          "key": "B",
+          "text": "Trái phiếu Chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Phí và lệ phí"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các phương án trên"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Cán cân ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "60",
+      "number": "60",
+      "section": "V. Cán cân ngân sách nhà nước",
+      "type": "single",
+      "question": "Giải pháp khắc phục bội chi ngân sách Nhà nước nào ảnh hưởng đến lượng tiền cung ứng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phát hành thêm tiền mặt vào lưu thông"
+        },
+        {
+          "key": "B",
+          "text": "Phát hành trái phiếu Chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Cán cân ngân sách nhà nước"
+      ],
+      "difficulty": "easy"
+    }
+  ]
+}

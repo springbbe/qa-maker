@@ -1,0 +1,1583 @@
+{
+  "format": "qa-maker",
+  "version": 1,
+  "title": "Chương I. Tổng quan tài chính tiền tệ",
+  "subject": "Tài chính tiền tệ",
+  "description": "Chương I. Tổng quan tài chính tiền tệ trong file “AAA Class – Đề trắc nghiệm Tài chính Tiền tệ” (Tiền tệ ngân hàng – ĐH Ngoại thương, studocu). 45 câu trắc nghiệm; đáp án theo chữ đỏ đánh dấu trong file, số câu giữ nguyên như trong file để dễ đối chiếu.",
+  "language": "vi",
+  "passages": [],
+  "questions": [
+    {
+      "id": "1",
+      "number": "1",
+      "section": "I. Tổng quan về tiền tệ",
+      "type": "single",
+      "question": "Để một hàng hoá có thể trở thành tiền, hàng hoá đó phải:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do chính phủ sản xuất ra"
+        },
+        {
+          "key": "B",
+          "text": "Được chấp nhận rộng rãi làm phương tiện thanh toán"
+        },
+        {
+          "key": "C",
+          "text": "Được đảm bảo bằng vàng hoặc bạc"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "2",
+      "number": "2",
+      "section": "I. Tổng quan về tiền tệ",
+      "type": "single",
+      "question": "Tài sản nào sau đây có tính lỏng cao nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nguyên liệu, vật liệu trong kho"
+        },
+        {
+          "key": "B",
+          "text": "Chứng khoán"
+        },
+        {
+          "key": "C",
+          "text": "Khoản phải thu khách hàng"
+        },
+        {
+          "key": "D",
+          "text": "Ngoại tệ gửi ngân hàng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "3",
+      "number": "3",
+      "section": "I. Tổng quan về tiền tệ",
+      "type": "single",
+      "question": "Sức mua của đồng Việt nam bị giảm sút khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá hàng hoá lương thực, thực phẩm tăng."
+        },
+        {
+          "key": "B",
+          "text": "Lạm phát xảy ra"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "4",
+      "number": "4",
+      "section": "I. Tổng quan về tiền tệ",
+      "type": "single",
+      "question": "Sức mua của đồng Việt nam bị giảm sút khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đồng đô la Mỹ lên giá."
+        },
+        {
+          "key": "B",
+          "text": "Giá cả trung bình tăng"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "5",
+      "number": "5",
+      "section": "I. Tổng quan về tiền tệ",
+      "type": "single",
+      "question": "Tính thanh khoản của một tài sản là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mức độ dễ dàng mà tài sản đó có thể chuyển đổi thành tiền"
+        },
+        {
+          "key": "B",
+          "text": "Khả năng tài sản đó có thể sinh lời"
+        },
+        {
+          "key": "C",
+          "text": "Mức độ dễ dàng mà tài sản đó có thể chuyển đổi thành cổ phiếu thường"
+        },
+        {
+          "key": "D",
+          "text": "Số tiền mà tài sản đó có thể bán được."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "6",
+      "number": "6",
+      "section": "I. Tổng quan về tiền tệ",
+      "type": "single",
+      "question": "Sắp xếp những tài sản sau theo tính lỏng giảm dần: 1. Tài khoản vãng lai; 2. Thẻ tíndụng; 3. Tiền; 4. Cổ phiếu; 5. Tiền gửi tiết kiệm mệnh giá nhỏ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 - 1 - 2 - 5 - 4"
+        },
+        {
+          "key": "B",
+          "text": "3 - 1 - 5 - 2 – 4"
+        },
+        {
+          "key": "C",
+          "text": "3 - 5 - 1 - 2 – 4"
+        },
+        {
+          "key": "D",
+          "text": "3 - 2 - 1 - 5 - 4"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "7",
+      "number": "7",
+      "section": "I. Tổng quan về tiền tệ",
+      "type": "single",
+      "question": "Hiện tượng “nền kinh tế tiền mặt”:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có lợi cho nền kinh tế"
+        },
+        {
+          "key": "B",
+          "text": "Có nguồn gốc từ tỷ lệ dự trữ bắt buộc cao"
+        },
+        {
+          "key": "C",
+          "text": "Có hại cho nền kinh tế"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "8",
+      "number": "8",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Tiền giấy ngày nay:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ chiếm một tỷ trọng nhỏ trong tổng các phương tiện thanh toán"
+        },
+        {
+          "key": "B",
+          "text": "Có thể được in bởi các ngân hàng thương mại"
+        },
+        {
+          "key": "C",
+          "text": "Được phép đổi ra vàng theo tỷ lệ do luật định"
+        },
+        {
+          "key": "D",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "9",
+      "number": "9",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Tiền giấy lưu hành ở Việt nam ngày nay:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vẫn có thể đổi ra vàng theo một tỷ lệ nhất định do Ngân hàng nhà nước qui định"
+        },
+        {
+          "key": "B",
+          "text": "Có giá trị danh nghĩa lớn hơn nhiều so với giá trị thực của nó"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "10",
+      "number": "10",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Hình thức thanh toán nào sau đây cho phép người sử dụng “tiêu tiền trước, trả tiền sau”:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thanh toán bằng thẻ ghi nợ (debit card)"
+        },
+        {
+          "key": "B",
+          "text": "Thanh toán bằng thẻ tín dụng (credit card)"
+        },
+        {
+          "key": "C",
+          "text": "Thanh toán bằng séc doanh nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "Thanh toán bằng séc du lịch."
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "11",
+      "number": "11",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Hoạt động thanh toán thẻ phát triển làm cho:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ nắm giữ tiền mặt tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ nắm giữ tiền mặt giảm"
+        },
+        {
+          "key": "C",
+          "text": "Tốc độ lưu thông tiền tệ tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "12",
+      "number": "12",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Tiền pháp định là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Séc"
+        },
+        {
+          "key": "B",
+          "text": "Không thể chuyển đổi sang kim loại quý hiếm"
+        },
+        {
+          "key": "C",
+          "text": "Thẻ tín dụng"
+        },
+        {
+          "key": "D",
+          "text": "Tiền xu"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "13",
+      "number": "13",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Thẻ ghi nợ (debit card):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thể dùng để thanh toán thay tiền mặt tại các điểm chấp nhận thẻ"
+        },
+        {
+          "key": "B",
+          "text": "Là phương tiện để vay nợ ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "14",
+      "number": "14",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Nhận định nào dưới đây là đúng với séc thông thường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Séc là một dạng tiền tệ vì nó được chấp nhận chung trong trao đổi hàng hoá và trả nợ"
+        },
+        {
+          "key": "B",
+          "text": "Séc sẽ không có giá trị thanh toán nếu số tiền ghi trên séc vượt quá số dư trên tài khoản séc trừ khi có qui định khác"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "15",
+      "number": "15",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Điều kiện tối thiểu để một dạng tiền tệ mới được chấp nhận là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự biến động về giá trị của nó có thể kiểm soát được"
+        },
+        {
+          "key": "B",
+          "text": "Nó không bị giảm giá trị theo thời gian"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "16",
+      "number": "16",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Tiền hàng hoá (Hóa tệ) là loại tiền:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thể sử dụng như là một hàng hoá thông thường"
+        },
+        {
+          "key": "B",
+          "text": "Không chứa đầy đủ giá trị trong nó"
+        },
+        {
+          "key": "C",
+          "text": "Được pháp luật bảo hộ"
+        },
+        {
+          "key": "D",
+          "text": "Không có phương án đúng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "17",
+      "number": "17",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Thẻ credit là loại thẻ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phải nạp tiền vào tài khoản mới sử dụng được"
+        },
+        {
+          "key": "B",
+          "text": "Không cho phép rút tiền tại máy ATM"
+        },
+        {
+          "key": "C",
+          "text": "Cho phép mua hàng rồi trả sau"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "18",
+      "number": "18",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Giá trị lưu thông của tiền giấy có được là nhờ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trị nội tại của đồng tiền"
+        },
+        {
+          "key": "B",
+          "text": "Sự khan hiếm của tiền giấy"
+        },
+        {
+          "key": "C",
+          "text": "Pháp luật quy định"
+        },
+        {
+          "key": "D",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "19",
+      "number": "19",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Trong các chế độ tiền tệ, chế độ lưu thông tiền giấy:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ra đời sớm nhất"
+        },
+        {
+          "key": "B",
+          "text": "Ra đời muộn nhất"
+        },
+        {
+          "key": "C",
+          "text": "Có tính ổn định cao nhất"
+        },
+        {
+          "key": "D",
+          "text": "Không có lạm phát"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "20",
+      "number": "20",
+      "section": "II. Các hình thái và cấu trúc cung tiền tệ",
+      "type": "single",
+      "question": "Hoá tệ khác tiền dấu hiệu ở đặc điểm :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hoá tệ có giá trị sử dụng lớn hơn giá trị"
+        },
+        {
+          "key": "B",
+          "text": "Hiện nay hoá tệ không còn tồn tại"
+        },
+        {
+          "key": "C",
+          "text": "Hoá tệ phải là kim loại"
+        },
+        {
+          "key": "D",
+          "text": "Hoá tệ có thể tự động rút khỏi lưu thông"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các hình thái và cấu trúc cung tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "21",
+      "number": "21",
+      "section": "III. Các chức năng của tiền tệ",
+      "type": "single",
+      "question": "Trong các chức năng của tiền tệ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chức năng phương tiện trao đổi phản ánh bản chất của tiền tệ"
+        },
+        {
+          "key": "B",
+          "text": "Chức năng cất trữ giá trị là chức năng chỉ thấy ở tiền tệ"
+        },
+        {
+          "key": "C",
+          "text": "Chức năng tiền tệ thế giới là chức năng quan trọng nhất"
+        },
+        {
+          "key": "D",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các chức năng của tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "22",
+      "number": "22",
+      "section": "III. Các chức năng của tiền tệ",
+      "type": "single",
+      "question": "Khi thực hiện chức năng nào sau đây, tiền KHÔNG cần hiện diện thực tế",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thước đo giá trị"
+        },
+        {
+          "key": "B",
+          "text": "Phương tiện thanh toán"
+        },
+        {
+          "key": "C",
+          "text": "Phương tiện trao đổi"
+        },
+        {
+          "key": "D",
+          "text": "Phương tiện cất trữ"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các chức năng của tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "23",
+      "number": "23",
+      "section": "III. Các chức năng của tiền tệ",
+      "type": "single",
+      "question": "Khi doanh nghiệp thanh toán tiền mua hàng thì tiền tệ đã phát huy chức năng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trao đổi"
+        },
+        {
+          "key": "B",
+          "text": "Thanh toán"
+        },
+        {
+          "key": "C",
+          "text": "Thước đo giá trị"
+        },
+        {
+          "key": "D",
+          "text": "Cất trữ"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các chức năng của tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "24",
+      "number": "24",
+      "section": "III. Các chức năng của tiền tệ",
+      "type": "single",
+      "question": "Trong giao dịch nào sau đây, tiền thực hiện chức năng trao đổi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chuyển tiền qua tài khoản ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Mua hàng tại siêu thị"
+        },
+        {
+          "key": "C",
+          "text": "Rút tiền từ máy ATM"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án trên"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các chức năng của tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "25",
+      "number": "25",
+      "section": "III. Các chức năng của tiền tệ",
+      "type": "single",
+      "question": "Khi doanh nghiệp lập bảng cân đối kế toán thì tiền tệ phát huy chức năng nào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trao đổi"
+        },
+        {
+          "key": "B",
+          "text": "Thanh toán"
+        },
+        {
+          "key": "C",
+          "text": "Thước đo giá trị"
+        },
+        {
+          "key": "D",
+          "text": "Cất trữ"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các chức năng của tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "26",
+      "number": "26",
+      "section": "III. Các chức năng của tiền tệ",
+      "type": "single",
+      "question": "Để thực hiện tốt chức năng cất trữ giá trị",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền tệ phải có giá trị ổn định"
+        },
+        {
+          "key": "B",
+          "text": "Phải là tiền vàng"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các chức năng của tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "27",
+      "number": "27",
+      "section": "III. Các chức năng của tiền tệ",
+      "type": "single",
+      "question": "Nền kinh tế cần tiền để thỏa mãn nhu cầu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giao dịch."
+        },
+        {
+          "key": "B",
+          "text": "Dự phòng."
+        },
+        {
+          "key": "C",
+          "text": "Đầu tư."
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a, b và c."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các chức năng của tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "28",
+      "number": "28",
+      "section": "III. Các chức năng của tiền tệ",
+      "type": "single",
+      "question": "Khái niệm “chi phí giao dịch do không có sự trùng khớp về nhu cầu”",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cao hơn khi có sự xuất hiện của tiền"
+        },
+        {
+          "key": "B",
+          "text": "Thấp hơn khi có sự xuất hiện của tiền"
+        },
+        {
+          "key": "C",
+          "text": "Do các bên giao dịch quy định"
+        },
+        {
+          "key": "D",
+          "text": "Do pháp luật quy định"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các chức năng của tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "29",
+      "number": "29",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Các quan hệ tài chính",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xuất hiện chủ yếu trong khâu phân phối lại"
+        },
+        {
+          "key": "B",
+          "text": "Gắn liền với việc phân bổ các nguồn vốn tiền tệ trong nền kinh tế"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "30",
+      "number": "30",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Tài chính doanh nghiệp thuộc loại",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quan hệ tài chính hoàn trả có điều kiện"
+        },
+        {
+          "key": "B",
+          "text": "Quan hệ tài chính không hoàn trả"
+        },
+        {
+          "key": "C",
+          "text": "Quan hệ tài chính nội bộ"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "31",
+      "number": "31",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Tín dụng thuộc loại",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quan hệ tài chính hoàn trả có điều kiện"
+        },
+        {
+          "key": "B",
+          "text": "Quan hệ tài chính có hoàn trả"
+        },
+        {
+          "key": "C",
+          "text": "Quan hệ tài chính nội bộ"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "32",
+      "number": "32",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Bảo hiểm thuộc loại",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quan hệ tài chính hoàn trả có điều kiện"
+        },
+        {
+          "key": "B",
+          "text": "Quan hệ tài chính có hoàn trả"
+        },
+        {
+          "key": "C",
+          "text": "Quan hệ tài chính không hoàn trả"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "33",
+      "number": "33",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Tài chính là quan hệ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trao đổi hàng hoá trực tiếp"
+        },
+        {
+          "key": "B",
+          "text": "Phân phối trong kênh mua bán hàng hoá"
+        },
+        {
+          "key": "C",
+          "text": "Phân phối nguồn lực giữa các chủ thể kinh tế"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "34",
+      "number": "34",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Xét về thực chất, quan hệ tài chính là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quá trình tiêu dùng hàng hoá"
+        },
+        {
+          "key": "B",
+          "text": "Quá trình chuyển dịch các nguồn vốn"
+        },
+        {
+          "key": "C",
+          "text": "Quá trình sản xuất"
+        },
+        {
+          "key": "D",
+          "text": "Quá trình mua bán"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "35",
+      "number": "35",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Quan hệ nào dưới đây là quan hệ tài chính",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vay nợ"
+        },
+        {
+          "key": "B",
+          "text": "Nộp thuế"
+        },
+        {
+          "key": "C",
+          "text": "Vận tải"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "36",
+      "number": "36",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Quan hệ tài chính luôn gắn liền với",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hàng hoá"
+        },
+        {
+          "key": "B",
+          "text": "Sản xuất"
+        },
+        {
+          "key": "C",
+          "text": "Mua bán"
+        },
+        {
+          "key": "D",
+          "text": "Tiền tệ"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "37",
+      "number": "37",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Tài chính không thể ra đời nếu thiếu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nền kinh tế hàng hoá"
+        },
+        {
+          "key": "B",
+          "text": "Nền kinh tế hàng hoá tiền tệ"
+        },
+        {
+          "key": "C",
+          "text": "Nền kinh tế tri thức"
+        },
+        {
+          "key": "D",
+          "text": "Nền kinh tế thị trường"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "38",
+      "number": "38",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Trong các loại quan hệ sau, quan hệ nào KHÔNG phải là quan hệ tài chính",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nộp tiền học phí"
+        },
+        {
+          "key": "B",
+          "text": "Chuyển nhượng hoá đơn thương mại"
+        },
+        {
+          "key": "C",
+          "text": "Mua bảo hiểm nhân thọ"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "39",
+      "number": "39",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Muốn thoả mãn định nghĩa về tài chính, quỹ tiền tệ phải là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một quỹ tiền tệ có tính độc lập"
+        },
+        {
+          "key": "B",
+          "text": "Một quỹ tiền tệ tập trung"
+        },
+        {
+          "key": "C",
+          "text": "Một quỹ ngoại tệ mạnh"
+        },
+        {
+          "key": "D",
+          "text": "a, b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "40",
+      "number": "40",
+      "section": "IV. Tổng quan về tài chính",
+      "type": "single",
+      "question": "Quỹ lương do doanh nghiệp lập ra có phải là quỹ tiền tệ trong tài chính không",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không phải do quỹ này không phải là quỹ tập trung"
+        },
+        {
+          "key": "B",
+          "text": "Không phải do quỹ này quá nhỏ về quy mô"
+        },
+        {
+          "key": "C",
+          "text": "Nó là quỹ tiền tệ do nó được lập ra nhằm trữ tiền"
+        },
+        {
+          "key": "D",
+          "text": "Nó là quỹ tiền tệ do nó nhằm phục vụ trả lương cho nhân viên"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "41",
+      "number": "41",
+      "section": "V. Hệ thống tài chính",
+      "type": "single",
+      "question": "Nhà nước tham gia vào quá trình phân phối tài chính với tư cách nào dưới đây",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là người tham gia phân phối lần đầu"
+        },
+        {
+          "key": "B",
+          "text": "Là người tham gia phân phối lại"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Hệ thống tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "42",
+      "number": "42",
+      "section": "V. Hệ thống tài chính",
+      "type": "single",
+      "question": "Hệ thống các quan hệ tài chính bao gồm các khâu nào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tài chính Nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Tài chính Doanh nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Trung gian tài chính"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Hệ thống tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "43",
+      "number": "43",
+      "section": "V. Hệ thống tài chính",
+      "type": "single",
+      "question": "Vai trò của tài chính Nhà nước trong hệ thống tài chính là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nền tảng"
+        },
+        {
+          "key": "B",
+          "text": "Trung gian"
+        },
+        {
+          "key": "C",
+          "text": "Tạo tính thanh khoản"
+        },
+        {
+          "key": "D",
+          "text": "Chủ đạo"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Hệ thống tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "44",
+      "number": "44",
+      "section": "V. Hệ thống tài chính",
+      "type": "single",
+      "question": "Vai trò của tài chính doanh nghiệp trong hệ thống tài chính là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nền tảng"
+        },
+        {
+          "key": "B",
+          "text": "Trung gian"
+        },
+        {
+          "key": "C",
+          "text": "Tạo tính thanh khoản"
+        },
+        {
+          "key": "D",
+          "text": "Chủ đạo"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Hệ thống tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "45",
+      "number": "45",
+      "section": "V. Hệ thống tài chính",
+      "type": "single",
+      "question": "Trong hệ thống tài chính, chủ thể được nhắc tới là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các quan hệ tài chính"
+        },
+        {
+          "key": "B",
+          "text": "Các chủ thể tài chính"
+        },
+        {
+          "key": "C",
+          "text": "Các phương thức trao đổi hàng hóa"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Hệ thống tài chính"
+      ],
+      "difficulty": "easy"
+    }
+  ]
+}

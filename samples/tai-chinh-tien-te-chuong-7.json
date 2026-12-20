@@ -1,0 +1,3265 @@
+{
+  "format": "qa-maker",
+  "version": 1,
+  "title": "Chương VII. NHTW và chính sách tiền tệ",
+  "subject": "Tài chính tiền tệ",
+  "description": "Chương VII. NHTW và chính sách tiền tệ trong file “AAA Class – Đề trắc nghiệm Tài chính Tiền tệ” (Tiền tệ ngân hàng – ĐH Ngoại thương, studocu). 92 câu trắc nghiệm; đáp án theo chữ đỏ đánh dấu trong file, số câu giữ nguyên như trong file để dễ đối chiếu.",
+  "language": "vi",
+  "passages": [],
+  "questions": [
+    {
+      "id": "1",
+      "number": "1",
+      "section": "I. Tổng quan về NHTW",
+      "type": "single",
+      "question": "Ngân hàng trung ương có nhiệm vụ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phát hành tiền"
+        },
+        {
+          "key": "B",
+          "text": "Làm trung gian thanh toán cho các ngân hàng trong nước"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về NHTW"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "2",
+      "number": "2",
+      "section": "I. Tổng quan về NHTW",
+      "type": "single",
+      "question": "Ngân hàng trung ương có nhiệm vụ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ổn định giá trị đồng nội tệ"
+        },
+        {
+          "key": "B",
+          "text": "Cung cấp vốn cho các dự án đầu tư của chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về NHTW"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "3",
+      "number": "3",
+      "section": "I. Tổng quan về NHTW",
+      "type": "single",
+      "question": "Ngân hàng trung ương có nhiệm vụ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là người cho vay cuối cùng đối với các ngân hàng thương mại"
+        },
+        {
+          "key": "B",
+          "text": "Cung cấp vốn cho các dự án đầu tư của Chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về NHTW"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "4",
+      "number": "4",
+      "section": "I. Tổng quan về NHTW",
+      "type": "single",
+      "question": "Ngân hàng trung ương ngày nay:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chịu trách nhiệm quản lý vĩ mô về hoạt động tiền tệ, tín dụng và ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Cung cấp vốn kinh doanh ban đầu cho các ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về NHTW"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "5",
+      "number": "5",
+      "section": "I. Tổng quan về NHTW",
+      "type": "single",
+      "question": "Ngân hàng trung ương có nhiệm vụ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tư vấn lĩnh vực tiền tệ ngân hàng cho Chính phủ"
+        },
+        {
+          "key": "B",
+          "text": "Cung cấp vốn cho các dự án đầu tư của Chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về NHTW"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "6",
+      "number": "6",
+      "section": "I. Tổng quan về NHTW",
+      "type": "single",
+      "question": "Theo Nghị định số 53/HĐBT của Hội đồng bộ trưởng ngày 26/3/1988, hệ thống ngân hàng Việt Nam là hệ thống ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một cấp"
+        },
+        {
+          "key": "B",
+          "text": "Hai cấp"
+        },
+        {
+          "key": "C",
+          "text": "Ba cấp"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về NHTW"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "7",
+      "number": "7",
+      "section": "I. Tổng quan về NHTW",
+      "type": "single",
+      "question": "Tại Việt Nam, chính sách tiền tệ được kiểm soát bởi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngân hàng Nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Bộ tài chính"
+        },
+        {
+          "key": "D",
+          "text": "Quốc hội"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về NHTW"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "8",
+      "number": "8",
+      "section": "I. Tổng quan về NHTW",
+      "type": "single",
+      "question": "NHTW không có chức năng nào trong các chức năng sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phát hành tiền"
+        },
+        {
+          "key": "B",
+          "text": "Quản lý hệ thống thanh toán"
+        },
+        {
+          "key": "C",
+          "text": "Kiểm soát lưu lượng tiền và tín dụng"
+        },
+        {
+          "key": "D",
+          "text": "Kiểm soát chính sách tài khóa"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Tổng quan về NHTW"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "9",
+      "number": "9",
+      "section": "II. Các phép đo lượng tiền cung ứng",
+      "type": "single",
+      "question": "Trong phép đo cung tiền M1 có các tài sản sau đây TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Công cụ phái sinh"
+        },
+        {
+          "key": "B",
+          "text": "Tiền mặt"
+        },
+        {
+          "key": "C",
+          "text": "Tiền gửi tiết kiệm phát séc"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các phép đo lượng tiền cung ứng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "10",
+      "number": "10",
+      "section": "II. Các phép đo lượng tiền cung ứng",
+      "type": "single",
+      "question": "Số nhân tiền tệ nhất thiết phải:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lớn hơn 1"
+        },
+        {
+          "key": "B",
+          "text": "Bằng 1"
+        },
+        {
+          "key": "C",
+          "text": "Nhỏ hơn 1"
+        },
+        {
+          "key": "D",
+          "text": "Tuỳ thuộc vào phép đo lượng tiền cung ứng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Các phép đo lượng tiền cung ứng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "11",
+      "number": "11",
+      "section": "III. Quá trình cung tiền",
+      "type": "single",
+      "question": "Giả định các yếu tố khác không thay đổi, lượng tiền cung ứng sẽ tăng khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "NHTW tăng tỷ lệ dự trữ bắt buộc"
+        },
+        {
+          "key": "B",
+          "text": "NHTW tăng lãi suất tái chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "NHTW mua tín phiếu Kho bạc trên thị trường mở"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Quá trình cung tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "12",
+      "number": "12",
+      "section": "III. Quá trình cung tiền",
+      "type": "single",
+      "question": "Giả định các yếu tố khác không thay đổi, số nhân tiền tệ sẽ giảm khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "NHTW giảm tỷ lệ dự trữ bắt buộc"
+        },
+        {
+          "key": "B",
+          "text": "NHTW tăng lãi suất tái chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "NHTW bán tín phiếu Kho bạc trên thị trường mở"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Quá trình cung tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "13",
+      "number": "13",
+      "section": "III. Quá trình cung tiền",
+      "type": "single",
+      "question": "Ngân hàng Trung ương bán trái phiếu chính phủ nhằm _______ dự trữ ngân hàng và ________ cung tiền",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng, tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm, giảm"
+        },
+        {
+          "key": "C",
+          "text": "Tăng, giảm"
+        },
+        {
+          "key": "D",
+          "text": "Giảm, tăng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Quá trình cung tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "14",
+      "number": "14",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Trong các mục tiêu của chính sách tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mục tiêu ổn định giá cả và giảm thất nghiệp chỉ mâu thuẫn với nhau trong ngắn hạn"
+        },
+        {
+          "key": "B",
+          "text": "Mục tiêu tăng trưởng kinh tế và tạo công ăn việc làm thống nhất với nhau"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "15",
+      "number": "15",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Trong các mục tiêu của chính sách tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mục tiêu ổn định giá cả và giảm thất nghiệp chỉ mâu thuẫn với nhau trong ngắn hạn"
+        },
+        {
+          "key": "B",
+          "text": "Mục tiêu kiềm chế lạm phát và tăng trưởng kinh tế mâu thuẫn với nhau trong dài hạn"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "16",
+      "number": "16",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Khi thực thi chính sách tiền tệ, mục tiêu tăng trưởng kinh tế luôn đi kèm với:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ổn định lãi suất"
+        },
+        {
+          "key": "B",
+          "text": "Tạo công ăn việc làm"
+        },
+        {
+          "key": "C",
+          "text": "Ổn định giá cả"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "17",
+      "number": "17",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Nếu NHTW chọn lãi suất làm mục tiêu trung gian, khi cầu tiền tăng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cung tiền sẽ tăng"
+        },
+        {
+          "key": "B",
+          "text": "Cung tiền sẽ giảm"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất sẽ tăng"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất sẽ giảm"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "18",
+      "number": "18",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Trong hệ thống mục tiêu điều hành chính sách tiền tệ có 2 hệ thống mục tiêu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mục tiêu trung gian và mục tiêu cuối cùng"
+        },
+        {
+          "key": "B",
+          "text": "Mục tiêu trung gian và mục tiêu giá cả"
+        },
+        {
+          "key": "C",
+          "text": "Mục tiêu hoạt động và mục tiêu giá cả"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "19",
+      "number": "19",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Cơ quan nào là nơi đề ra và vận hành chính sách tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính phủ"
+        },
+        {
+          "key": "B",
+          "text": "Ngân hàng Trung ương"
+        },
+        {
+          "key": "C",
+          "text": "Ngân hàng thương mại"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 phương án trên đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "20",
+      "number": "20",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Sự mâu thuẫn của các mục tiêu của chính sách tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ xuất hiện trong ngắn hạn"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ xuất hiện trong dài hạn"
+        },
+        {
+          "key": "C",
+          "text": "Xuất hiện cả trong ngắn và dài hạn"
+        },
+        {
+          "key": "D",
+          "text": "Không tồn tại"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "21",
+      "number": "21",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Mục tiêu ổn định tiền tệ, tăng trưởng kinh tế và công ăn việc làm là các mục tiêu nào của CSTT:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mục tiêu cuối cùng"
+        },
+        {
+          "key": "B",
+          "text": "Mục tiêu trung gian"
+        },
+        {
+          "key": "C",
+          "text": "Mục tiêu hoạt động"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "22",
+      "number": "22",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Mục tiêu của chính sách tiền tệ không bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kinh tế tăng trưởng cao và ổn đinh"
+        },
+        {
+          "key": "B",
+          "text": "Kim ngạch xuất khẩu tăng cao và ổn định"
+        },
+        {
+          "key": "C",
+          "text": "Lạm phát thấp và ổn định"
+        },
+        {
+          "key": "D",
+          "text": "Tỷ lệ thất nghiệp thấp và ổn định"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "23",
+      "number": "23",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Mục tiêu của chính sách tiền tệ :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Việc duy trì mức lạm phát ổn định"
+        },
+        {
+          "key": "B",
+          "text": "Việc xác định mệnh giá và cung ứng đồng tiền của một quốc gia"
+        },
+        {
+          "key": "C",
+          "text": "Một trong những chức năng quan trọng nhất của Chính phủ"
+        },
+        {
+          "key": "D",
+          "text": "Duy trì mức lạm phát thấp, ổn định và mức tăng trưởng kinh tế cao, ổn định"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "24",
+      "number": "24",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Khi tốc độ tăng trưởng kinh tế vượt quá tỷ lệ tăng trưởng bền vững",
+      "options": [
+        {
+          "key": "A",
+          "text": "NHTW sẽ duy trì mức lãi suất thấp nhằm duy trì mức tăng trưởng cao"
+        },
+        {
+          "key": "B",
+          "text": "NHTW sẽ tăng lãi suất nhằm giảm tốc độ tăng trưởng kinh tế"
+        },
+        {
+          "key": "C",
+          "text": "NHTW sẽ xác định tỷ lệ tăng trưởng bền vững mới và cố gắng duy trì tỷ lệ đó"
+        },
+        {
+          "key": "D",
+          "text": "NHTW sẽ hạ lãi suất nhằm giảm tốc độ tăng trưởng kinh tế"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "25",
+      "number": "25",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Lý do khiến NHTW thông báo các quyết định của mình ra công chúng là :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dành thời gian cho người dân để hiểu về các quyết định đó"
+        },
+        {
+          "key": "B",
+          "text": "Đa phần người dân không hiểu về chính sách tiền tệ nên không ảnh hưởng tới việc thông báo quyết định ra công chúng"
+        },
+        {
+          "key": "C",
+          "text": "Chính sách tiền tệ ổn định sẽ giảm thiểu những nghi ngờ về quyết định của NHTW"
+        },
+        {
+          "key": "D",
+          "text": "Các NHTW khác trên thế giới có thể phối hợp với các chính sách của họ"
+        },
+        {
+          "key": "E",
+          "text": "Tất cả các ý trên đều đúng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "26",
+      "number": "26",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Chính sách tiền tệ ảnh hưởng tới:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lạm phát"
+        },
+        {
+          "key": "B",
+          "text": "Sản lượng"
+        },
+        {
+          "key": "C",
+          "text": "Cả lạm phát và sản lượng"
+        },
+        {
+          "key": "D",
+          "text": "Không ảnh hưởng tới lạm phát và sản lượng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "27",
+      "number": "27",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Đâu là dấu hiệu của chính sách tiền tệ mở rộng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng lãi suất ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Tăng lãi suất cho vay qua đêm"
+        },
+        {
+          "key": "C",
+          "text": "Bán ra trái phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Mua vào trái phiếu"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "28",
+      "number": "28",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Theo mô hình AS/AD, chính sách tiền tệ mở rộng sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tổng cầu thông qua giảm lãi suất"
+        },
+        {
+          "key": "B",
+          "text": "Tăng tổng cầu thông qua tăng lãi suất"
+        },
+        {
+          "key": "C",
+          "text": "Giảm tổng cầu thông qua giảm lãi suất"
+        },
+        {
+          "key": "D",
+          "text": "Giảm tổng cầu thông qua tăng lãi suất"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "29",
+      "number": "29",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Chính sách tiền tệ thắt chặt sẽ làm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đường tổng cầu dịch trái"
+        },
+        {
+          "key": "B",
+          "text": "Đường tổng cầu dịch phải"
+        },
+        {
+          "key": "C",
+          "text": "Đường tổng cung dịch trái"
+        },
+        {
+          "key": "D",
+          "text": "Đường tổng cung dịch phải"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "Đáp án theo file. Theo mô hình AS–AD thông thường, chính sách tiền tệ thắt chặt làm đường tổng cầu dịch trái (phương án A).",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "30",
+      "number": "30",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Giả sử chính sách tiền tệ mở rộng làm giảm lãi suất danh nghĩa, nó sẽ kéo theo:p",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ lạm phát dự tính giảm"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ lạm phát dự tính tăng"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ lạm phát dự tính tăng ít hơn mức giảm lãi suất thực tế"
+        },
+        {
+          "key": "D",
+          "text": "Mức giảm lãi suất thực tế giảm ít hơn mức tăng tỷ lệ lạm phát dự tính"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "31",
+      "number": "31",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Chính sách tiền tệ KHÔNG sử dụng công cụ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghiệp vụ thị trường mở"
+        },
+        {
+          "key": "B",
+          "text": "Tái chiết khấu thương phiếu"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ dự trữ vượt mức"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "32",
+      "number": "32",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Công cụ chính sách tiền tệ nào giúp NHTW có sự chủ động cao nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ bắt buộc"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất tái chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường mở"
+        },
+        {
+          "key": "D",
+          "text": "Cả ba công cụ trên"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "33",
+      "number": "33",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Tiền dự trữ bắt buộc của ngân hàng thương mại nằm tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính ngân hàng thương mại đó"
+        },
+        {
+          "key": "B",
+          "text": "Ngân hàng Trung ương"
+        },
+        {
+          "key": "C",
+          "text": "Kho bạc Nhà nước"
+        },
+        {
+          "key": "D",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "34",
+      "number": "34",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Tiền dự trữ bắt buộc của các ngân hàng thương mại gửi ở NHNN Việt nam hiện nay:",
+      "options": [
+        {
+          "key": "A",
+          "text": "phụ thuộc vào quy mô cho vay của ngân hàng thương mại"
+        },
+        {
+          "key": "B",
+          "text": "để đảm bảo an toàn cho hoạt động ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "thực thi chính sách tiền tệ"
+        },
+        {
+          "key": "D",
+          "text": "b và c"
+        },
+        {
+          "key": "E",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "35",
+      "number": "35",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Lãi suất tái chiết khấu là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất của các khoản vay liên ngân hàng qua đêm"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất NHTM cho khách hàng tốt nhất vay"
+        },
+        {
+          "key": "C",
+          "text": "Là lãi suất do NHTW ấn định"
+        },
+        {
+          "key": "D",
+          "text": "Là lãi suất do NHTW cho các NHTM vay"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "36",
+      "number": "36",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Quy định tỷ lệ dự trữ bắt buộc nhằm mục đích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đảm bảo khả năng thanh toán"
+        },
+        {
+          "key": "B",
+          "text": "Thực hiện chính sách tiền tệ"
+        },
+        {
+          "key": "C",
+          "text": "Tăng thu nhập cho NHTM"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "37",
+      "number": "37",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Khi NHTW thông báo tăng lãi suất tái chiết khấu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất trên thị trường sẽ tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ tiết kiệm giảm"
+        },
+        {
+          "key": "C",
+          "text": "Nhu cầu đầu tư tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "38",
+      "number": "38",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Khi NHTW thông báo tăng lãi suất tái chiết khấu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất trên thị trường sẽ tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ tiết kiệm giảm"
+        },
+        {
+          "key": "C",
+          "text": "Nhu cầu đầu tư giảm"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "39",
+      "number": "39",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Lãi suất tái chiết khấu của NHTW giảm khuyến khích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các ngân hàng thương mại tăng dự trữ quá mức làm cung tiền giảm"
+        },
+        {
+          "key": "B",
+          "text": "Các ngân hàng thương mại đi vay từ NHTW nhiều hơn làm cung tiền tăng"
+        },
+        {
+          "key": "C",
+          "text": "Các ngân hàng thương mại tăng dự trữ quá mức làm cung tiền giảm"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và b"
+        },
+        {
+          "key": "E",
+          "text": "Đáp án b và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "40",
+      "number": "40",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Nếu NHTW mua trái phiếu từ công chúng sẽ làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trái phiếu và mức sinh lời của trái phiếu đó tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giá trái phiếu và mức sinh lời của trái phiếu đó giảm"
+        },
+        {
+          "key": "C",
+          "text": "Giá trái phiếu tăng và mức sinh lời của trái phiếu đó giảm"
+        },
+        {
+          "key": "D",
+          "text": "Giá trái phiếu giảm và mức sinh lời của trái phiếu đó tăng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "41",
+      "number": "41",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Nghiệp vụ NHTW bán các chứng khoán trên thị trường mở sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng dự trữ của các ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng giá các chứng khoán đó"
+        },
+        {
+          "key": "C",
+          "text": "Làm lãi suất tăng"
+        },
+        {
+          "key": "D",
+          "text": "Làm tăng cung ứng vốn trên thị trường tiền tệ"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "42",
+      "number": "42",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Công cụ nghiệp vụ thị trường mở của NHTW:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thể đảo ngược dễ dàng"
+        },
+        {
+          "key": "B",
+          "text": "Không thể đảo ngược được"
+        },
+        {
+          "key": "C",
+          "text": "Tác động là rất khó kiểm soát"
+        },
+        {
+          "key": "D",
+          "text": "Có độ trễ lớn"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "43",
+      "number": "43",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Giả sử các điều kiện khác không đổi, chính sách tiền tệ thắt chặt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có sự tăng lên của lãi suất"
+        },
+        {
+          "key": "B",
+          "text": "Có sự giảm xuống của lãi suất"
+        },
+        {
+          "key": "C",
+          "text": "Có sự tăng lên của chi NSNN"
+        },
+        {
+          "key": "D",
+          "text": "Có sự giảm xuống của chi NSNN"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "Đáp án theo file. Thông thường chính sách tiền tệ thắt chặt làm lãi suất tăng (phương án A); chi NSNN thuộc chính sách tài khoá.",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "44",
+      "number": "44",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Sự gia tăng của lãi suất tái chiết khấu thông thường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm các NHTM tăng lãi suất"
+        },
+        {
+          "key": "B",
+          "text": "Làm các NHTM giảm lãi suất"
+        },
+        {
+          "key": "C",
+          "text": "Làm các NHTM đóng băng tín dụng"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "45",
+      "number": "45",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Thông thường việc yêu cầu gia tăng tỷ lệ dự trữ bắt buộc của NHTW sẽ làm cho:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các NHTM chủ động giảm tín dụng"
+        },
+        {
+          "key": "B",
+          "text": "Các NHTM chủ động tăng tín dụng"
+        },
+        {
+          "key": "C",
+          "text": "Một số NHTM gặp khó khăn về dự trữ"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "46",
+      "number": "46",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Giả định các yếu tố khác không thay đổi, khi ngân hàng Trung ương tăng tỷ lệ dự trữ bắt buộc, số nhân tiền tệ sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm"
+        },
+        {
+          "key": "B",
+          "text": "Tăng"
+        },
+        {
+          "key": "C",
+          "text": "Không xác định được"
+        },
+        {
+          "key": "D",
+          "text": "Không thay đổi"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "47",
+      "number": "47",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Giả định các yếu tố khác không thay đổi, khi NHTW giảm tỷ lệ dự trữ bắt buộc, số nhân tiền tệ sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm"
+        },
+        {
+          "key": "C",
+          "text": "Không thay đổi"
+        },
+        {
+          "key": "D",
+          "text": "Không xác định được"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "48",
+      "number": "48",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "NHTW bán tín phiếu CHỦ YẾU nhằm mục đích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vay nợ từ công chúng"
+        },
+        {
+          "key": "B",
+          "text": "Đa dạng hóa danh mục đầu tư cho các chủ thể"
+        },
+        {
+          "key": "C",
+          "text": "Tăng cung hàng hóa trên thị trường tiền tệ"
+        },
+        {
+          "key": "D",
+          "text": "Giảm khối lượng tiền trong lưu thông"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "49",
+      "number": "49",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Giả định mọi yếu tố khác không đổi, cung tiền tệ sẽ giảm nếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "NHTW tăng cường mua Tín phiếu kho bạc Nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "NHTW thực hiện giảm lãi suất tái chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "NHTW tăng tỷ lệ dự trữ bắt buộc"
+        },
+        {
+          "key": "D",
+          "text": "Nhà nước công bố mức thâm hụt NSNN lớn"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "50",
+      "number": "50",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Giả định mọi yếu tố khác không đổi, khi NHTW bán tín phiếu Kho bạc Nhà nước thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ của các tổ chức tín dụng sẽ tăng"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất thị trường có xu hướng tăng"
+        },
+        {
+          "key": "C",
+          "text": "Khối lượng tiền cung ứng tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Khả năng mở rộng tín dụng của các NHTM sẽ tăng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "51",
+      "number": "51",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "multiple",
+      "question": "Giả định mọi yếu tố khác không đổi, khi NHTW mua tín phiếu Kho bạc Nhà nước thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khối lượng tiền cung ứng giảm xuống"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất thị trường có xu hướng giảm"
+        },
+        {
+          "key": "C",
+          "text": "Khối lượng tiền cung ứng tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Khả năng mở rộng tín dụng của các NHTM sẽ tăng"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "File đánh dấu 2 đáp án (B và C). Phương án D (khả năng mở rộng tín dụng của NHTM tăng) về lý thuyết cũng đúng.",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "52",
+      "number": "52",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Giả định mọi yếu tố khác không đổi, khi NHTW mua tín phiếu Kho bạc Nhà nước thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ của các tổ chức tín dụng sẽ giảm"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất thị trường có xu hướng tăng"
+        },
+        {
+          "key": "C",
+          "text": "Khối lượng tiền cung ứng tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Khả năng mở rộng tín dụng của các NHTM sẽ giảm"
+        },
+        {
+          "key": "E",
+          "text": "Đáp án a, b và c"
+        },
+        {
+          "key": "F",
+          "text": "Đáp án b và c"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "53",
+      "number": "53",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Ngân hàng Trung ương mua tín phiếu làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ số tiền tăng, cung tiền tăng"
+        },
+        {
+          "key": "B",
+          "text": "Cơ số tiền giảm, cung tiền giảm"
+        },
+        {
+          "key": "C",
+          "text": "Cơ số tiền giảm, cung tiền tăng"
+        },
+        {
+          "key": "D",
+          "text": "Cơ số tiền tăng, cung tiền giảm"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "54",
+      "number": "54",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "NHTW bán tín phiếu làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ số tiền tăng, cung tiền tăng"
+        },
+        {
+          "key": "B",
+          "text": "Cơ số tiền giảm, cung tiền giảm"
+        },
+        {
+          "key": "C",
+          "text": "Cơ số tiền giảm, cung tiền tăng"
+        },
+        {
+          "key": "D",
+          "text": "Cơ số tiền tăng, cung tiền giảm"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "55",
+      "number": "55",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Khi NHTW bán 100 tỷ trái phiếu trên thị trường mở, cơ số tiền tệ sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm"
+        },
+        {
+          "key": "C",
+          "text": "Không đổi"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "56",
+      "number": "56",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Xét trong ngắn hạn, khi NHTW thực hiện đấu thầu mua trái phiếu Chính phủ trên thị trường mở sẽ khiến cho:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đồng tiền nước đó giảm giá."
+        },
+        {
+          "key": "B",
+          "text": "Thúc đẩy tăng trưởng kinh tế."
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất giảm."
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án trên."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "57",
+      "number": "57",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Nếu đồng đôla Mỹ giảm giá so với đồng Euro:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người châu Âu sẽ mua ít hàng hóa của Mỹ hơn vì giá hàng hóa Mỹ xuất khẩu sang châu Âu sẽ đắt hơn"
+        },
+        {
+          "key": "B",
+          "text": "Nhiều người Mỹ sẽ đi du lịch châu Âu vì giá rẻ hơn"
+        },
+        {
+          "key": "C",
+          "text": "Kim ngạch xuất khẩu ròng của Mỹ sẽ giảm"
+        },
+        {
+          "key": "D",
+          "text": "Hàng hóa Mỹ trở nên rẻ hơn so với hàng hóa châu Âu"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "58",
+      "number": "58",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Nếu đồng đôla Mỹ giảm giá so với đồng Euro:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người châu Âu sẽ mua nhiều hàng hóa của Mỹ hơn vì giá hàng hóa Mỹ xuất khẩu sang châu Âu sẽ rẻ hơn"
+        },
+        {
+          "key": "B",
+          "text": "Nhiều người Mỹ sẽ đi du lịch châu Âu vì giá rẻ hơn"
+        },
+        {
+          "key": "C",
+          "text": "Kim ngạch xuất khẩu ròng của Mỹ sẽ giảm"
+        },
+        {
+          "key": "D",
+          "text": "Hàng hóa Mỹ trở nên rẻ hơn so với hàng hóa châu Âu"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "Phương án A (người châu Âu mua nhiều hàng Mỹ hơn vì rẻ hơn) về lý thuyết cũng đúng.",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "59",
+      "number": "59",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Nếu đồng đôla Mỹ giảm giá so với đồng Euro:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người châu Âu sẽ mua ít hàng hóa của Mỹ hơn vì giá hàng hóa Mỹ xuất khẩu sang châu Âu sẽ đắt hơn"
+        },
+        {
+          "key": "B",
+          "text": "Nhiều người Mỹ sẽ đi du lịch châu Âu vì giá rẻ hơn"
+        },
+        {
+          "key": "C",
+          "text": "Kim ngạch xuất khẩu ròng của Mỹ sang châu Âu sẽ có xu hướng tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Hàng hóa Mỹ trở nên đắt hơn so với hàng hóa châu Âu"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "60",
+      "number": "60",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Nếu đồng đôla Mỹ lên giá so với đồng Euro:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người châu Âu sẽ mua ít hàng hóa của Mỹ hơn vì giá hàng hóa Mỹ xuất khẩu sang châu Âu sẽ đắt hơn"
+        },
+        {
+          "key": "B",
+          "text": "Nhiều người Mỹ sẽ đi du lịch châu Âu vì giá rẻ hơn"
+        },
+        {
+          "key": "C",
+          "text": "Kim ngạch xuất khẩu ròng của Mỹ sang châu Âu sẽ giảm"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 phương án trên đều đúng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "61",
+      "number": "61",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "multiple",
+      "question": "Nếu đồng đôla Mỹ lên giá so với đồng Euro:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người châu Âu sẽ mua nhiều hàng hóa của Mỹ hơn vì giá hàng hóa Mỹ xuất khẩu sang châu Âu sẽ rẻ hơn"
+        },
+        {
+          "key": "B",
+          "text": "Nhiều người Mỹ sẽ đi du lịch châu Âu vì giá rẻ hơn"
+        },
+        {
+          "key": "C",
+          "text": "Kim ngạch xuất khẩu ròng của Mỹ sang châu Âu sẽ tăng"
+        },
+        {
+          "key": "D",
+          "text": "Hàng hóa Mỹ trở nên đắt hơn so với hàng hóa châu Âu"
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "File đánh dấu 2 đáp án (B và D).",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "62",
+      "number": "62",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Nếu người tiêu dùng trên thế giới trở nên thích kiểu dáng thiết kế xe hơi Mỹ hơn xe hơi của Nhật, điều này có thể dẫn tới:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đồng đôla Mỹ lên giá so với đồng Yên Nhật"
+        },
+        {
+          "key": "B",
+          "text": "Đồng đôla Mỹ giảm giá so với đồng Euro"
+        },
+        {
+          "key": "C",
+          "text": "Đồng Yên Nhật lên giá so với đồng Euro"
+        },
+        {
+          "key": "D",
+          "text": "Đồng Yên Nhật lên giá so với đồng đôla Mỹ"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "63",
+      "number": "63",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Trong chế độ tỷ giá cố định, khi đồng nội tệ bị định giá thấp hơn so với giá trị thực, ngân hàng trung ương sẽ phải …………đồng nội tệ để giữ tỷ giá cố định, và kết quả sẽ làm dự trữ ngoại hối …………",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bán/ giảm"
+        },
+        {
+          "key": "B",
+          "text": "Bán/ Tăng"
+        },
+        {
+          "key": "C",
+          "text": "Mua/ Giảm"
+        },
+        {
+          "key": "D",
+          "text": "Mua/ Tăng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "Đáp án theo file, có thể bị đảo với câu 64: khi nội tệ bị định giá thấp, NHTW phải bán nội tệ (mua ngoại tệ) → dự trữ ngoại hối tăng (phương án B).",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "64",
+      "number": "64",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Trong chế độ tỷ giá cố định, khi đồng nội tệ bị định giá cao hơn so với giá trị thực, ngân hàng trung ương sẽ phải …………đồng nội tệ để giữ tỷ giá cố định, và kết quả sẽ làm dự trữ ngoại hối …………",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bán/ giảm"
+        },
+        {
+          "key": "B",
+          "text": "Bán/ Tăng"
+        },
+        {
+          "key": "C",
+          "text": "Mua/ Giảm"
+        },
+        {
+          "key": "D",
+          "text": "Mua/ Tăng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "Đáp án theo file, có thể bị đảo với câu 63: khi nội tệ bị định giá cao, NHTW phải mua nội tệ (bán ngoại tệ) → dự trữ ngoại hối giảm (phương án C).",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "65",
+      "number": "65",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Khi đồng tiền của một quốc gia lên giá so với các đồng tiền nước khác, hàng hóa xuất khẩu của nước đó trở nên ……. Và hàng hóa nhập khẩu vào nước đó trở nên…...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đắt hơn/ rẻ hơn"
+        },
+        {
+          "key": "B",
+          "text": "Đắt hơn/ Đắt hơn"
+        },
+        {
+          "key": "C",
+          "text": "Rẻ hơn / Đắt hơn"
+        },
+        {
+          "key": "D",
+          "text": "Rẻ hơn / Rẻ hơn"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "66",
+      "number": "66",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Khi đồng tiền của một quốc gia giảm giá so với các đồng tiền nước khác, hàng hóa xuất khẩu của nước đó trở nên ……. Và hàng hóa nhập khẩu vào nước đó trở nên …...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đắt hơn/ rẻ hơn"
+        },
+        {
+          "key": "B",
+          "text": "Đắt hơn/ Đắt hơn"
+        },
+        {
+          "key": "C",
+          "text": "Rẻ hơn / Đắt hơn"
+        },
+        {
+          "key": "D",
+          "text": "Rẻ hơn / Rẻ hơn"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "67",
+      "number": "67",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Ngân hàng Trung ương của các quốc gia theo đuổi chế độ tỷ giá cố định sẽ chịu sức ép:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mua vào đồng nội tệ nếu đồng tiền nước đó bị định giá cao hơn so với giá trị thực"
+        },
+        {
+          "key": "B",
+          "text": "Mua vào ngoại tệ nếu đồng nội tệ bị định giá thấp hơn so với giá trị thực"
+        },
+        {
+          "key": "C",
+          "text": "Để tỷ giá thả nổi theo thị trường"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "68",
+      "number": "68",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Hiện nay Việt Nam sử dụng tỷ giá hối đoái:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thả nổi"
+        },
+        {
+          "key": "B",
+          "text": "Cố định"
+        },
+        {
+          "key": "C",
+          "text": "Thả nổi có điều tiết"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "69",
+      "number": "69",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Một NHTM nắm giữ thương phiếu (CP) do doanh nghiệp phát hành và được đem thương phiếu đấy đến chiết khấu tại NHTW, điều này khiến cho:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số dư tiền gửi dự trữ bắt buộc của ngân hàng này tại NHTW tăng lên."
+        },
+        {
+          "key": "B",
+          "text": "Tổng số dư trên tài khoản dự trữ của ngân hàng này tăng lên."
+        },
+        {
+          "key": "C",
+          "text": "Lượng cung tiền tăng lên."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các yếu tố trên."
+        },
+        {
+          "key": "E",
+          "text": "Không có nhân tố nào nêu trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "70",
+      "number": "70",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Nếu muốn tăng cung tiền nhanh chóng, NHNN Việt Nam cần",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mua trái phiếu"
+        },
+        {
+          "key": "B",
+          "text": "Bán trái phiếu"
+        },
+        {
+          "key": "C",
+          "text": "Tăng lãi suất của NHTM"
+        },
+        {
+          "key": "D",
+          "text": "Giảm lãi suất của NHTM"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "71",
+      "number": "71",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Khi NHNN Việt Nam bán tín phiếu ở thị trường mở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá tín phiếu giảm, cung tiền tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giá tín phiếu tăng, cung tiền tăng"
+        },
+        {
+          "key": "C",
+          "text": "Giá tín phiếu tăng, cung tiền giảm"
+        },
+        {
+          "key": "D",
+          "text": "Giá tín phiếu giảm, cung tiền giảm"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "72",
+      "number": "72",
+      "section": "IV. Chính sách tiền tệ",
+      "type": "single",
+      "question": "Trong thời kỳ suy thoái, NHTW nên",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mua trái phiếu tại thị trường mở"
+        },
+        {
+          "key": "B",
+          "text": "Bán trái phiếu tại thị trường mở"
+        },
+        {
+          "key": "C",
+          "text": "Tăng lãi suất ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Tăng lãi suất vay qua đêm"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "73",
+      "number": "73",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Nếu NHTW muốn thắt chặt tiền tệ để chống lạm phát, NHTW có thể:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng dự trữ bắt buộc"
+        },
+        {
+          "key": "B",
+          "text": "Mua chứng khoán trên thị trường mở"
+        },
+        {
+          "key": "C",
+          "text": "Hạ lãi suất tái chiết khấu"
+        },
+        {
+          "key": "D",
+          "text": "a và b"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "74",
+      "number": "74",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Chỉ tiêu nào hay được dùng để phản ánh mức độ lạm phát:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ số giảm phát GNP"
+        },
+        {
+          "key": "B",
+          "text": "Tốc độ tăng của chỉ số CPI"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "75",
+      "number": "75",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Lạm phát có nguy cơ xảy ra khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngân sách nhà nước bị thâm hụt trầm trọng kéo dài"
+        },
+        {
+          "key": "B",
+          "text": "NHTW liên tục in thêm tiền"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "76",
+      "number": "76",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Lạm phát xảy ra khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngân sách nhà nước bị thâm hụt"
+        },
+        {
+          "key": "B",
+          "text": "NHTW liên tục in thêm tiền"
+        },
+        {
+          "key": "C",
+          "text": "Cả a và b"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "77",
+      "number": "77",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Trong các chỉ tiêu sau, chỉ tiêu nào thường được dùng nhất để phản ánh mức độ lạm phát của nền kinh tế:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tốc độ tăng của chỉ số CPI"
+        },
+        {
+          "key": "B",
+          "text": "Tốc độ tăng của chỉ số PPI"
+        },
+        {
+          "key": "C",
+          "text": "Tốc độ tăng của giá vàng"
+        },
+        {
+          "key": "D",
+          "text": "Tốc độ tăng giá ngoại hối"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "79",
+      "number": "79",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Trong điều kiện nền kinh tế có lạm phát, người nào sau đây có lợi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người đi vay tiền"
+        },
+        {
+          "key": "B",
+          "text": "Người gửi tiền"
+        },
+        {
+          "key": "C",
+          "text": "Người giữ ngoại tệ"
+        },
+        {
+          "key": "D",
+          "text": "a và c"
+        },
+        {
+          "key": "E",
+          "text": "b và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "80",
+      "number": "80",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Nguyên nhân quan trọng nhất dẫn đến lạm phát ở Việt Nam những năm 1980 là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự yếu kém trong điều hành chính sách tiền tệ"
+        },
+        {
+          "key": "B",
+          "text": "Hậu quả chiến tranh để lại"
+        },
+        {
+          "key": "C",
+          "text": "Chi phí đẩy"
+        },
+        {
+          "key": "D",
+          "text": "Cả a, b và c"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "81",
+      "number": "81",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Tỷ lệ lạm phát của năm thứ 3 so với năm thứ 2:",
+      "context": "Có những số liệu sau (chỉ số bán lẻ năm 1 = 100):\n\n| Nước | Năm 2 | Năm 3 |\n|---|---|---|\n| A | 100 | 110 |\n| B | 112 | 132 |\n| C | 115 | 138 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nước A cao nhất"
+        },
+        {
+          "key": "B",
+          "text": "Nước B cao nhất"
+        },
+        {
+          "key": "C",
+          "text": "Nước C cao nhất"
+        },
+        {
+          "key": "D",
+          "text": "Không đủ dữ liệu để xác định"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lạm phát năm 3 so với năm 2: A: $110/100 - 1 = 10\\%$; B: $132/112 - 1 \\approx 17{,}9\\%$; C: $138/115 - 1 = 20\\%$ → nước C cao nhất.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "82",
+      "number": "82",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Tác động xấu của thiểu phát chỉ xảy ra khi mức độ thiểu phát:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ở mức độ thấp"
+        },
+        {
+          "key": "B",
+          "text": "Ở mức độ cao"
+        },
+        {
+          "key": "C",
+          "text": "Ở mức độ rất cao"
+        },
+        {
+          "key": "D",
+          "text": "Luôn xảy ra"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "83",
+      "number": "83",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Lạm phát do cầu kéo có thể xuất phát từ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng lương cho công nhân"
+        },
+        {
+          "key": "B",
+          "text": "Chính phủ mở rộng chi tiêu"
+        },
+        {
+          "key": "C",
+          "text": "Giá dầu thế giới tăng mạnh"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "84",
+      "number": "84",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Lạm phát chi phí đẩy có thể xuất phát từ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng lương cho công nhân"
+        },
+        {
+          "key": "B",
+          "text": "Chính phủ mở rộng chi tiêu"
+        },
+        {
+          "key": "C",
+          "text": "Giá dầu thế giới tăng mạnh"
+        },
+        {
+          "key": "D",
+          "text": "Đáp án a và c"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "85",
+      "number": "85",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "true_false",
+      "question": "Lạm phát cầu kéo có thể kéo theo lạm phát chi phí đẩy.",
+      "answer": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "86",
+      "number": "86",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Lạm phát cầu kéo xảy ra do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thâm hụt cán cân thanh toán."
+        },
+        {
+          "key": "B",
+          "text": "Tiền lương của người lao động tăng lên."
+        },
+        {
+          "key": "C",
+          "text": "Chính phủ liên tục tăng chi tiêu."
+        },
+        {
+          "key": "D",
+          "text": "NHTW in thêm tiền phát hành vào lưu thông."
+        },
+        {
+          "key": "E",
+          "text": "Tất cả các đáp án trên."
+        },
+        {
+          "key": "F",
+          "text": "Đáp án c và d."
+        }
+      ],
+      "answer": [
+        "F"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "87",
+      "number": "87",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Tỷ lệ lạm phát của nước A cao hơn nước B, theo lý thuyết ngang giá sức mua thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ giá hối đoái của đồng tiền nước A so với nước B có xu hướng tăng"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ giá hối đoái của đồng tiền nước A so với nước B có xu hướng giảm"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ giá hối đoái không bị ảnh hưởng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "88",
+      "number": "88",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Tỷ lệ lạm phát của nước A thấp hơn nước B, theo lý thuyết ngang giá sức mua thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ giá hối đoái của đồng tiền nước A so với nước B tăng"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ giá hối đoái của đồng tiền nước A so với nước B giảm"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ giá hối đoái không bị ảnh hưởng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "89",
+      "number": "89",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Phá giá tiền tệ nhằm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thúc đẩy đầu tư ra nước ngoài"
+        },
+        {
+          "key": "B",
+          "text": "Khuyến khích xuất khẩu"
+        },
+        {
+          "key": "C",
+          "text": "Hạn chế luồng vốn nước ngoài vào trong nước"
+        },
+        {
+          "key": "D",
+          "text": "Tăng cung tiền thúc đẩy tăng trưởng kinh tế"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "Đáp án theo file. Thông thường mục đích chính của phá giá tiền tệ là khuyến khích xuất khẩu (phương án B).",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "90",
+      "number": "90",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Mục đích duy trì lạm phát là vì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng cung tiền để duy trì tỷ lệ thất nghiệp tự nhiên."
+        },
+        {
+          "key": "B",
+          "text": "Tăng cung tiền để đáp ứng nhu cầu tăng chi tiêu Chính phủ."
+        },
+        {
+          "key": "C",
+          "text": "Tăng cung tiền để tăng cường sản lượng trên thị trường vượt mức sản lượng tự nhiên."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "91",
+      "number": "91",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Những công cụ chính sách tiền tệ nào sau đây sẽ TRỰC TIẾP làm cho tỷ lệ lạm phát tăng lên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "NHTW tăng tỷ lệ chiết khấu và tái chiết khấu."
+        },
+        {
+          "key": "B",
+          "text": "NHTW tăng tỷ lệ dự trữ bắt buộc."
+        },
+        {
+          "key": "C",
+          "text": "Chính phủ tài trợ cho thâm hụt NSNN thông qua NHTW."
+        },
+        {
+          "key": "D",
+          "text": "Chính phủ vay nước ngoài để tài trợ cho thâm hụt"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "92",
+      "number": "92",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Chính sách tài khoá mở rộng làm tăng thu nhập thực tế của người dân lên 3% và thu nhập danh nghĩa lên 5%, giá cả sẽ tăng lên",
+      "options": [
+        {
+          "key": "A",
+          "text": "3%"
+        },
+        {
+          "key": "B",
+          "text": "5%"
+        },
+        {
+          "key": "C",
+          "text": "2%"
+        },
+        {
+          "key": "D",
+          "text": "8%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lạm phát $\\approx$ tăng thu nhập danh nghĩa $-$ tăng thu nhập thực $= 5\\% - 3\\% = 2\\%$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "93",
+      "number": "93",
+      "section": "V. Vai trò NHTW trong việc ổn định giá cả",
+      "type": "single",
+      "question": "Chính sách lạm phát mục tiêu KHÔNG bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ấn định một mục tiêu lạm phát cụ thể"
+        },
+        {
+          "key": "B",
+          "text": "Duy trì mục tiêu lạm phát nhỏ hơn 10%"
+        },
+        {
+          "key": "C",
+          "text": "Đề xuất các công cụ thực hiện mức lạm phát mục tiêu"
+        },
+        {
+          "key": "D",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "Vai trò NHTW trong việc ổn định giá cả"
+      ],
+      "difficulty": "easy"
+    }
+  ]
+}
