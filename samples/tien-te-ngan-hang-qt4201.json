@@ -1,0 +1,6599 @@
+{
+  "format": "qa-maker",
+  "version": 1,
+  "title": "Câu hỏi trắc nghiệm Tiền tệ Ngân hàng",
+  "subject": "Tiền tệ ngân hàng",
+  "description": "183 câu trong file “Câu hỏi Trắc nghiệm Tiền tệ Ngân hàng – Môn học QT4201 (studocu)”. Số câu giữ như trong file để dễ đối chiếu; file đánh số đến 200 nhưng không có các câu 107, 119, 122–125, 138, 140, 161, 162, 164, 167–170, 173, 197. Đáp án lấy theo phương án in đậm của file (riêng câu 133 file không đánh dấu, AI giải); file không có lời giải nên toàn bộ giải thích do AI viết. Đã sửa lỗi chính tả và viết đầy đủ một số chữ viết tắt. Các câu có đáp án đáng ngờ được cảnh báo ở phần ghi chú.",
+  "language": "vi",
+  "passages": [],
+  "questions": [
+    {
+      "id": "1",
+      "number": "1",
+      "section": "",
+      "type": "single",
+      "question": "Chọn câu trả lời đúng nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền là bất cứ những cái gì được chấp nhận chung trong thanh toán để nhận hàng hoá dịch vụ hoặc để trả nợ."
+        },
+        {
+          "key": "B",
+          "text": "Tiền là vật ngang giá được chấp nhận chung trong trao đổi."
+        },
+        {
+          "key": "C",
+          "text": "Tiền là hàng hoá trung gian được sử dụng trong trao đổi hàng hoá, dịch vụ."
+        },
+        {
+          "key": "D",
+          "text": "Tiền là giấy có giá trị danh nghĩa ghi trên bề mặt."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Định nghĩa tiền tệ hiện đại dựa vào tính **được chấp nhận chung** trong thanh toán để đổi lấy hàng hoá, dịch vụ hoặc để trả nợ, không phụ thuộc vào hình thái (vàng, giấy, bút tệ...).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "khái niệm tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "2",
+      "number": "2",
+      "section": "",
+      "type": "single",
+      "question": "Tiền đề khách quan quyết định sự ra đời của tiền?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xã hội có sự phân chia giai cấp."
+        },
+        {
+          "key": "B",
+          "text": "Xuất hiện chế độ tư hữu về Tư liệu sản xuất"
+        },
+        {
+          "key": "C",
+          "text": "Gắn liền với quá trình trao đổi trực tiếp hàng hoá"
+        },
+        {
+          "key": "D",
+          "text": "Nền sản xuất hàng hoá mở rộng gắn liền với quá trình trao đổi gián tiếp"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tiền ra đời khi sản xuất và trao đổi hàng hoá mở rộng, trao đổi trực tiếp (hàng đổi hàng) bộc lộ hạn chế nên phải chuyển sang trao đổi gián tiếp qua vật trung gian.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "sự ra đời của tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "3",
+      "number": "3",
+      "section": "",
+      "type": "single",
+      "question": "Đặc điểm của hàng hoá được chọn làm vật trung gian trong trao đổi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có tần suất sử dụng nhiều"
+        },
+        {
+          "key": "B",
+          "text": "Là hàng hoá thông dụng"
+        },
+        {
+          "key": "C",
+          "text": "Là hàng hoá mang tính địa phương"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 câu trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Vật trung gian trong giai đoạn đầu là hàng hoá thông dụng, được nhiều người dùng và trao đổi thường xuyên, thường gắn với tập quán của từng địa phương.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "sự ra đời của tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "4",
+      "number": "4",
+      "section": "",
+      "type": "single",
+      "question": "Điều kiện để có quan hệ trao đổi trực tiếp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cần phải có thời gian đợi chờ để trao đổi"
+        },
+        {
+          "key": "B",
+          "text": "Hàng hoá được trao đổi qua vật trung gian"
+        },
+        {
+          "key": "C",
+          "text": "Hàng hoá được trao đổi lấy hàng hoá"
+        },
+        {
+          "key": "D",
+          "text": "Cần có sự trùng kép về nhu cầu trao đổi"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Hàng đổi hàng chỉ diễn ra khi hai bên cùng có thứ bên kia cần, đúng lúc và đúng nơi: phải có sự **trùng kép về nhu cầu**.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "trao đổi trực tiếp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "5",
+      "number": "5",
+      "section": "",
+      "type": "single",
+      "question": "Tiền qua ngân hàng là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền do các NHTM tạo ra nhằm đáp ứng yêu cầu thanh toán của khách hàng"
+        },
+        {
+          "key": "B",
+          "text": "Tiền do các NHTM tạo ra"
+        },
+        {
+          "key": "C",
+          "text": "Tiền do các NHTM tạo ra thông qua hoạt động tín dụng kết hợp với thanh toán không dùng tiền mặt"
+        },
+        {
+          "key": "D",
+          "text": "Không phải 3 câu trên"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Bút tệ được hệ thống NHTM tạo ra khi cho vay bằng chuyển khoản, tức là kết hợp hoạt động tín dụng với thanh toán không dùng tiền mặt.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tiền qua ngân hàng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "6",
+      "number": "6",
+      "section": "",
+      "type": "single",
+      "question": "Tiền tệ có chức năng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phương tiện thanh toán và phương tiện trao đổi"
+        },
+        {
+          "key": "B",
+          "text": "Phương tiện trao đổi, phương tiện tích luỹ và đơn vị đo lường giá trị"
+        },
+        {
+          "key": "C",
+          "text": "Phương tiện trao đổi, tiền tệ quốc tế"
+        },
+        {
+          "key": "D",
+          "text": "Phương tiện thanh toán, đơn vị đo lường giá trị, phương tiện cất trữ"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Theo quan điểm kinh tế học hiện đại, tiền có ba chức năng: phương tiện trao đổi, đơn vị đo lường giá trị và phương tiện tích luỹ (cất trữ) giá trị.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "7",
+      "number": "7",
+      "section": "",
+      "type": "single",
+      "question": "Nội dung nào không phải là ưu điểm của tiền qua ngân hàng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thể thanh toán với khối lượng lớn"
+        },
+        {
+          "key": "B",
+          "text": "Dễ kiểm soát được tiền trong lưu thông"
+        },
+        {
+          "key": "C",
+          "text": "Giảm thiểu được rủi ro trong thanh toán"
+        },
+        {
+          "key": "D",
+          "text": "Giảm chi phí, tiết kiệm thời gian trong thanh toán"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Theo đáp án của file, thanh toán qua ngân hàng (nhất là bằng séc, chứng từ giấy) vẫn tốn chi phí xử lý và thời gian luân chuyển chứng từ, nên \"giảm chi phí, tiết kiệm thời gian\" không được tính là ưu điểm.",
+      "answerSource": "document",
+      "note": "Câu gây tranh cãi: \"Giảm chi phí, tiết kiệm thời gian trong thanh toán\" thường vẫn được xem là một ưu điểm của thanh toán qua ngân hàng (nhất là thanh toán điện tử); \"Dễ kiểm soát được tiền trong lưu thông\" có vẻ là phương án hợp lý hơn. Vẫn giữ đáp án D như file.",
+      "tags": [
+        "tiền qua ngân hàng"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "8",
+      "number": "8",
+      "section": "",
+      "type": "single",
+      "question": "Điều kiện để tiền thực hiện tốt chức năng phương tiện trao đổi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đảm bảo giá trị tiền tệ được ổn định"
+        },
+        {
+          "key": "B",
+          "text": "Phải có đủ tiền về cơ cấu và tổng số"
+        },
+        {
+          "key": "C",
+          "text": "Mở rộng hoạt động thanh toán xuất nhập khẩu"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và B"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Để làm tốt chức năng phương tiện trao đổi, tiền phải có giá trị ổn định và đủ cả về tổng số lẫn cơ cấu mệnh giá.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng tiền tệ"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "9",
+      "number": "9",
+      "section": "",
+      "type": "single",
+      "question": "Tín dụng ngân hàng là quan hệ tín dụng giữa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngân hàng nhà nước với các NHTM"
+        },
+        {
+          "key": "B",
+          "text": "NHTM với các chủ thể khác trong nền kinh tế"
+        },
+        {
+          "key": "C",
+          "text": "NHTM với các Doanh nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "NHTM với hộ gia đình"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tín dụng ngân hàng là quan hệ vay mượn giữa ngân hàng với **mọi** chủ thể khác trong nền kinh tế: doanh nghiệp, hộ gia đình, Nhà nước...",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng ngân hàng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "10",
+      "number": "10",
+      "section": "",
+      "type": "single",
+      "question": "Nhân tố nào ảnh hưởng đến tích luỹ tiền của công chúng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí cơ hội của việc giữ tiền"
+        },
+        {
+          "key": "B",
+          "text": "Thu nhập"
+        },
+        {
+          "key": "C",
+          "text": "Chi phí chuyển đổi tài sản tài chính ra tiền"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 nhân tố trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Lượng tiền công chúng nắm giữ phụ thuộc vào thu nhập, chi phí cơ hội của việc giữ tiền (lãi suất) và chi phí chuyển tài sản tài chính thành tiền.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cầu tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "11",
+      "number": "11",
+      "section": "",
+      "type": "single",
+      "question": "Khả năng chuyển đổi tài sản tài chính ra tiền nhanh nhất và tiết kiệm nhất được gọi là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Độ trễ"
+        },
+        {
+          "key": "B",
+          "text": "Tính lỏng"
+        },
+        {
+          "key": "C",
+          "text": "Tính khả dụng"
+        },
+        {
+          "key": "D",
+          "text": "Tính hiệu quả của việc chuyển đổi"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tính lỏng (thanh khoản) là khả năng chuyển một tài sản thành tiền nhanh chóng với chi phí thấp.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tính lỏng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "12",
+      "number": "12",
+      "section": "",
+      "type": "single",
+      "question": "Thứ tự tính lỏng giảm dần của các tài sản được sắp xếp như sau:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền, Trái phiếu công ty, Trái phiếu chính phủ, Cổ phiếu"
+        },
+        {
+          "key": "B",
+          "text": "Tiền, Cổ phiếu, Trái phiếu công ty, Trái phiếu chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Tiền, Trái phiếu chính phủ, Trái phiếu công ty, Cổ phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Tiền, Trái phiếu chính phủ, Cổ phiếu, Trái phiếu công ty"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tiền lỏng nhất; trái phiếu chính phủ an toàn, dễ bán hơn trái phiếu công ty; cổ phiếu biến động giá mạnh nhất nên xếp cuối.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tính lỏng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "13",
+      "number": "13",
+      "section": "",
+      "type": "single",
+      "question": "Cơ sở khách quan cho sự ra đời, tồn tại và phát triển của tín dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hạn chế của quan hệ góp vốn"
+        },
+        {
+          "key": "B",
+          "text": "Đặc điểm của quá trình tuần hoàn vốn"
+        },
+        {
+          "key": "C",
+          "text": "Cả A và B"
+        },
+        {
+          "key": "D",
+          "text": "Không phải 3 câu trên"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tuần hoàn vốn làm phát sinh nơi tạm thừa, nơi tạm thiếu vốn; góp vốn lại có nhiều hạn chế (chia quyền kiểm soát, khó rút vốn), nên quan hệ tín dụng ra đời và phát triển.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cơ sở tín dụng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "14",
+      "number": "14",
+      "section": "",
+      "type": "single",
+      "question": "Nội dung nào không phải là đặc trưng của tín dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tín dụng là quan hệ chuyển nhượng tạm thời về giá trị"
+        },
+        {
+          "key": "B",
+          "text": "Có hoàn trả đúng hạn cả gốc và lãi"
+        },
+        {
+          "key": "C",
+          "text": "Dựa trên sự tin tưởng của người cho vay và người đi vay"
+        },
+        {
+          "key": "D",
+          "text": "Không xác định thời hạn tín dụng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tín dụng là chuyển nhượng **tạm thời**, dựa trên lòng tin, có hoàn trả gốc và lãi đúng hạn, nên luôn phải xác định thời hạn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "đặc trưng tín dụng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "15",
+      "number": "15",
+      "section": "",
+      "type": "single",
+      "question": "Cơ sở khách quan của tín dụng thương mại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự cách biệt giữa thời gian tiêu thụ và thời gian sản xuất"
+        },
+        {
+          "key": "B",
+          "text": "Do hạn chế của quan hệ tín dụng ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Nhu cầu chiếm dụng vốn lẫn nhau giữa các doanh nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "Thủ tục vay đơn giản nhanh gọn"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Chu kỳ sản xuất và tiêu thụ giữa các doanh nghiệp lệch nhau: người bán đã có hàng nhưng người mua chưa có tiền, từ đó phát sinh mua bán chịu.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng thương mại"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "16",
+      "number": "16",
+      "section": "",
+      "type": "single",
+      "question": "Cơ sở khách quan ra đời quan hệ tín dụng tiêu dùng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do nhu cầu chi tiêu quá lớn của các hộ gia đình"
+        },
+        {
+          "key": "B",
+          "text": "Do sự không trùng khớp giữa thu nhập và chi tiêu của hộ gia đình"
+        },
+        {
+          "key": "C",
+          "text": "Do tỉ lệ lạm phát tăng nhanh"
+        },
+        {
+          "key": "D",
+          "text": "Do khả năng tài chính của các hộ gia đình thấp"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Thu nhập và nhu cầu chi tiêu của hộ gia đình không trùng khớp về thời gian nên cần vay để tiêu dùng trước, trả sau.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng tiêu dùng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "17",
+      "number": "17",
+      "section": "",
+      "type": "single",
+      "question": "Nội dung nào dưới đây là quan hệ tín dụng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mua cổ phiếu trên thị trường chứng khoán"
+        },
+        {
+          "key": "B",
+          "text": "Quan hệ phân phối tài chính giữa các chủ thể"
+        },
+        {
+          "key": "C",
+          "text": "Mua bán hàng trả góp"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 câu trên"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Mua trả góp là nhận hàng trước, trả dần cả gốc và lãi nên là quan hệ tín dụng. Mua cổ phiếu là góp vốn, còn phân phối tài chính không kèm nghĩa vụ hoàn trả.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cơ sở tín dụng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "18",
+      "number": "18",
+      "section": "",
+      "type": "single",
+      "question": "Đặc điểm của các công cụ sử dụng trong quan hệ tín dụng trực tiếp",
+      "options": [
+        {
+          "key": "A",
+          "text": "An toàn cao"
+        },
+        {
+          "key": "B",
+          "text": "Tính lỏng cao"
+        },
+        {
+          "key": "C",
+          "text": "Thu nhập cao"
+        },
+        {
+          "key": "D",
+          "text": "Rủi ro thấp"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Trong tín dụng trực tiếp người cho vay tự gánh rủi ro, công cụ thường kém lỏng hơn, bù lại được hưởng thu nhập cao hơn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng trực tiếp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "19",
+      "number": "19",
+      "section": "",
+      "type": "single",
+      "question": "Nội dung nào không phải là đặc điểm của quan hệ tín dụng gián tiếp",
+      "options": [
+        {
+          "key": "A",
+          "text": "An toàn cao"
+        },
+        {
+          "key": "B",
+          "text": "Tính lỏng cao"
+        },
+        {
+          "key": "C",
+          "text": "Thu nhập thấp"
+        },
+        {
+          "key": "D",
+          "text": "Thủ tục đơn giản"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tín dụng qua trung gian tài chính an toàn, lỏng, thu nhập thấp hơn, nhưng thủ tục (thẩm định, hồ sơ, bảo đảm) thường phức tạp chứ không đơn giản.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng gián tiếp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "20",
+      "number": "20",
+      "section": "",
+      "type": "single",
+      "question": "Tiền tệ ra đời gắn liền với sự xuất hiện của:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quan hệ trao đổi gián tiếp"
+        },
+        {
+          "key": "B",
+          "text": "Quan hệ trao đổi trực tiếp"
+        },
+        {
+          "key": "C",
+          "text": "Sự xuất hiện của Nhà nước"
+        },
+        {
+          "key": "D",
+          "text": "Nền kinh tế sản xuất hàng hoá chưa phát triển"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tiền là vật trung gian nên chỉ xuất hiện khi trao đổi trực tiếp chuyển thành trao đổi gián tiếp.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "sự ra đời của tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "21",
+      "number": "21",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá của quyền sử dụng vốn vay trong một thời gian nhất định"
+        },
+        {
+          "key": "B",
+          "text": "Phần giá trị tăng thêm khi cho vay"
+        },
+        {
+          "key": "C",
+          "text": "Thu nhập của người có vốn đầu tư"
+        },
+        {
+          "key": "D",
+          "text": "Tổng số tiền thu được từ cho vay vốn"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất là giá cả của quyền sử dụng vốn vay trong một khoảng thời gian nhất định, thường biểu thị bằng tỷ lệ phần trăm trên vốn gốc.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "22",
+      "number": "22",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất tái chiết khấu áp dụng khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các NHTM cho vay lẫn nhau"
+        },
+        {
+          "key": "B",
+          "text": "Các trung gian tài chính cho vay lẫn nhau"
+        },
+        {
+          "key": "C",
+          "text": "Các NHTM cho vay khách hàng"
+        },
+        {
+          "key": "D",
+          "text": "NHTW tái chiết khấu cho các ngân hàng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất tái chiết khấu là lãi suất NHTW áp dụng khi chiết khấu lại các giấy tờ có giá do ngân hàng đem đến để vay vốn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "23",
+      "number": "23",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất liên ngân hàng là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất tái cấp vốn của NHTW"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất cho vay của ngân hàng đối với khách hàng"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất mà các ngân hàng áp dụng khi cho vay lẫn nhau"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất NHTW chỉ đạo"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất liên ngân hàng là lãi suất các ngân hàng áp dụng khi cho vay lẫn nhau trên thị trường liên ngân hàng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "24",
+      "number": "24",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất thực là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất danh nghĩa trừ đi tỷ lệ lạm phát"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất có mối quan hệ với tỷ lệ lạm phát"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất nằm trong tỷ lệ lạm phát"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất danh nghĩa cộng với tỷ lệ lạm phát"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Theo công thức Fisher (gần đúng): $i_r = i_n - \\pi$, tức là lãi suất thực bằng lãi suất danh nghĩa trừ tỷ lệ lạm phát.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "25",
+      "number": "25",
+      "section": "",
+      "type": "single",
+      "question": "NHTM A cho 1 khách hàng vay với lãi suất 10%/năm.Tiền lãi NHTM A thu được là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10%/năm"
+        },
+        {
+          "key": "B",
+          "text": "10"
+        },
+        {
+          "key": "C",
+          "text": "10 nếu số tiền cho vay là 100"
+        },
+        {
+          "key": "D",
+          "text": "10%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tiền lãi là số tuyệt đối, phải có vốn gốc mới tính được: $100 \\times 10\\% = 10$. Còn \"10%/năm\" là lãi suất, không phải tiền lãi.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tính lãi"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "26",
+      "number": "26",
+      "section": "",
+      "type": "single",
+      "question": "Cho vay 100 USD, lãi suất 10%/năm, thời hạn 1 năm.Tiền lãi thu được là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10,1"
+        },
+        {
+          "key": "B",
+          "text": "10"
+        },
+        {
+          "key": "C",
+          "text": "10%"
+        },
+        {
+          "key": "D",
+          "text": "10,1%/năm"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tiền lãi $= 100 \\times 10\\% \\times 1 = 10$ (USD).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tính lãi"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "27",
+      "number": "27",
+      "section": "",
+      "type": "single",
+      "question": "Cho vay 100 USD, lãi suất 10%/năm, thời hạn 9 tháng.Tiền lãi thu được là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10"
+        },
+        {
+          "key": "B",
+          "text": "10,1"
+        },
+        {
+          "key": "C",
+          "text": "7,5"
+        },
+        {
+          "key": "D",
+          "text": "0,75"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tiền lãi $= 100 \\times 10\\% \\times \\frac{9}{12} = 7{,}5$ (USD).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tính lãi"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "28",
+      "number": "28",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất cao sẽ làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm đầu tư, giảm tiêu dùng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm đầu tư, tăng tiêu dùng"
+        },
+        {
+          "key": "C",
+          "text": "Tăng đầu tư, giảm tiêu dùng"
+        },
+        {
+          "key": "D",
+          "text": "Tăng đầu tư, tăng tiêu dùng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất cao làm chi phí vay tăng nên đầu tư giảm; đồng thời khuyến khích tiết kiệm nên tiêu dùng giảm.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tác động của lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "29",
+      "number": "29",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất thấp sẽ làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tiền gửi, tăng tiền vay"
+        },
+        {
+          "key": "B",
+          "text": "Giảm tiền gửi, tăng tiền vay"
+        },
+        {
+          "key": "C",
+          "text": "Giảm tiền gửi, giảm tiền vay"
+        },
+        {
+          "key": "D",
+          "text": "Tăng tiền gửi, giảm tiền vay"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất thấp làm gửi tiền kém hấp dẫn (tiền gửi giảm) và vay rẻ hơn (tiền vay tăng).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tác động của lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "30",
+      "number": "30",
+      "section": "",
+      "type": "single",
+      "question": "NHTM có chức năng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Huy động vốn"
+        },
+        {
+          "key": "B",
+          "text": "Sử dụng vốn"
+        },
+        {
+          "key": "C",
+          "text": "Huy động vốn, sử dụng vốn"
+        },
+        {
+          "key": "D",
+          "text": "Đầu tư vốn"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "NHTM vừa huy động vốn vừa sử dụng vốn huy động được để cho vay, đầu tư; phương án nêu cả hai là đầy đủ nhất.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "31",
+      "number": "31",
+      "section": "",
+      "type": "single",
+      "question": "NHTM hoạt động có mục đích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tìm kiếm lợi nhuận"
+        },
+        {
+          "key": "B",
+          "text": "Trợ giúp cho hoạt động của NHTW"
+        },
+        {
+          "key": "C",
+          "text": "Thực hiện chính sách tiền tệ quốc gia"
+        },
+        {
+          "key": "D",
+          "text": "Tìm kiếm lợi nhuận và là công cụ điều hành của NHTW"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "NHTM là doanh nghiệp kinh doanh tiền tệ, mục đích hoạt động là lợi nhuận.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "32",
+      "number": "32",
+      "section": "",
+      "type": "single",
+      "question": "Ngân hàng phát triển chuyên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đầu tư vào các dự án dài hạn"
+        },
+        {
+          "key": "B",
+          "text": "Đầu tư vào các dự án ngắn hạn"
+        },
+        {
+          "key": "C",
+          "text": "Đầu tư vào các dự án dài và ngắn hạn"
+        },
+        {
+          "key": "D",
+          "text": "Đầu tư vào các dự án dài hạn do nhà nước chỉ đạo"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Ngân hàng phát triển chuyên tài trợ vốn trung và dài hạn cho các dự án phát triển theo định hướng, chỉ đạo của Nhà nước.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "các loại ngân hàng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "33",
+      "number": "33",
+      "section": "",
+      "type": "single",
+      "question": "Ngân hàng chính sách hoạt động không:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vì mục đích lợi nhuận"
+        },
+        {
+          "key": "B",
+          "text": "Tài trợ cho các đối tượng chính sách"
+        },
+        {
+          "key": "C",
+          "text": "Có lãi"
+        },
+        {
+          "key": "D",
+          "text": "Mang tính xã hội"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Ngân hàng chính sách phục vụ các đối tượng chính sách, mang tính xã hội và hoạt động không vì mục đích lợi nhuận.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "các loại ngân hàng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "34",
+      "number": "34",
+      "section": "",
+      "type": "single",
+      "question": "Chức năng trung gian thanh toán của NHTM là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhận tiền gửi của khách hàng"
+        },
+        {
+          "key": "B",
+          "text": "Thu hộ tiền cho khách hàng"
+        },
+        {
+          "key": "C",
+          "text": "Thu hộ và chi hộ tiền cho khách hàng"
+        },
+        {
+          "key": "D",
+          "text": "Chi hộ tiền cho khách hàng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Làm trung gian thanh toán, ngân hàng thay khách hàng cả **thu hộ** lẫn **chi hộ**.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "35",
+      "number": "35",
+      "section": "",
+      "type": "single",
+      "question": "Chức năng trung gian tín dụng của NHTM là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đi vay"
+        },
+        {
+          "key": "B",
+          "text": "Cho vay"
+        },
+        {
+          "key": "C",
+          "text": "Đi vay để cho vay"
+        },
+        {
+          "key": "D",
+          "text": "Thanh toán hộ cho khách hàng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Trung gian tín dụng là cầu nối giữa nơi thừa vốn và nơi thiếu vốn: \"đi vay để cho vay\".",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "36",
+      "number": "36",
+      "section": "",
+      "type": "single",
+      "question": "Chức năng chủ yếu của NHTM là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhận tiền gửi của khách hàng"
+        },
+        {
+          "key": "B",
+          "text": "Thu nợ cho khách hàng"
+        },
+        {
+          "key": "C",
+          "text": "Chi hộ cho khách hàng"
+        },
+        {
+          "key": "D",
+          "text": "Nhận tiền gửi, bảo quản và chi tiền cho khách hàng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Trong các phương án, đây là phương án bao quát nhất (nhận gửi, bảo quản và chi tiền); các phương án còn lại chỉ nêu một phần nghiệp vụ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng NHTM"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "37",
+      "number": "37",
+      "section": "",
+      "type": "single",
+      "question": "Các trung gian tài chính phi ngân hàng là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các NHTM"
+        },
+        {
+          "key": "B",
+          "text": "Các trung gian tài chính được phép huy động tiền gửi"
+        },
+        {
+          "key": "C",
+          "text": "Các trung gian tài chính chỉ huy động tiền gửi"
+        },
+        {
+          "key": "D",
+          "text": "Các trung gian tài chính không được phép huy động tiền gửi không kì hạn"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Trung gian tài chính phi ngân hàng (bảo hiểm, công ty tài chính, quỹ đầu tư...) không được nhận tiền gửi không kỳ hạn và không làm dịch vụ thanh toán như ngân hàng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "trung gian tài chính"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "38",
+      "number": "38",
+      "section": "",
+      "type": "single",
+      "question": "Cầu tiền giao dịch nhằm đáp ứng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các nhu cầu dự phòng của các chủ thể"
+        },
+        {
+          "key": "B",
+          "text": "Các nhu cầu giao dịch của các chủ thể đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "Các nhu cầu giao dịch và dự phòng"
+        },
+        {
+          "key": "D",
+          "text": "Các nhu cầu đầu tư"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Cầu tiền giao dịch phục vụ nhu cầu giao dịch, chi trả thường xuyên; nhu cầu dự phòng và đầu tư (đầu cơ) là các động cơ khác.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cầu tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "39",
+      "number": "39",
+      "section": "",
+      "type": "single",
+      "question": "Cầu tiền dự phòng là nhằm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đáp ứng các khoản chi tiêu"
+        },
+        {
+          "key": "B",
+          "text": "Đáp ứng các khoản chi tiêu theo kế hoạch"
+        },
+        {
+          "key": "C",
+          "text": "Đáp ứng các khoản chi tiêu được dự tính"
+        },
+        {
+          "key": "D",
+          "text": "Đáp ứng các khoản chi tiêu không dự tính trước được"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Cầu tiền dự phòng dùng cho các khoản chi bất ngờ, không dự tính trước được.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cầu tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "40",
+      "number": "40",
+      "section": "",
+      "type": "single",
+      "question": "Khối tiền M1 bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền mặt lưu thông ngoài hệ thống ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Tiền mặt lưu thông ngoài hệ thống ngân hàng và tiền gửi không kì hạn tại các ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Tiền gửi không kì hạn tại hệ thống ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Toàn bộ tiền mặt được NHTW phát hành ra"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "$M_1$ = tiền mặt lưu thông ngoài hệ thống ngân hàng + tiền gửi không kỳ hạn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "khối tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "41",
+      "number": "41",
+      "section": "",
+      "type": "single",
+      "question": "Khối tiền M2 bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toàn bộ khối tiền M1 và tiền gửi tiết kiệm tại các ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Tiền gửi tiết kiệm và tiền gửi có kì hạn tại các ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Khối tiền M1 và tiền gửi có kì hạn tại các ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Khối tiền M1, tiền gửi tiết kiệm và tiền gửi có kì hạn tại các ngân hàng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "$M_2 = M_1$ + tiền gửi tiết kiệm + tiền gửi có kỳ hạn tại các ngân hàng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "khối tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "42",
+      "number": "42",
+      "section": "",
+      "type": "single",
+      "question": "Tiền trung ương bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền mặt phát ra và tiền gửi của các NHTM tại NHTW"
+        },
+        {
+          "key": "B",
+          "text": "Toàn bộ tiền mặt do NHTW phát ra"
+        },
+        {
+          "key": "C",
+          "text": "Toàn bộ dự trữ của các NHTM"
+        },
+        {
+          "key": "D",
+          "text": "Tiền mặt trong quĩ của NHTM và tiền gửi của các NHTM tại NHTW"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tiền trung ương (MB) gồm toàn bộ tiền mặt NHTW đã phát hành ra và tiền gửi của các NHTM tại NHTW.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tiền trung ương"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "43",
+      "number": "43",
+      "section": "",
+      "type": "single",
+      "question": "Hệ số nhân tiền m1 chịu ảnh hưởng của:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ tiền mặt so với tiền gửi"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ dự trữ bắt buộc do NHTW qui định"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ dự trữ quá mức so với tổng tiền gửi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các yếu tố trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "$m_1 = \\frac{1 + r_c}{r_c + r_d + r_e}$, phụ thuộc cả tỷ lệ tiền mặt so với tiền gửi ($r_c$), tỷ lệ dự trữ bắt buộc ($r_d$) và tỷ lệ dự trữ dư thừa ($r_e$).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "số nhân tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "44",
+      "number": "44",
+      "section": "",
+      "type": "single",
+      "question": "Hệ số nhân tiền m1 thay đổi do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Công chúng rút tiền mặt ở ngân hàng để chi tiêu"
+        },
+        {
+          "key": "B",
+          "text": "Công chúng tăng chi tiêu bằng tiền mặt tại quĩ"
+        },
+        {
+          "key": "C",
+          "text": "Công chúng giảm chi tiêu bằng tiền mặt tại quĩ"
+        },
+        {
+          "key": "D",
+          "text": "Công chúng sử dụng phương tiện thanh toán qua ngân hàng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Rút tiền mặt khỏi ngân hàng làm tỷ lệ tiền mặt so với tiền gửi ($r_c$) tăng nên số nhân tiền $m_1$ giảm. Việc chi tiêu bằng tiền mặt đang có sẵn không làm thay đổi tỷ lệ này.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "số nhân tiền"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "45",
+      "number": "45",
+      "section": "",
+      "type": "single",
+      "question": "Hoạt động mua của NHTW trên thị trường vàng gây ra:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng tiền trung ương giảm"
+        },
+        {
+          "key": "B",
+          "text": "Lượng tiền trung ương tăng"
+        },
+        {
+          "key": "C",
+          "text": "Lượng tiền cung ứng giảm"
+        },
+        {
+          "key": "D",
+          "text": "Lượng tiền trung ương và lượng tiền cung ứng giảm"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "NHTW mua vàng thì phải đưa tiền ra trả người bán, do đó lượng tiền trung ương (MB) tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tiền trung ương"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "46",
+      "number": "46",
+      "section": "",
+      "type": "single",
+      "question": "Lạm phát do cầu kéo xảy ra do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp lực gia tăng do AD"
+        },
+        {
+          "key": "B",
+          "text": "MD tăng vượt quá MS"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và C"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "Lạm phát cầu kéo phát sinh khi tổng cầu (AD) tăng vượt quá khả năng cung ứng hàng hoá của nền kinh tế.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lạm phát cầu kéo"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "47",
+      "number": "47",
+      "section": "",
+      "type": "single",
+      "question": "Lạm phát do chi phí đẩy xảy ra khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí sản xuất tăng đẩy giá tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Chi tiêu của các chủ thể kinh tế tăng"
+        },
+        {
+          "key": "C",
+          "text": "Chi đầu tư của các DN tăng"
+        },
+        {
+          "key": "D",
+          "text": "Cả B và C"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "Chi phí sản xuất tăng làm tổng cung giảm, đẩy mức giá lên. Tăng chi tiêu và chi đầu tư thuộc về phía cầu.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lạm phát chi phí đẩy"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "48",
+      "number": "48",
+      "section": "",
+      "type": "single",
+      "question": "Xu hướng gia tăng mức giá trung bình của hàng hoá và dịch vụ là biểu hiện của hiện tượng nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lạm phát"
+        },
+        {
+          "key": "B",
+          "text": "Sự gia tăng chi phí sản xuất"
+        },
+        {
+          "key": "C",
+          "text": "Sự gia tăng tổng cầu"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "Lạm phát là sự gia tăng liên tục của mức giá chung (mức giá trung bình) theo thời gian.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lạm phát"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "49",
+      "number": "49",
+      "section": "",
+      "type": "single",
+      "question": "Tốc độ lưu thông tiền tệ (V) cho biết:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trong một khoảng thời gian nhất định, 1 đơn vị tiền tệ bình quân được chi ra bao nhiêu lần để mua hàng hoá, dịch vụ trong lưu thông"
+        },
+        {
+          "key": "B",
+          "text": "Số lượng tiền cần thiết cho lưu thông"
+        },
+        {
+          "key": "C",
+          "text": "Số vòng quay vốn của DN"
+        },
+        {
+          "key": "D",
+          "text": "Tốc độ gia tăng tiền trong lưu thông"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "$V = \\frac{P \\times Y}{M}$ là số lần bình quân một đơn vị tiền tệ được dùng để mua hàng hoá, dịch vụ trong một thời kỳ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tốc độ lưu thông tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "50",
+      "number": "50",
+      "section": "",
+      "type": "single",
+      "question": "NHTW là ngân hàng của chính phủ vì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là ngân hàng thuộc sở hữu của chính phủ"
+        },
+        {
+          "key": "B",
+          "text": "Cung cấp các sản phẩm, dịch vụ ngân hàng, làm tư vấn... cho chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Là ngân hàng do chính phủ thành lập"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và B"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "NHTW được gọi là ngân hàng của chính phủ do **chức năng**: giữ tài khoản, làm đại lý, tư vấn, cung cấp dịch vụ ngân hàng cho chính phủ, chứ không phải do sở hữu hay cơ quan thành lập.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng NHTW"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "51",
+      "number": "51",
+      "section": "",
+      "type": "single",
+      "question": "Hai trong số những công cụ điều tiết gián tiếp mục tiêu trung gian của chính sách tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hạn mức tín dụng và dự trữ bắt buộc"
+        },
+        {
+          "key": "B",
+          "text": "Khung “lãi suất tối thiểu về tiền gửi-lãi suất tối đa về tiền vay” và chính sách tái chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "Nghiệp vụ thị trường mở và dự trữ bắt buộc"
+        },
+        {
+          "key": "D",
+          "text": "Hạn mức tín dụng và chính sách tái chiết khấu"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Công cụ gián tiếp gồm nghiệp vụ thị trường mở, dự trữ bắt buộc và tái chiết khấu. Hạn mức tín dụng và khung lãi suất là công cụ trực tiếp.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "công cụ chính sách tiền tệ"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "52",
+      "number": "52",
+      "section": "",
+      "type": "single",
+      "question": "Lạm phát do chi phí đẩy xảy ra khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí sản xuất tăng"
+        },
+        {
+          "key": "B",
+          "text": "Chi phí sản xuất tăng đẩy giá lên"
+        },
+        {
+          "key": "C",
+          "text": "Mức cung tiền tăng"
+        },
+        {
+          "key": "D",
+          "text": "Chi tiêu của hộ gia đình tăng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lạm phát chi phí đẩy cần đủ hai vế: chi phí sản xuất tăng **và** đẩy mức giá tăng theo.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lạm phát chi phí đẩy"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "53",
+      "number": "53",
+      "section": "",
+      "type": "single",
+      "question": "NHTW thực hiện nghiệp vụ thị trường mở thông qua cơ chế:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yêu cầu ngân hàng trung gian mua giấy tờ có giá"
+        },
+        {
+          "key": "B",
+          "text": "Cơ chế thị trường"
+        },
+        {
+          "key": "C",
+          "text": "Yêu cầu ngân hàng trung gian bán giấy tờ có giá"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và C"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "NHTW mua bán giấy tờ có giá theo cơ chế thị trường (đấu thầu, tự nguyện), không ép buộc các ngân hàng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ thị trường mở"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "54",
+      "number": "54",
+      "section": "",
+      "type": "single",
+      "question": "Trong mô hình AD-AS, lạm phát cầu kéo xảy ra:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đường AD dịch chuyển sang phải"
+        },
+        {
+          "key": "B",
+          "text": "Đường AD dịch chuyển sang trái"
+        },
+        {
+          "key": "C",
+          "text": "Đường AS dịch chuyển sang phải"
+        },
+        {
+          "key": "D",
+          "text": "Đường AS dịch chuyển sang trái"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tổng cầu tăng làm đường AD dịch sang phải, mức giá cân bằng tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lạm phát cầu kéo"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "55",
+      "number": "55",
+      "section": "",
+      "type": "single",
+      "question": "Sự gia tăng của yếu tố nào sau đây làm tổng cầu AD tăng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lương của công chức khu vực nhà nước"
+        },
+        {
+          "key": "B",
+          "text": "Giá nguyên liệu (xăng dầu, sắt thép...)"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và C"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "Lương công chức tăng làm chi tiêu tăng nên AD tăng. Giá nguyên liệu tác động lên tổng cung, còn lãi suất tăng lại làm AD giảm.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tổng cầu"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "56",
+      "number": "56",
+      "section": "",
+      "type": "single",
+      "question": "Nghiệp vụ thị trường mở được hiểu theo định nghĩa nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là hoạt động làm giảm dự trữ (R) của hệ thống ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Là việc NHTW quản lý việc mua, bán chứng khoán của NHTM trên thị trường tiền tệ"
+        },
+        {
+          "key": "C",
+          "text": "Là hoạt động mua, bán giấy tờ có giá của NHTW trên thị trường tiền tệ"
+        },
+        {
+          "key": "D",
+          "text": "Là cơ chế tác động trực tiếp tới lãi suất kinh doanh của hệ thống NHTM"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Nghiệp vụ thị trường mở là việc **NHTW** mua, bán giấy tờ có giá trên thị trường tiền tệ để điều tiết dự trữ của ngân hàng và cung tiền.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ thị trường mở"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "57",
+      "number": "57",
+      "section": "",
+      "type": "single",
+      "question": "Ưu điểm của công cụ nghiệp vụ thị trường mở trong điều tiết mục tiêu trung gian:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Linh hoạt, chủ động, chính xác"
+        },
+        {
+          "key": "B",
+          "text": "Kiểm soát được MBn"
+        },
+        {
+          "key": "C",
+          "text": "Tác động trực tiếp tới MS"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và B"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Nghiệp vụ thị trường mở linh hoạt, chủ động, chính xác và giúp NHTW kiểm soát được MBn (phần tiền trung ương không do vay). Nó chỉ tác động **gián tiếp** tới MS thông qua MB và số nhân tiền.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ thị trường mở"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "58",
+      "number": "58",
+      "section": "",
+      "type": "single",
+      "question": "Ưu điểm của công cụ nghiệp vụ thị trường mở trong điều tiết mục tiêu trung gian:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm thay đổi dễ dàng GDP"
+        },
+        {
+          "key": "B",
+          "text": "Tác động trực tiếp tới MS"
+        },
+        {
+          "key": "C",
+          "text": "Làm thay đổi ngay lãi suất cho vay đối với nền kinh tế"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Nghiệp vụ thị trường mở tác động gián tiếp tới MS, còn GDP và lãi suất cho vay chỉ thay đổi sau một độ trễ, nên cả ba phát biểu đều sai.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ thị trường mở"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "59",
+      "number": "59",
+      "section": "",
+      "type": "single",
+      "question": "Lượng tiền cung ứng MS có thể tính như sau:",
+      "options": [
+        {
+          "key": "A",
+          "text": "MS=M1+M2+M3"
+        },
+        {
+          "key": "B",
+          "text": "MS=C+R"
+        },
+        {
+          "key": "C",
+          "text": "MS=MBn+DL"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Cung tiền $MS = m \\times MB$ (hoặc $M_1 = C + D$). Còn $C + R$ và $MB_n + DL$ đều là công thức của tiền trung ương MB; các khối M1, M2, M3 lồng nhau nên không cộng lại.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cung tiền"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "60",
+      "number": "60",
+      "section": "",
+      "type": "single",
+      "question": "Lạm phát cao và kéo dài gây nên hậu quả:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Môi trường kinh tế vĩ mô bất ổn định"
+        },
+        {
+          "key": "B",
+          "text": "Sự không công bằng trong phân phối lại thu nhập quốc dân"
+        },
+        {
+          "key": "C",
+          "text": "Thất nghiệp gia tăng"
+        },
+        {
+          "key": "D",
+          "text": "Cả A, B và C"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Lạm phát cao kéo dài làm môi trường vĩ mô bất ổn, phân phối lại thu nhập không công bằng và đầu tư suy giảm khiến thất nghiệp tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "hậu quả lạm phát"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "61",
+      "number": "61",
+      "section": "",
+      "type": "single",
+      "question": "Lạm phát do chi phí đẩy xảy ra khi có sự gia tăng yếu tố:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi tiêu cho đầu tư của DN"
+        },
+        {
+          "key": "B",
+          "text": "Chi tiêu của chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Chi tiêu của hộ gia đình"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Chi tiêu của doanh nghiệp, chính phủ, hộ gia đình đều thuộc tổng cầu, gây lạm phát cầu kéo chứ không phải chi phí đẩy.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lạm phát chi phí đẩy"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "62",
+      "number": "62",
+      "section": "",
+      "type": "single",
+      "question": "Lạm phát do chi phí đẩy xảy ra bởi áp lực của sự gia tăng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí tiền lương cho công nhân"
+        },
+        {
+          "key": "B",
+          "text": "Chi phí nguyên vật liệu"
+        },
+        {
+          "key": "C",
+          "text": "Chi lương cho ban giám đốc"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và B"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Chi phí tiền lương công nhân và nguyên vật liệu là hai khoản chi phí sản xuất chủ yếu; khi chúng tăng, tổng cung giảm và giá tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lạm phát chi phí đẩy"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "63",
+      "number": "63",
+      "section": "",
+      "type": "single",
+      "question": "Thành phần mức cung tiền M1 gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "C và R"
+        },
+        {
+          "key": "B",
+          "text": "C và D"
+        },
+        {
+          "key": "C",
+          "text": "C, D và T"
+        },
+        {
+          "key": "D",
+          "text": "C, DL và MBn"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "$M_1 = C + D$: tiền mặt ngoài ngân hàng cộng tiền gửi không kỳ hạn. R là dự trữ của ngân hàng, T là tiền gửi có kỳ hạn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "khối tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "64",
+      "number": "64",
+      "section": "",
+      "type": "single",
+      "question": "NHTW là thành viên của loại thị trường tài chính nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường tiền tệ"
+        },
+        {
+          "key": "B",
+          "text": "Thị trường chứng khoán"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường vốn"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và B"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "NHTW tham gia thị trường tiền tệ để điều hành chính sách tiền tệ (thị trường mở, tái chiết khấu, liên ngân hàng).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "65",
+      "number": "65",
+      "section": "",
+      "type": "single",
+      "question": "Mục tiêu chủ yếu và dài hạn của chính sách tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng trưởng kinh tế"
+        },
+        {
+          "key": "B",
+          "text": "Ổn định giá cả"
+        },
+        {
+          "key": "C",
+          "text": "Tạo nhiều việc làm"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và C"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Ổn định giá cả (kiểm soát lạm phát) là mục tiêu hàng đầu và dài hạn của chính sách tiền tệ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "mục tiêu chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "66",
+      "number": "66",
+      "section": "",
+      "type": "single",
+      "question": "Cặp mục tiêu thống nhất với nhau cả trong ngắn hạn và dài hạn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng trưởng kinh tế và tạo nhiều việc làm"
+        },
+        {
+          "key": "B",
+          "text": "Tăng trưởng kinh tế và ổn định giá cả"
+        },
+        {
+          "key": "C",
+          "text": "Tăng trưởng kinh tế và ổn định tỷ giá hối đoái"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tăng trưởng kinh tế tạo thêm việc làm nên hai mục tiêu này cùng chiều cả trong ngắn hạn và dài hạn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "mục tiêu chính sách tiền tệ"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "67",
+      "number": "67",
+      "section": "",
+      "type": "single",
+      "question": "Cặp mục tiêu mâu thuẫn nhau trong ngắn hạn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng trưởng kinh tế và tạo nhiều việc làm"
+        },
+        {
+          "key": "B",
+          "text": "Tăng trưởng kinh tế và ổn định giá cả"
+        },
+        {
+          "key": "C",
+          "text": "Ổn định giá cả và giảm thất nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Trong ngắn hạn, kích thích tăng trưởng thường làm giá tăng, còn thắt chặt để ổn định giá thì làm tăng trưởng chậm lại.",
+      "answerSource": "document",
+      "note": "Câu có thể có hai đáp án đúng: \"Ổn định giá cả và giảm thất nghiệp\" cũng mâu thuẫn nhau trong ngắn hạn (đường Phillips). Vẫn giữ đáp án B như file.",
+      "tags": [
+        "mục tiêu chính sách tiền tệ"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "68",
+      "number": "68",
+      "section": "",
+      "type": "single",
+      "question": "Tiêu chuẩn để lựa chọn mục tiêu trung gian của chính sách tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thể định lượng được nhanh và chính xác"
+        },
+        {
+          "key": "B",
+          "text": "Có thể kiểm soát được"
+        },
+        {
+          "key": "C",
+          "text": "Có liên hệ chặt chẽ với mục tiêu cuối cùng"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả tiêu chuẩn trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Mục tiêu trung gian phải đo lường được, NHTW kiểm soát được và có liên hệ chặt chẽ với mục tiêu cuối cùng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "mục tiêu trung gian"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "69",
+      "number": "69",
+      "section": "",
+      "type": "single",
+      "question": "Tiêu chuẩn nào thuộc tiêu chuẩn để lựa chọn chỉ tiêu hoạt động của chính sách tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thể định lượng được nhanh và chính xác"
+        },
+        {
+          "key": "B",
+          "text": "Có thể kiểm soát được"
+        },
+        {
+          "key": "C",
+          "text": "Có liên hệ chặt chẽ với mục tiêu cuối cùng"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và B"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Chỉ tiêu hoạt động cần đo lường được, kiểm soát được và liên hệ chặt với mục tiêu **trung gian**; liên hệ với mục tiêu cuối cùng là tiêu chuẩn của mục tiêu trung gian.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "mục tiêu hoạt động"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "70",
+      "number": "70",
+      "section": "",
+      "type": "single",
+      "question": "Công cụ nào sau đây không thuộc loại công cụ gián tiếp trong điều hành chính sách tiền tệ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ bắt buộc"
+        },
+        {
+          "key": "B",
+          "text": "Chính sách tái chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "Nghiệp vụ thị trường mở"
+        },
+        {
+          "key": "D",
+          "text": "Hạn mức tín dụng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Hạn mức tín dụng là công cụ trực tiếp vì khống chế thẳng dư nợ của các NHTM.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "công cụ chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "71",
+      "number": "71",
+      "section": "",
+      "type": "single",
+      "question": "Tiền giấy là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền được làm bằng giấy"
+        },
+        {
+          "key": "B",
+          "text": "Là tiền không có giá trị bản thân"
+        },
+        {
+          "key": "C",
+          "text": "Là tiền chỉ có giá trị danh nghĩa ghi trên bề mặt"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 câu trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tiền giấy làm bằng giấy, bản thân gần như không có giá trị nội tại, chỉ mang giá trị danh nghĩa ghi trên bề mặt.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tiền giấy"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "72",
+      "number": "72",
+      "section": "",
+      "type": "single",
+      "question": "Căn cứ vào chủ thể tham gia, tín dụng được chia thành:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tín dụng thương mại; tín dụng ngân hàng; tín dụng nhà nước; tín dụng thuê mua"
+        },
+        {
+          "key": "B",
+          "text": "Tín dụng thương mại; tín dụng nhà nước; tín dụng ngân hàng; tín dụng thuê mua"
+        },
+        {
+          "key": "C",
+          "text": "Tín dụng nhà nước; tín dụng thương mại; tín dụng ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Tín dụng ngân hàng; tín dụng thương mại; tín dụng tiêu dùng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Theo chủ thể tham gia, tín dụng gồm tín dụng thương mại, tín dụng nhà nước, tín dụng ngân hàng và tín dụng thuê mua.",
+      "answerSource": "document",
+      "note": "Phương án A và B trong file có nội dung giống nhau (chỉ khác thứ tự liệt kê), nên chọn A về bản chất cũng đúng. Vẫn giữ đáp án B như file.",
+      "tags": [
+        "phân loại tín dụng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "73",
+      "number": "73",
+      "section": "",
+      "type": "single",
+      "question": "Dựa vào cơ sở nào để đánh giá mức độ thiếu hay thừa tiền trong nền kinh tế:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tốc độ tăng trưởng kinh tế trong năm"
+        },
+        {
+          "key": "B",
+          "text": "Sự biến động về lãi suất thị trường"
+        },
+        {
+          "key": "C",
+          "text": "Sự biến động của chỉ số giá cả"
+        },
+        {
+          "key": "D",
+          "text": "Tỷ lệ thất nghiệp của nền kinh tế"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Thừa tiền làm mức giá tăng, thiếu tiền làm mức giá giảm, nên biến động của chỉ số giá phản ánh mức độ thừa hay thiếu tiền.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cung cầu tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "74",
+      "number": "74",
+      "section": "",
+      "type": "single",
+      "question": "Đặc điểm của tín dụng ngân hàng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là quan hệ tín dụng 2 chiều"
+        },
+        {
+          "key": "B",
+          "text": "Là quan hệ tín dụng 1 chiều"
+        },
+        {
+          "key": "C",
+          "text": "Là quan hệ tín dụng gián tiếp 2 chiều"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 câu đều đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Ngân hàng là trung gian (gián tiếp) và vừa đi vay vừa cho vay (hai chiều).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng ngân hàng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "75",
+      "number": "75",
+      "section": "",
+      "type": "single",
+      "question": "Tín dụng ngân hàng không có đặc điểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thủ tục vay mượn thường đơn giản, nhanh gọn"
+        },
+        {
+          "key": "B",
+          "text": "Thời hạn tín dụng gồm có ngắn, trung và dài hạn"
+        },
+        {
+          "key": "C",
+          "text": "Khối lượng tín dụng thường lớn"
+        },
+        {
+          "key": "D",
+          "text": "Phạm vi tín dụng thường rất rộng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Vay ngân hàng phải qua thẩm định, hồ sơ, tài sản bảo đảm nên thủ tục thường không đơn giản, nhanh gọn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng ngân hàng"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "76",
+      "number": "76",
+      "section": "",
+      "type": "single",
+      "question": "Tín dụng thương mại là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quan hệ tín dụng giữa DN và người tiêu dùng"
+        },
+        {
+          "key": "B",
+          "text": "Quan hệ tín dụng giữa DN và ngân hàng thương mại"
+        },
+        {
+          "key": "C",
+          "text": "Quan hệ mua bán chịu hàng hoá giữa DN trực tiếp sản xuất kinh doanh hàng hoá với nhau"
+        },
+        {
+          "key": "D",
+          "text": "Quan hệ mua bán chịu hàng hoá giữa DN và người tiêu dùng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tín dụng thương mại là mua bán chịu hàng hoá giữa các doanh nghiệp trực tiếp sản xuất, kinh doanh với nhau.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng thương mại"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "77",
+      "number": "77",
+      "section": "",
+      "type": "single",
+      "question": "Tín dụng thương mại sử dụng công cụ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu"
+        },
+        {
+          "key": "B",
+          "text": "Thương phiếu"
+        },
+        {
+          "key": "C",
+          "text": "Kỳ phiếu ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 câu trên"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Công cụ của tín dụng thương mại là thương phiếu (hối phiếu, lệnh phiếu).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng thương mại"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "78",
+      "number": "78",
+      "section": "",
+      "type": "single",
+      "question": "Đặc điểm nào không phải của thương phiếu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính trừu tượng"
+        },
+        {
+          "key": "B",
+          "text": "Tính cụ thể"
+        },
+        {
+          "key": "C",
+          "text": "Tính pháp lý"
+        },
+        {
+          "key": "D",
+          "text": "Tính chuyển nhượng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Thương phiếu có ba đặc điểm: tính trừu tượng (không ghi nguyên nhân nợ), tính pháp lý (bắt buộc trả tiền) và tính chuyển nhượng (lưu thông).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thương phiếu"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "79",
+      "number": "79",
+      "section": "",
+      "type": "single",
+      "question": "Tín dụng thương mại là quan hệ tín dụng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trực tiếp và 1 chiều"
+        },
+        {
+          "key": "B",
+          "text": "Trực tiếp và 2 chiều"
+        },
+        {
+          "key": "C",
+          "text": "Gián tiếp và 2 chiều"
+        },
+        {
+          "key": "D",
+          "text": "Gián tiếp và 1 chiều"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Hai doanh nghiệp giao dịch thẳng với nhau (trực tiếp) và vốn chỉ đi từ bên bán chịu sang bên mua chịu (một chiều).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng thương mại"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "80",
+      "number": "80",
+      "section": "",
+      "type": "single",
+      "question": "Tín dụng thương mại không có đặc điểm nào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phạm vi tín dụng hẹp"
+        },
+        {
+          "key": "B",
+          "text": "Thời gian tín dụng ngắn"
+        },
+        {
+          "key": "C",
+          "text": "Khối lượng tín dụng nhỏ"
+        },
+        {
+          "key": "D",
+          "text": "Là quan hệ tín dụng gián tiếp"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tín dụng thương mại là quan hệ **trực tiếp** giữa các doanh nghiệp, có quy mô, thời hạn và phạm vi hạn chế.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tín dụng thương mại"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "81",
+      "number": "81",
+      "section": "",
+      "type": "single",
+      "question": "Nhận định nào là sai về thị trường thứ cấp",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là nơi giao dịch các chứng khoán kém phẩm chất"
+        },
+        {
+          "key": "B",
+          "text": "Là nơi luân chuyển vốn đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "Là nơi tạo cơ hội đầu tư cho công chúng"
+        },
+        {
+          "key": "D",
+          "text": "Là nơi chuyển đổi sở hữu về chứng khoán"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Thị trường thứ cấp mua bán lại các chứng khoán đã phát hành, không liên quan đến việc chứng khoán có chất lượng kém hay không.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường thứ cấp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "82",
+      "number": "82",
+      "section": "",
+      "type": "single",
+      "question": "Thị trường chứng khoán tập trung là thị trường",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giao dịch thoả thuận diễn ra đồng thời với giao dịch khớp lệnh"
+        },
+        {
+          "key": "B",
+          "text": "Giao dịch khớp lệnh"
+        },
+        {
+          "key": "C",
+          "text": "Giao dịch tất cả các loại chứng khoán"
+        },
+        {
+          "key": "D",
+          "text": "Giao dịch chứng khoán của công ty vừa và nhỏ"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Đặc trưng của thị trường tập trung (sở giao dịch) là khớp lệnh tập trung; giao dịch thoả thuận là đặc trưng của thị trường OTC, dù trên thực tế các sở giao dịch vẫn có thêm phương thức thoả thuận.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường chứng khoán"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "83",
+      "number": "83",
+      "section": "",
+      "type": "single",
+      "question": "Thị trường chứng khoán sơ cấp là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường mua đi bán lại chứng khoán"
+        },
+        {
+          "key": "B",
+          "text": "Thị trường tạo tính thanh khoản cho chứng khoán"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường phát hành chứng khoán"
+        },
+        {
+          "key": "D",
+          "text": "Không câu nào đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Thị trường sơ cấp là nơi phát hành chứng khoán lần đầu để huy động vốn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường sơ cấp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "84",
+      "number": "84",
+      "section": "",
+      "type": "single",
+      "question": "Thị trường chứng khoán thứ cấp là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường huy động vốn"
+        },
+        {
+          "key": "B",
+          "text": "Thị trường tạo hàng hoá chứng khoán"
+        },
+        {
+          "key": "C",
+          "text": "Thị trường tạo tính thanh khoản cho chứng khoán"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Thị trường thứ cấp mua đi bán lại chứng khoán đã phát hành nên tạo tính thanh khoản; huy động vốn và tạo hàng hoá là việc của thị trường sơ cấp.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường thứ cấp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "85",
+      "number": "85",
+      "section": "",
+      "type": "single",
+      "question": "Cơ quan quản lý Nhà nước đối với TTCK là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sở giao dịch chứng khoán"
+        },
+        {
+          "key": "B",
+          "text": "Hiệp hội kinh doanh chứng khoán"
+        },
+        {
+          "key": "C",
+          "text": "Uỷ ban chứng khoán nhà nước"
+        },
+        {
+          "key": "D",
+          "text": "Uỷ ban chính quyền địa phương"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Uỷ ban Chứng khoán Nhà nước là cơ quan quản lý nhà nước về chứng khoán và thị trường chứng khoán.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường chứng khoán"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "86",
+      "number": "86",
+      "section": "",
+      "type": "single",
+      "question": "Tổ chức nào được phát hành cổ phiếu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Công ty trách nhiệm hữu hạn"
+        },
+        {
+          "key": "B",
+          "text": "Công ty hợp danh"
+        },
+        {
+          "key": "C",
+          "text": "Doanh nghiệp nhà nước"
+        },
+        {
+          "key": "D",
+          "text": "Công ty cổ phần"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Vốn điều lệ của công ty cổ phần được chia thành cổ phần nên đây là loại hình được phát hành cổ phiếu.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cổ phiếu"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "87",
+      "number": "87",
+      "section": "",
+      "type": "single",
+      "question": "Đối tượng tham gia mua-bán chứng khoán trên TTCK là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính phủ"
+        },
+        {
+          "key": "B",
+          "text": "Các NHTM"
+        },
+        {
+          "key": "C",
+          "text": "Quĩ đầu tư chứng khoán"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 câu trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Chính phủ, NHTM và quỹ đầu tư đều có thể tham gia mua bán chứng khoán trên thị trường.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường chứng khoán"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "88",
+      "number": "88",
+      "section": "",
+      "type": "single",
+      "question": "Chức năng của thị trường sơ cấp là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luân chuyển vốn"
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng vốn cho chủ thể phát hành chứng khoán"
+        },
+        {
+          "key": "C",
+          "text": "Kiếm lợi nhuận do kinh doanh chênh lệch giá"
+        },
+        {
+          "key": "D",
+          "text": "Tăng tính thanh khoản của chứng khoán"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tiền bán chứng khoán ở thị trường sơ cấp chảy về chủ thể phát hành nên làm tăng vốn cho họ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường sơ cấp"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "89",
+      "number": "89",
+      "section": "",
+      "type": "single",
+      "question": "Trong trường hợp phá sản, giải thể doanh nghiệp, các cổ đông sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là chủ nợ chung"
+        },
+        {
+          "key": "B",
+          "text": "Mất toàn bộ số tiền đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "Được ưu tiên trả lại cổ phần đã góp trước"
+        },
+        {
+          "key": "D",
+          "text": "Được trả cổ phần sau cùng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Cổ đông là chủ sở hữu nên chỉ được nhận phần tài sản còn lại sau khi đã trả hết các chủ nợ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cổ phiếu"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "90",
+      "number": "90",
+      "section": "",
+      "type": "single",
+      "question": "Người sở hữu cổ phiếu và trái phiếu đều được hưởng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất cố định"
+        },
+        {
+          "key": "B",
+          "text": "Thu nhập phụ thuộc vào hoạt động của công ty"
+        },
+        {
+          "key": "C",
+          "text": "Được quyền bầu cử tại đại hội cổ đông"
+        },
+        {
+          "key": "D",
+          "text": "Không câu nào đúng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Lãi suất cố định chỉ có ở trái phiếu; thu nhập phụ thuộc kết quả hoạt động và quyền bầu cử chỉ có ở cổ phiếu. Không quyền lợi nào chung cho cả hai.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cổ phiếu và trái phiếu"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "91",
+      "number": "91",
+      "section": "",
+      "type": "single",
+      "question": "Khi phá sản giải thể công ty, người nắm giữ trái phiếu sẽ được hoàn trả",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trước các khoản vay có thế chấp và các khoản phải trả"
+        },
+        {
+          "key": "B",
+          "text": "Trước thuế"
+        },
+        {
+          "key": "C",
+          "text": "Sau các khoản vay có thế chấp và các khoản phải trả"
+        },
+        {
+          "key": "D",
+          "text": "Trước các cổ đông nắm giữ cổ phiếu ưu đãi và cổ phiếu phổ thông"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Trái chủ là chủ nợ nên được trả trước mọi cổ đông, kể cả cổ đông ưu đãi.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "trái phiếu"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "92",
+      "number": "92",
+      "section": "",
+      "type": "single",
+      "question": "Trái phiếu có thể chuyển đổi có đặc tính sau",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái chủ có quyền chuyển đổi thành cổ phiếu phổ thông trong một thời gian nhất định"
+        },
+        {
+          "key": "B",
+          "text": "Trái chủ có quyền đổi lấy 1 trái phiếu khác nếu như trái phiếu chuyển đổi đó không trả lãi đúng hạn"
+        },
+        {
+          "key": "C",
+          "text": "Cả A, B đúng"
+        },
+        {
+          "key": "D",
+          "text": "Không câu nào đúng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "Trái phiếu chuyển đổi cho trái chủ quyền đổi sang cổ phiếu phổ thông theo tỷ lệ và trong thời gian định trước.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "trái phiếu"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "93",
+      "number": "93",
+      "section": "",
+      "type": "single",
+      "question": "Câu nào sau đây đúng với hợp đồng quyền chọn",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hợp đồng quyền chọn là hợp đồng bắt buộc phải thực hiện"
+        },
+        {
+          "key": "B",
+          "text": "Hợp đồng quyền chọn giống hợp đồng tương lai"
+        },
+        {
+          "key": "C",
+          "text": "Mua quyền chọn là mua quyền được mua hoặc được bán chứ không có nghĩa vụ phải thực hiện"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Người mua quyền chọn có **quyền** chứ không có nghĩa vụ thực hiện; đây là điểm khác với hợp đồng tương lai.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chứng khoán phái sinh"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "94",
+      "number": "94",
+      "section": "",
+      "type": "single",
+      "question": "Câu nào đúng với thị trường sơ cấp",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng lượng vốn đầu tư cho nền kinh tế"
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng lượng tiền trong lưu thông"
+        },
+        {
+          "key": "C",
+          "text": "Không làm tăng lượng tiền trong lưu thông"
+        },
+        {
+          "key": "D",
+          "text": "Giá phát hành do quan hệ cung cầu quyết định"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Thị trường sơ cấp chuyển vốn tiết kiệm vào đầu tư nên làm tăng vốn đầu tư cho nền kinh tế.",
+      "answerSource": "document",
+      "note": "Câu có thể có hai đáp án đúng: phát hành ở thị trường sơ cấp chỉ chuyển tiền từ nhà đầu tư sang tổ chức phát hành, nên \"Không làm tăng lượng tiền trong lưu thông\" cũng là phát biểu đúng. Vẫn giữ đáp án A như file.",
+      "tags": [
+        "thị trường sơ cấp"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "95",
+      "number": "95",
+      "section": "",
+      "type": "single",
+      "question": "Chức năng của thị trường thứ cấp là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Huy động vốn"
+        },
+        {
+          "key": "B",
+          "text": "Xác định giá chứng khoán phát hành ở thị trường sơ cấp"
+        },
+        {
+          "key": "C",
+          "text": "Tập trung vốn"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả ý trên"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Giá trên thị trường thứ cấp là cơ sở để định giá chứng khoán phát hành ở thị trường sơ cấp. Huy động và tập trung vốn là chức năng của thị trường sơ cấp.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường thứ cấp"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "96",
+      "number": "96",
+      "section": "",
+      "type": "single",
+      "question": "Chức năng của thị trường tài chính là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dẫn vốn từ nơi thừa vốn sang nơi thiếu vốn"
+        },
+        {
+          "key": "B",
+          "text": "Hình thành giá các tài sản tài chính"
+        },
+        {
+          "key": "C",
+          "text": "Tạo tính thanh khoản cho tài sản tài chính"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả ý trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Thị trường tài chính dẫn vốn từ nơi thừa sang nơi thiếu, hình thành giá tài sản tài chính và tạo tính thanh khoản.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "97",
+      "number": "97",
+      "section": "",
+      "type": "single",
+      "question": "Thị trường vốn là thị trường giao dịch",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các công cụ tài chính ngắn hạn"
+        },
+        {
+          "key": "B",
+          "text": "Các công cụ tài chính trung và dài hạn"
+        },
+        {
+          "key": "C",
+          "text": "Chứng chỉ tiền gửi"
+        },
+        {
+          "key": "D",
+          "text": "Trái phiếu kho bạc"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Thị trường vốn giao dịch công cụ trung và dài hạn (trên 1 năm); công cụ ngắn hạn thuộc thị trường tiền tệ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường vốn"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "98",
+      "number": "98",
+      "section": "",
+      "type": "single",
+      "question": "Công cụ nào không phải là hàng hoá của thị trường tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thương phiếu"
+        },
+        {
+          "key": "B",
+          "text": "Dự trữ của các ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Trái phiếu chính phủ"
+        },
+        {
+          "key": "D",
+          "text": "Tín phiếu kho bạc"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Trái phiếu chính phủ là công cụ dài hạn, thuộc thị trường vốn. Thương phiếu, tín phiếu kho bạc và dự trữ của ngân hàng là công cụ ngắn hạn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường tiền tệ"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "99",
+      "number": "99",
+      "section": "",
+      "type": "single",
+      "question": "Chủ thể nào không tham gia thị trường tiền tệ liên ngân hàng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngân hàng trung ương"
+        },
+        {
+          "key": "B",
+          "text": "Ngân hàng thương mại"
+        },
+        {
+          "key": "C",
+          "text": "Hiệp hội ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và C"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Thị trường liên ngân hàng gồm NHTW và các tổ chức tín dụng; Hiệp hội ngân hàng là tổ chức nghề nghiệp, không giao dịch vốn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "100",
+      "number": "100",
+      "section": "",
+      "type": "single",
+      "question": "Chứng khoán nào dưới đây không phải là chứng khoán nợ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trái phiếu công ty"
+        },
+        {
+          "key": "B",
+          "text": "Cổ phiếu"
+        },
+        {
+          "key": "C",
+          "text": "Trái phiếu chính phủ"
+        },
+        {
+          "key": "D",
+          "text": "Hợp đồng quyền chọn"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Cổ phiếu xác nhận quyền sở hữu nên là chứng khoán vốn; trái phiếu công ty và trái phiếu chính phủ là chứng khoán nợ.",
+      "answerSource": "document",
+      "note": "Câu có thể có hai đáp án đúng: hợp đồng quyền chọn là chứng khoán phái sinh nên cũng không phải chứng khoán nợ. Vẫn giữ đáp án B như file.",
+      "tags": [
+        "chứng khoán"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "101",
+      "number": "101",
+      "section": "",
+      "type": "single",
+      "question": "Cổ phiếu là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là công cụ tài trợ vốn ngắn hạn"
+        },
+        {
+          "key": "B",
+          "text": "Là chứng khoán nợ"
+        },
+        {
+          "key": "C",
+          "text": "Là chứng khoán vốn"
+        },
+        {
+          "key": "D",
+          "text": "Không câu nào đúng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Cổ phiếu xác nhận quyền sở hữu một phần vốn của công ty nên là chứng khoán vốn, có tính dài hạn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cổ phiếu"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "102",
+      "number": "102",
+      "section": "",
+      "type": "single",
+      "question": "Thị trường chứng khoán không phải là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nơi tập trung và phân phối các nguồn vốn tiết kiệm"
+        },
+        {
+          "key": "B",
+          "text": "Định chế tài chính trực tiếp"
+        },
+        {
+          "key": "C",
+          "text": "Nơi giao dịch cổ phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Nơi giao dịch tín phiếu kho bạc"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tín phiếu kho bạc là công cụ ngắn hạn, giao dịch trên thị trường tiền tệ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "thị trường chứng khoán"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "103",
+      "number": "103",
+      "section": "",
+      "type": "single",
+      "question": "Cổ phiếu thường không có đặc điểm nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời hạn của cổ phiếu không xác định"
+        },
+        {
+          "key": "B",
+          "text": "Cổ tức không phụ thuộc vào kết quả hoạt động của DN"
+        },
+        {
+          "key": "C",
+          "text": "Cổ tức có thể bằng 0"
+        },
+        {
+          "key": "D",
+          "text": "Độ rủi ro cao"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Cổ tức của cổ phiếu thường phụ thuộc vào kết quả kinh doanh và chính sách chia cổ tức, có thể bằng 0.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cổ phiếu"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "104",
+      "number": "104",
+      "section": "",
+      "type": "single",
+      "question": "Người nắm giữ cổ phiếu thường không có quyền nào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quyền biểu quyết những vấn đề liên quan đến quản lý công ty"
+        },
+        {
+          "key": "B",
+          "text": "Quyền nhận cổ tức từ phần lợi nhuận sau thuế và trả cổ tức ưu đãi"
+        },
+        {
+          "key": "C",
+          "text": "Quyền ưu tiên nhận cổ tức và nhận lại vốn góp khi thanh lý công ty"
+        },
+        {
+          "key": "D",
+          "text": "Quyền biểu quyết những vấn đề quan trọng của công ty"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Quyền ưu tiên nhận cổ tức và nhận lại vốn góp khi thanh lý thuộc về cổ đông **ưu đãi**.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cổ phiếu"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "105",
+      "number": "105",
+      "section": "",
+      "type": "single",
+      "question": "Cổ phiếu ưu đãi không có đặc trưng nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quyền ưu tiên nhận cổ tức"
+        },
+        {
+          "key": "B",
+          "text": "Quyền ưu tiên nhận lại vốn góp khi thanh lý công ty"
+        },
+        {
+          "key": "C",
+          "text": "Tích luỹ cổ tức sang năm sau nếu công ty kinh doanh không có lãi"
+        },
+        {
+          "key": "D",
+          "text": "Quyền biểu quyết các vấn đề liên quan đến quản lý công ty"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Cổ đông ưu đãi được ưu tiên về cổ tức và thanh lý, đổi lại thường không có quyền biểu quyết việc quản lý công ty.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cổ phiếu ưu đãi"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "106",
+      "number": "106",
+      "section": "",
+      "type": "single",
+      "question": "Nhược điểm của việc phát hành cổ phiếu để huy động vốn",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phân chia quyền kiểm soát và biểu quyết trong công ty"
+        },
+        {
+          "key": "B",
+          "text": "Chủ động hơn trong việc sử dụng vốn huy động được"
+        },
+        {
+          "key": "C",
+          "text": "Tăng quy mô vốn dài hạn, không bị áp lực phải trả lãi"
+        },
+        {
+          "key": "D",
+          "text": "Tăng khả năng huy động vốn của DN"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Phát hành thêm cổ phiếu làm tăng số cổ đông nên quyền kiểm soát và biểu quyết bị phân chia. Ba phương án còn lại là ưu điểm.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cổ phiếu"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "108",
+      "number": "108",
+      "section": "",
+      "type": "single",
+      "question": "Trái phiếu không có đặc điểm nào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thời hạn xác định trước"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất được trả cố định"
+        },
+        {
+          "key": "C",
+          "text": "Độ rủi ro thấp hơn cổ phiếu"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất có thể bằng 0"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Trái phiếu có thời hạn và lãi suất xác định, phải trả lãi dù doanh nghiệp có lãi hay không. (Trái phiếu không trả lãi định kỳ vẫn sinh lợi vì được bán thấp hơn mệnh giá.)",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "trái phiếu"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "109",
+      "number": "109",
+      "section": "",
+      "type": "single",
+      "question": "Phát hành trái phiếu để huy động vốn có nhược điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "DN chịu sức ép nợ nần và thanh toán nợ gốc, lãi khi đến kì hạn định"
+        },
+        {
+          "key": "B",
+          "text": "Chi phí sử dụng vốn là cố định và được tính vào chi phí kinh doanh của DN"
+        },
+        {
+          "key": "C",
+          "text": "DN không phải phân chia quyền kiểm soát, quản lý DN"
+        },
+        {
+          "key": "D",
+          "text": "DN có thể linh hoạt thay đổi cơ cấu vốn kinh doanh"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Trái phiếu là nợ nên doanh nghiệp bắt buộc phải trả gốc và lãi đúng hạn, gây áp lực tài chính. Ba phương án còn lại là ưu điểm.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "trái phiếu"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "110",
+      "number": "110",
+      "section": "",
+      "type": "single",
+      "question": "Cổ phiếu ưu đãi cổ tức",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là loại chứng khoán nợ"
+        },
+        {
+          "key": "B",
+          "text": "Là loại chứng khoán lai ghép lưỡng tính"
+        },
+        {
+          "key": "C",
+          "text": "Là loại chứng khoán vốn"
+        },
+        {
+          "key": "D",
+          "text": "Không câu nào đúng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Cổ phiếu ưu đãi cổ tức vừa giống cổ phiếu (là vốn chủ sở hữu, không có kỳ hạn) vừa giống trái phiếu (cổ tức thường cố định) nên có tính lưỡng tính.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cổ phiếu ưu đãi"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "111",
+      "number": "111",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất được trả bởi lẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người cho vay cần vốn"
+        },
+        {
+          "key": "B",
+          "text": "Người đi vay cần vốn"
+        },
+        {
+          "key": "C",
+          "text": "Người cho vay đã hy sinh quyền sử dụng vốn"
+        },
+        {
+          "key": "D",
+          "text": "Người cho vay đã hy sinh quyền sở hữu và quyền sử dụng vốn"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi là khoản bù đắp cho người cho vay vì đã nhường quyền **sử dụng** vốn trong một thời gian; quyền sở hữu vẫn thuộc về họ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "112",
+      "number": "112",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất tiền gửi thay đổi do",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thay đổi thời hạn tiền gửi"
+        },
+        {
+          "key": "B",
+          "text": "Thay đổi lãi suất của thị trường"
+        },
+        {
+          "key": "C",
+          "text": "Thay đổi lãi suất chỉ đạo của NHTW"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các yếu tố trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Lãi suất tiền gửi chịu ảnh hưởng của kỳ hạn, lãi suất thị trường và lãi suất chỉ đạo của NHTW.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất tiền gửi"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "113",
+      "number": "113",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất tiền gửi của một ngân hàng tăng lên do",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngân hàng nhận gửi mất uy tín"
+        },
+        {
+          "key": "B",
+          "text": "Ngân hàng nhận gửi có thêm dự án cho vay lớn"
+        },
+        {
+          "key": "C",
+          "text": "Ngân hàng nhận gửi có quy mô tiền gửi nhỏ"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả ý trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Ngân hàng kém uy tín, quy mô nhỏ hoặc cần thêm vốn cho dự án lớn đều phải trả lãi cao hơn để hút tiền gửi.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất tiền gửi"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "114",
+      "number": "114",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất tiền vay được áp dụng khi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các ngân hàng cho vay khách hàng"
+        },
+        {
+          "key": "B",
+          "text": "Các ngân hàng nhận tiền gửi của khách hàng"
+        },
+        {
+          "key": "C",
+          "text": "Các ngân hàng đi vay NHTW"
+        },
+        {
+          "key": "D",
+          "text": "Các ngân hàng gửi tiền tại NHTW"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất tiền vay là lãi suất ngân hàng thu khi cho khách hàng vay.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "115",
+      "number": "115",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất chiết khấu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất kinh doanh của các ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất chỉ đạo của NHTW"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất áp dụng khi các ngân hàng huy động vốn"
+        },
+        {
+          "key": "D",
+          "text": "Lãi suất định hướng cho các lãi suất khác"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất chiết khấu áp dụng khi NHTM chiết khấu giấy tờ có giá cho khách hàng nên là lãi suất kinh doanh. Lãi suất chỉ đạo của NHTW là lãi suất **tái** chiết khấu.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất chiết khấu"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "116",
+      "number": "116",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất cơ bản là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất do NHTM tự xác định"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất do NHTW công bố"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất do NHTM tự xác định hay do NHTW công bố"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tuỳ từng nước, lãi suất cơ bản do các NHTM tự xác định hoặc do NHTW công bố. Riêng ở Việt Nam, lãi suất cơ bản do Ngân hàng Nhà nước công bố.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất cơ bản"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "117",
+      "number": "117",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất liên ngân hàng thường",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lớn hơn lãi suất tiền vay"
+        },
+        {
+          "key": "B",
+          "text": "Nhỏ hơn lãi suất tái chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "Lớn hơn lãi suất tiền vay và nhỏ hơn lãi suất tái chiết khấu"
+        },
+        {
+          "key": "D",
+          "text": "Lớn hơn lãi suất tái chiết khấu và nhỏ hơn lãi suất tiền vay"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Thông thường: lãi suất tái chiết khấu < lãi suất liên ngân hàng < lãi suất cho vay khách hàng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất liên ngân hàng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "118",
+      "number": "118",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất chiết khấu thường",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhỏ hơn lãi suất liên ngân hàng"
+        },
+        {
+          "key": "B",
+          "text": "Lớn hơn lãi suất liên ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Nhỏ hơn lãi suất tái chiết khấu và lớn hơn lãi suất liên ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Nhỏ hơn lãi suất tái chiết khấu"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất chiết khấu là lãi suất NHTM áp dụng với khách hàng nên cao hơn lãi suất ngân hàng vay lẫn nhau (liên ngân hàng). Phần \"nhỏ hơn lãi suất tái chiết khấu\" trong đáp án của file không hợp lý, xem ghi chú.",
+      "answerSource": "document",
+      "note": "Nghi đáp án của file sai: theo câu 117, lãi suất liên ngân hàng **lớn hơn** lãi suất tái chiết khấu, nên lãi suất chiết khấu không thể vừa lớn hơn lãi suất liên ngân hàng vừa nhỏ hơn lãi suất tái chiết khấu. Đáp án hợp lý là B \"Lớn hơn lãi suất liên ngân hàng\". Vẫn giữ đáp án C như file.",
+      "tags": [
+        "lãi suất chiết khấu"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "120",
+      "number": "120",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất danh nghĩa là lãi suất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bao gồm lãi suất thực tế và tỷ lệ lạm phát"
+        },
+        {
+          "key": "B",
+          "text": "Lớn hơn lãi suất thực tế"
+        },
+        {
+          "key": "C",
+          "text": "Nhỏ hơn lãi suất thực tế"
+        },
+        {
+          "key": "D",
+          "text": "Được điều chỉnh theo tỷ lệ lạm phát"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Theo Fisher: lãi suất danh nghĩa ≈ lãi suất thực + tỷ lệ lạm phát.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "121",
+      "number": "121",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất kép được áp dụng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trong các món vay có 1 kì hạn"
+        },
+        {
+          "key": "B",
+          "text": "Trong các món vay có nhiều kì hạn"
+        },
+        {
+          "key": "C",
+          "text": "Trong các món vay có nhiều kì hạn và cuối mỗi kì hạn tiền lãi được cộng vào vốn gốc"
+        },
+        {
+          "key": "D",
+          "text": "Trong các món vay có nhiều kì hạn và cuối mỗi kì hạn tiền lãi được rút ra"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi kép là \"lãi mẹ đẻ lãi con\": cuối mỗi kỳ, tiền lãi được nhập vào gốc để tính lãi kỳ sau, $FV = PV(1 + i)^n$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tính lãi"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "126",
+      "number": "126",
+      "section": "",
+      "type": "single",
+      "question": "Lãi suất và giá chứng khoán trên thị trường vận động:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cùng chiều với nhau trên một thị trường"
+        },
+        {
+          "key": "B",
+          "text": "Ngược chiều với nhau trên một thị trường"
+        },
+        {
+          "key": "C",
+          "text": "Theo định hướng của NHTW"
+        },
+        {
+          "key": "D",
+          "text": "Theo định hướng của uỷ ban chứng khoán quốc gia"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Giá chứng khoán là giá trị hiện tại của các dòng tiền tương lai nên lãi suất tăng thì giá giảm, và ngược lại.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lãi suất và giá chứng khoán"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "127",
+      "number": "127",
+      "section": "",
+      "type": "single",
+      "question": "Lợi tức dự tính của các cơ hội đầu tư tăng lên sẽ làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng nhu cầu vay vốn và giảm lãi suất nếu cung vốn không đổi"
+        },
+        {
+          "key": "B",
+          "text": "Giảm nhu cầu vay vốn và giảm lãi suất nếu cung vốn không đổi"
+        },
+        {
+          "key": "C",
+          "text": "Tăng nhu cầu vay vốn và tăng lãi suất nếu cung vốn không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Giảm nhu cầu vay vốn và tăng lãi suất nếu cung vốn không đổi"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lợi tức dự tính cao làm doanh nghiệp muốn vay nhiều hơn; cầu vốn tăng trong khi cung không đổi nên lãi suất tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cung cầu vốn"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "128",
+      "number": "128",
+      "section": "",
+      "type": "single",
+      "question": "Lạm phát dự tính tăng lên sẽ làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng nhu cầu vay vốn và giảm lãi suất nếu cung vốn không đổi"
+        },
+        {
+          "key": "B",
+          "text": "Giảm nhu cầu vay vốn và giảm lãi suất nếu cung vốn không đổi"
+        },
+        {
+          "key": "C",
+          "text": "Tăng nhu cầu vay vốn và tăng lãi suất nếu cung vốn không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Giảm nhu cầu vay vốn và tăng lãi suất nếu cung vốn không đổi"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lạm phát dự tính tăng làm chi phí vay thực giảm, nhu cầu vay tăng; với cung vốn không đổi, lãi suất tăng (hiệu ứng Fisher).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cung cầu vốn"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "129",
+      "number": "129",
+      "section": "",
+      "type": "single",
+      "question": "Thâm hụt ngân sách nhà nước kéo dài sẽ làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng nhu cầu vay vốn và giảm lãi suất nếu cung vốn không đổi"
+        },
+        {
+          "key": "B",
+          "text": "Giảm nhu cầu vay vốn và giảm lãi suất nếu cung vốn không đổi"
+        },
+        {
+          "key": "C",
+          "text": "Tăng nhu cầu vay vốn và tăng lãi suất nếu cung vốn không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Giảm nhu cầu vay vốn và tăng lãi suất nếu cung vốn không đổi"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Nhà nước phải vay để bù đắp thâm hụt nên cầu vốn tăng, đẩy lãi suất lên khi cung vốn không đổi.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cung cầu vốn"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "130",
+      "number": "130",
+      "section": "",
+      "type": "single",
+      "question": "Tài sản và thu nhập của công chúng tăng lên trong điều kiện cầu về vốn không đổi sẽ làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng khả năng cung ứng vốn và tăng lãi suất"
+        },
+        {
+          "key": "B",
+          "text": "Giảm khả năng cung ứng vốn và tăng lãi suất"
+        },
+        {
+          "key": "C",
+          "text": "Tăng khả năng cung ứng vốn và giảm lãi suất"
+        },
+        {
+          "key": "D",
+          "text": "Giảm khả năng cung ứng vốn và giảm lãi suất"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Tài sản và thu nhập tăng làm công chúng tiết kiệm và cho vay nhiều hơn; cung vốn tăng trong khi cầu không đổi nên lãi suất giảm.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cung cầu vốn"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "131",
+      "number": "131",
+      "section": "",
+      "type": "single",
+      "question": "Mức độ rủi ro của các công cụ nợ tăng lên trong điều kiện cầu về vốn không đổi sẽ làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng khả năng cung ứng vốn và tăng lãi suất"
+        },
+        {
+          "key": "B",
+          "text": "Giảm khả năng cung ứng vốn và tăng lãi suất"
+        },
+        {
+          "key": "C",
+          "text": "Tăng khả năng cung ứng vốn và giảm lãi suất"
+        },
+        {
+          "key": "D",
+          "text": "Giảm khả năng cung ứng vốn và giảm lãi suất"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Rủi ro cao làm người có vốn ngại cho vay nên cung vốn giảm và lãi suất tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cung cầu vốn"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "132",
+      "number": "132",
+      "section": "",
+      "type": "single",
+      "question": "Tính lỏng của các công cụ đầu tư tăng lên trong điều kiện cầu về vốn không đổi sẽ làm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng khả năng cung ứng vốn và tăng lãi suất"
+        },
+        {
+          "key": "B",
+          "text": "Giảm khả năng cung ứng vốn và tăng lãi suất"
+        },
+        {
+          "key": "C",
+          "text": "Tăng khả năng cung ứng vốn và giảm lãi suất"
+        },
+        {
+          "key": "D",
+          "text": "Giảm khả năng cung ứng vốn và giảm lãi suất"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Công cụ dễ chuyển thành tiền hấp dẫn người đầu tư hơn nên cung vốn tăng và lãi suất giảm.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cung cầu vốn"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "133",
+      "number": "133",
+      "section": "",
+      "type": "single",
+      "question": "Mức cung tiền của nền kinh tế tăng lên sẽ làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất trong nền kinh tế tăng trong ngắn hạn"
+        },
+        {
+          "key": "B",
+          "text": "Lãi suất trong nền kinh tế giảm trong ngắn hạn"
+        },
+        {
+          "key": "C",
+          "text": "Lãi suất trong nền kinh tế không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Trong ngắn hạn, cung tiền tăng làm đường MS dịch sang phải trong khi cầu tiền chưa đổi, nên lãi suất cân bằng giảm (hiệu ứng tính lỏng). Về dài hạn, lãi suất có thể tăng trở lại do thu nhập, giá cả và lạm phát dự tính tăng.",
+      "answerSource": "ai",
+      "note": "File không đánh dấu phương án nào cho câu này; đáp án do AI giải.",
+      "tags": [
+        "cung tiền và lãi suất"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "134",
+      "number": "134",
+      "section": "",
+      "type": "single",
+      "question": "NHTM có chức năng thủ quĩ cho xã hội vì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khách hàng muốn ngân hàng bảo quản tài sản của họ"
+        },
+        {
+          "key": "B",
+          "text": "Khách hàng muốn có thu nhập từ các khoản tiền gửi"
+        },
+        {
+          "key": "C",
+          "text": "Ngân hàng qua đó để tập trung vốn"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả lý do trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Khách hàng cần an toàn và sinh lời, còn ngân hàng cần tập trung vốn, nên NHTM trở thành thủ quỹ của xã hội.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "135",
+      "number": "135",
+      "section": "",
+      "type": "single",
+      "question": "NHTM trở thành trung gian thanh toán vì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí thanh toán bằng tiền mặt ngoài xã hội cao"
+        },
+        {
+          "key": "B",
+          "text": "Rủi ro thanh toán bằng tiền mặt lớn"
+        },
+        {
+          "key": "C",
+          "text": "Ngân hàng qua đó để huy động vốn"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả lý do trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Thanh toán bằng tiền mặt vừa tốn kém vừa rủi ro; đồng thời ngân hàng thu hút được nguồn vốn từ số dư tài khoản thanh toán.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "136",
+      "number": "136",
+      "section": "",
+      "type": "single",
+      "question": "NHTM trở thành trung gian tín dụng vì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nó là tổ chức chuyên kinh doanh về tiền tệ"
+        },
+        {
+          "key": "B",
+          "text": "Nó đem lại nguồn lợi cho cả người gửi và người vay tiền"
+        },
+        {
+          "key": "C",
+          "text": "Nó mang lại thu nhập cho chính bản thân ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả lý do trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Ngân hàng chuyên kinh doanh tiền tệ, đem lại lợi ích cho người gửi, người vay và cả chính ngân hàng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "137",
+      "number": "137",
+      "section": "",
+      "type": "single",
+      "question": "Các NHTM có khả năng mở rộng tiền gửi do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Họ thực hiện cho vay bằng chuyển khoản"
+        },
+        {
+          "key": "B",
+          "text": "Họ thực hiện thanh toán bằng chuyển khoản"
+        },
+        {
+          "key": "C",
+          "text": "Họ thực hiện cho vay và thanh toán bằng chuyển khoản"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Khi cho vay và thanh toán đều bằng chuyển khoản, tiền không rời khỏi hệ thống ngân hàng nên tiền gửi được nhân lên.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tạo tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "139",
+      "number": "139",
+      "section": "",
+      "type": "single",
+      "question": "Khả năng mở rộng tiền gửi tối đa của các ngân hàng phụ thuộc vào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ dự trữ bắt buộc"
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ dự trữ bắt buộc và tỷ lệ dự trữ dư thừa"
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ thanh toán bằng tiền mặt so với tiền gửi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "Mức mở rộng **tối đa** đạt được khi không có dự trữ dư thừa và không rò rỉ tiền mặt: $\\Delta D = \\frac{1}{r_d} \\times \\Delta R$, chỉ phụ thuộc tỷ lệ dự trữ bắt buộc.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tạo tiền"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "141",
+      "number": "141",
+      "section": "",
+      "type": "single",
+      "question": "Cơ chế tạo tiền của hệ thống NHTM tồn tại là do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có sự kết hợp giữa chức năng thủ quĩ và chức năng trung gian thanh toán"
+        },
+        {
+          "key": "B",
+          "text": "Có sự kết hợp giữa chức năng trung gian thanh toán và chức năng trung gian tín dụng"
+        },
+        {
+          "key": "C",
+          "text": "Có sự kết hợp giữa chức năng thủ quĩ và chức năng trung gian tín dụng"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Ngân hàng tạo ra bút tệ nhờ cho vay (trung gian tín dụng) bằng chuyển khoản (trung gian thanh toán).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tạo tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "142",
+      "number": "142",
+      "section": "",
+      "type": "single",
+      "question": "Sự phân biệt giữa NHTM và các ngân hàng trung gian thể hiện qua:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tài sản nợ"
+        },
+        {
+          "key": "B",
+          "text": "Tài sản nợ và tài sản có"
+        },
+        {
+          "key": "C",
+          "text": "Tài sản nợ, tài sản có và mục tiêu hoạt động"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Các loại ngân hàng khác nhau ở cách huy động vốn (tài sản nợ), cách sử dụng vốn (tài sản có) và mục tiêu hoạt động.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "các loại ngân hàng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "143",
+      "number": "143",
+      "section": "",
+      "type": "single",
+      "question": "Vốn tiền gửi của NHTM có tính chất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bị động trong quá trình tạo nguồn vốn"
+        },
+        {
+          "key": "B",
+          "text": "Bất ổn đối với tiền gửi không kì hạn"
+        },
+        {
+          "key": "C",
+          "text": "Khá ổn định với tiền gửi có kì hạn"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Ngân hàng phụ thuộc vào quyết định của người gửi (bị động); tiền gửi không kỳ hạn dễ bị rút, còn tiền gửi có kỳ hạn khá ổn định.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nguồn vốn NHTM"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "144",
+      "number": "144",
+      "section": "",
+      "type": "single",
+      "question": "Các giải pháp nhằm tăng cường huy động tiền gửi bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ chế lãi suất hợp lý"
+        },
+        {
+          "key": "B",
+          "text": "Cơ chế lãi suất hợp lý và các hoạt động Marketing phù hợp"
+        },
+        {
+          "key": "C",
+          "text": "Cơ chế lãi suất cao và các hoạt động Marketing phù hợp"
+        },
+        {
+          "key": "D",
+          "text": "Cơ chế lãi suất thấp và các hoạt động Marketing phù hợp"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Lãi suất cần **hợp lý** (đủ hấp dẫn mà vẫn bảo đảm lợi nhuận) và kết hợp với marketing, dịch vụ phù hợp.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nguồn vốn NHTM"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "145",
+      "number": "145",
+      "section": "",
+      "type": "single",
+      "question": "Vốn đi vay của các NHTM thường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chiếm 1 tỷ lệ nhỏ trong tổng nguồn"
+        },
+        {
+          "key": "B",
+          "text": "Mang lại sự chủ động trong tạo nguồn của ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Có lãi suất cao hơn vốn tiền gửi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Vốn đi vay thường chiếm tỷ trọng nhỏ, ngân hàng chủ động được quy mô và thời điểm vay, nhưng lãi suất cao hơn vốn tiền gửi.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nguồn vốn NHTM"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "146",
+      "number": "146",
+      "section": "",
+      "type": "single",
+      "question": "Nghiệp vụ tài sản nợ của NHTM là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghiệp vụ huy động vốn"
+        },
+        {
+          "key": "B",
+          "text": "Nghiệp vụ tạo vốn"
+        },
+        {
+          "key": "C",
+          "text": "Nghiệp vụ đi vay vốn"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tài sản nợ phản ánh toàn bộ nguồn vốn (tiền gửi, vốn vay, vốn tự có) nên là nghiệp vụ tạo vốn; huy động hay đi vay chỉ là một phần.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ NHTM"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "147",
+      "number": "147",
+      "section": "",
+      "type": "single",
+      "question": "Nghiệp vụ tài sản có của NHTM là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghiệp vụ cho vay vốn"
+        },
+        {
+          "key": "B",
+          "text": "Nghiệp vụ đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "Nghiệp vụ quản lý sử dụng vốn"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tài sản có phản ánh việc quản lý và sử dụng vốn (ngân quỹ, cho vay, đầu tư...); cho vay hay đầu tư chỉ là một phần.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ NHTM"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "148",
+      "number": "148",
+      "section": "",
+      "type": "single",
+      "question": "Nghiệp vụ ngân quỹ của NHTM bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ tiền mặt"
+        },
+        {
+          "key": "B",
+          "text": "Dự trữ tiền gửi"
+        },
+        {
+          "key": "C",
+          "text": "Quản lý ngân quỹ"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Nghiệp vụ ngân quỹ gồm dự trữ tiền mặt, dự trữ tiền gửi và quản lý ngân quỹ để bảo đảm khả năng thanh toán.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "149",
+      "number": "149",
+      "section": "",
+      "type": "single",
+      "question": "Nghiệp vụ cho vay của NHTM nhằm mục đích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đáp ứng vốn cho các nhu cầu vay"
+        },
+        {
+          "key": "B",
+          "text": "Kiểm soát khách hàng vay"
+        },
+        {
+          "key": "C",
+          "text": "Mang lại thu nhập cho ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Cho vay vừa đáp ứng nhu cầu vốn, vừa cho phép ngân hàng kiểm soát khách hàng vay và mang lại thu nhập.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ NHTM"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "150",
+      "number": "150",
+      "section": "",
+      "type": "single",
+      "question": "Nghiệp vụ cho vay ngắn hạn bao gồm các hình thức:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chiết khấu thương phiếu và cho vay vượt chi"
+        },
+        {
+          "key": "B",
+          "text": "Tín dụng ứng trước và cho vay thuê mua"
+        },
+        {
+          "key": "C",
+          "text": "Chiết khấu thương phiếu và cho vay thuê mua"
+        },
+        {
+          "key": "D",
+          "text": "Cho vay thuê mua và tín dụng bằng chữ kí"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Chiết khấu thương phiếu và cho vay vượt chi (thấu chi) là hình thức ngắn hạn; cho vay thuê mua là hình thức trung và dài hạn.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ NHTM"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "151",
+      "number": "151",
+      "section": "",
+      "type": "single",
+      "question": "NHTM khác ngân hàng phát triển ở chỗ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không được phép nhận tiền gửi không kì hạn"
+        },
+        {
+          "key": "B",
+          "text": "Không được tham gia vào quá trình tạo tiền"
+        },
+        {
+          "key": "C",
+          "text": "Mục tiêu lợi nhuận là chủ yếu"
+        },
+        {
+          "key": "D",
+          "text": "Không được cho vay tư nhân"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "NHTM hoạt động vì lợi nhuận, còn ngân hàng phát triển chủ yếu phục vụ mục tiêu phát triển của Nhà nước.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "các loại ngân hàng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "152",
+      "number": "152",
+      "section": "",
+      "type": "single",
+      "question": "NHTM khác ngân hàng chính sách ở chỗ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không được phép nhận tiền gửi không kì hạn"
+        },
+        {
+          "key": "B",
+          "text": "Không được tham gia vào quá trình tạo tiền"
+        },
+        {
+          "key": "C",
+          "text": "Mục tiêu lợi nhuận là chủ yếu"
+        },
+        {
+          "key": "D",
+          "text": "Không được cho vay tư nhân"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "NHTM hoạt động vì lợi nhuận, còn ngân hàng chính sách hoạt động không vì mục đích lợi nhuận.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "các loại ngân hàng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "153",
+      "number": "153",
+      "section": "",
+      "type": "single",
+      "question": "NHTM khác ngân hàng đầu tư ở chỗ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không được phép nhận tiền gửi không kì hạn"
+        },
+        {
+          "key": "B",
+          "text": "Không được tham gia vào quá trình tạo tiền"
+        },
+        {
+          "key": "C",
+          "text": "Chủ yếu đầu tư vào lĩnh vực chứng khoán"
+        },
+        {
+          "key": "D",
+          "text": "Mục tiêu lợi nhuận là thứ yếu"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Điểm phân biệt hai loại ngân hàng là lĩnh vực chứng khoán: ngân hàng đầu tư chủ yếu hoạt động về chứng khoán (bảo lãnh phát hành, môi giới, tư vấn), còn NHTM chủ yếu nhận tiền gửi và cho vay.",
+      "answerSource": "document",
+      "note": "Phương án được đánh dấu \"Chủ yếu đầu tư vào lĩnh vực chứng khoán\" thực ra là đặc điểm của **ngân hàng đầu tư**, không phải của NHTM; câu hỏi diễn đạt ngược. Các phương án còn lại đều không đúng với NHTM nên vẫn giữ đáp án C như file.",
+      "tags": [
+        "các loại ngân hàng"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "154",
+      "number": "154",
+      "section": "",
+      "type": "single",
+      "question": "Các công ty bảo hiểm giống NHTM ở chỗ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đều là các trung gian tài chính"
+        },
+        {
+          "key": "B",
+          "text": "Đều cung cấp các dịch vụ bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Đều cung cấp các dịch vụ ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Đều huy động tiền gửi không kì hạn"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Công ty bảo hiểm và NHTM đều huy động vốn rồi đem đầu tư, cho vay nên đều là trung gian tài chính.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "155",
+      "number": "155",
+      "section": "",
+      "type": "single",
+      "question": "Các công ty tài chính giống NHTM ở chỗ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đều là các trung gian tài chính"
+        },
+        {
+          "key": "B",
+          "text": "Đều cung cấp các dịch vụ tiền gửi"
+        },
+        {
+          "key": "C",
+          "text": "Đều tham gia vào quá trình tạo tiền"
+        },
+        {
+          "key": "D",
+          "text": "Đều huy động tiền gửi không kì hạn"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Công ty tài chính và NHTM đều là trung gian tài chính, nhưng công ty tài chính không nhận tiền gửi không kỳ hạn và không tham gia tạo tiền.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "trung gian tài chính"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "156",
+      "number": "156",
+      "section": "",
+      "type": "single",
+      "question": "Giá cả hàng hoá tăng sẽ làm cho:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhu cầu nắm giữ tiền giao dịch của công chúng giảm"
+        },
+        {
+          "key": "B",
+          "text": "Nhu cầu nắm giữ tiền của công chúng tăng"
+        },
+        {
+          "key": "C",
+          "text": "Nhu cầu nắm giữ tiền của công chúng không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Giá cả tăng thì cần nhiều tiền hơn để mua cùng một lượng hàng hoá nên cầu tiền (danh nghĩa) tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cầu tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "157",
+      "number": "157",
+      "section": "",
+      "type": "single",
+      "question": "Sản lượng tăng sẽ làm cho:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhu cầu nắm giữ tiền giao dịch của công chúng giảm"
+        },
+        {
+          "key": "B",
+          "text": "Nhu cầu nắm giữ tiền của công chúng tăng"
+        },
+        {
+          "key": "C",
+          "text": "Nhu cầu nắm giữ tiền của công chúng không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Sản lượng tăng làm khối lượng giao dịch tăng nên nhu cầu nắm giữ tiền tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cầu tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "158",
+      "number": "158",
+      "section": "",
+      "type": "single",
+      "question": "Mức thu nhập của công chúng tăng sẽ làm cho:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhu cầu nắm giữ tiền giao dịch của công chúng giảm"
+        },
+        {
+          "key": "B",
+          "text": "Nhu cầu nắm giữ tiền của công chúng tăng"
+        },
+        {
+          "key": "C",
+          "text": "Nhu cầu nắm giữ tiền của công chúng không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Thu nhập tăng làm chi tiêu và giao dịch tăng nên nhu cầu nắm giữ tiền tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cầu tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "159",
+      "number": "159",
+      "section": "",
+      "type": "single",
+      "question": "Tỷ lệ dự trữ bắt buộc tăng sẽ dẫn đến:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hệ số nhân tiền m1 tăng"
+        },
+        {
+          "key": "B",
+          "text": "Hệ số nhân tiền m1 giảm"
+        },
+        {
+          "key": "C",
+          "text": "Hệ số nhân tiền m1 không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "$r_d$ nằm ở mẫu số của $m_1 = \\frac{1 + r_c}{r_c + r_d + r_e}$ nên $r_d$ tăng thì $m_1$ giảm.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "số nhân tiền"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "160",
+      "number": "160",
+      "section": "",
+      "type": "single",
+      "question": "Tiền trung ương tăng lên sẽ dẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng tiền cung ứng tăng lên"
+        },
+        {
+          "key": "B",
+          "text": "Lượng tiền cung ứng giảm xuống"
+        },
+        {
+          "key": "C",
+          "text": "Lượng tiền cung ứng không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "$MS = m \\times MB$: khi MB tăng và số nhân tiền không đổi, cung tiền tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "cung tiền"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "163",
+      "number": "163",
+      "section": "",
+      "type": "single",
+      "question": "Trong điều kiện lạm phát do chi phí đẩy:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sản lượng Y tăng"
+        },
+        {
+          "key": "B",
+          "text": "Thất nghiệp giảm"
+        },
+        {
+          "key": "C",
+          "text": "Giá cả tăng kèm theo sản lượng giảm sút"
+        },
+        {
+          "key": "D",
+          "text": "Cả B và C"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Chi phí tăng làm đường AS dịch sang trái: giá tăng, sản lượng giảm và thất nghiệp tăng (đình lạm).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lạm phát chi phí đẩy"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "165",
+      "number": "165",
+      "section": "",
+      "type": "single",
+      "question": "NHTW có thể kiểm soát hoàn toàn việc cung ứng MB qua kênh nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mua vàng, ngoại tệ trên thị trường ngoại hối"
+        },
+        {
+          "key": "B",
+          "text": "Cho chính phủ vay"
+        },
+        {
+          "key": "C",
+          "text": "Mua giấy tờ có giá trên thị trường tiền tệ"
+        },
+        {
+          "key": "D",
+          "text": "Cho ngân hàng trung gian vay"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Với nghiệp vụ thị trường mở, NHTW chủ động quyết định khối lượng và thời điểm. Các kênh khác phụ thuộc cán cân thanh toán, nhu cầu ngân sách hoặc nhu cầu vay của ngân hàng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tiền trung ương"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "166",
+      "number": "166",
+      "section": "",
+      "type": "single",
+      "question": "Tính độc lập cao của NHTW đối với chính phủ quyết định vấn đề nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khả năng chủ động kiểm soát kênh cho chính phủ vay của NHTW"
+        },
+        {
+          "key": "B",
+          "text": "Nhu cầu vay của chính phủ"
+        },
+        {
+          "key": "C",
+          "text": "Tốc độ tăng trưởng kinh tế"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và C"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "NHTW càng độc lập thì càng có thể từ chối phát hành tiền cho chính phủ vay, tức là chủ động kiểm soát kênh này.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "NHTW"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "171",
+      "number": "171",
+      "section": "",
+      "type": "single",
+      "question": "Nội dung của chính sách tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kiểm soát chi tiêu của chính phủ"
+        },
+        {
+          "key": "B",
+          "text": "Kiểm soát mức cung tiền và lãi suất"
+        },
+        {
+          "key": "C",
+          "text": "Kiểm soát tiền lương"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Chính sách tiền tệ điều tiết cung tiền và lãi suất; chi tiêu chính phủ thuộc chính sách tài khoá.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "172",
+      "number": "172",
+      "section": "",
+      "type": "single",
+      "question": "Mối quan hệ giữa NHTW với NHTM là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mối quan hệ bạn hàng"
+        },
+        {
+          "key": "B",
+          "text": "Mối quan hệ giữa chủ thể quản lý và khách thể chịu sự quản lý"
+        },
+        {
+          "key": "C",
+          "text": "Mối quan hệ giữa 2 cơ quan kinh doanh"
+        },
+        {
+          "key": "D",
+          "text": "Mối quan hệ giữa 2 cơ quan quản lý"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "NHTW quản lý nhà nước về tiền tệ và hoạt động ngân hàng, các NHTM là đối tượng chịu sự quản lý.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "NHTW"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "174",
+      "number": "174",
+      "section": "",
+      "type": "single",
+      "question": "Sử dụng công cụ dự trữ bắt buộc sẽ có tác động gián tiếp tới biến số nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lãi suất kinh doanh của NHTM"
+        },
+        {
+          "key": "B",
+          "text": "Dự trữ dư thừa"
+        },
+        {
+          "key": "C",
+          "text": "Dự trữ bắt buộc"
+        },
+        {
+          "key": "D",
+          "text": "Dự trữ"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Thay đổi tỷ lệ dự trữ bắt buộc tác động trực tiếp tới dự trữ bắt buộc và dự trữ dư thừa, qua đó tác động **gián tiếp** tới chi phí vốn và lãi suất kinh doanh của NHTM.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "dự trữ bắt buộc"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "175",
+      "number": "175",
+      "section": "",
+      "type": "single",
+      "question": "Tỷ lệ dự trữ bắt buộc giảm có tác động:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mở rộng khả năng cho vay của hệ thống NHTM"
+        },
+        {
+          "key": "B",
+          "text": "Giảm MB"
+        },
+        {
+          "key": "C",
+          "text": "Tăng R"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "Phải giữ dự trữ ít hơn thì NHTM có nhiều vốn khả dụng hơn để cho vay. Lượng MB không đổi, chỉ số nhân tiền tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "dự trữ bắt buộc"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "176",
+      "number": "176",
+      "section": "",
+      "type": "single",
+      "question": "Khi cần thay đổi khối lượng nhỏ tiền cung ứng, NHTW không nên sử dụng công cụ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghiệp vụ thị trường mở"
+        },
+        {
+          "key": "B",
+          "text": "Chính sách tái cấp vốn"
+        },
+        {
+          "key": "C",
+          "text": "Dự trữ bắt buộc"
+        },
+        {
+          "key": "D",
+          "text": "Hạn mức tín dụng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Chỉ một thay đổi nhỏ của tỷ lệ dự trữ bắt buộc cũng làm cung tiền thay đổi lớn, nên công cụ này không phù hợp để điều chỉnh khối lượng nhỏ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "dự trữ bắt buộc"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "177",
+      "number": "177",
+      "section": "",
+      "type": "single",
+      "question": "Lí do NHTW không nên thay đổi thường xuyên tỷ lệ dự trữ bắt buộc:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự điều chỉnh làm tăng chi phí cho các NHTM"
+        },
+        {
+          "key": "B",
+          "text": "Sự điều chỉnh dẫn đến làm giảm qui mô cho vay của các NHTM"
+        },
+        {
+          "key": "C",
+          "text": "Sự điều chỉnh gây khó khăn cho các NH trong quản lý khả năng thanh khoản"
+        },
+        {
+          "key": "D",
+          "text": "Cả B và C"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tỷ lệ dự trữ bắt buộc thay đổi liên tục làm các ngân hàng khó chủ động kế hoạch vốn và quản lý thanh khoản.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "dự trữ bắt buộc"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "178",
+      "number": "178",
+      "section": "",
+      "type": "single",
+      "question": "Giải pháp nào thuộc nhóm giải pháp kiềm chế lạm phát do chi phí đẩy:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tìm kiếm nguồn nguyên vật liệu thay thế"
+        },
+        {
+          "key": "B",
+          "text": "Tăng thuế thu nhập"
+        },
+        {
+          "key": "C",
+          "text": "Tiết kiệm nguyên vật liệu"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và C"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tìm nguyên liệu thay thế và tiết kiệm nguyên vật liệu giúp giảm chi phí sản xuất; tăng thuế thu nhập là giải pháp hạn chế tổng cầu.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "lạm phát chi phí đẩy"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "179",
+      "number": "179",
+      "section": "",
+      "type": "single",
+      "question": "Một trong những thành phần của MB là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền gửi thanh toán của ngân hàng trung gian tại NHTW"
+        },
+        {
+          "key": "B",
+          "text": "re"
+        },
+        {
+          "key": "C",
+          "text": "rc"
+        },
+        {
+          "key": "D",
+          "text": "D"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "$MB = C + R$, trong đó R gồm tiền gửi thanh toán của ngân hàng trung gian tại NHTW. $r_e$, $r_c$ là các tỷ lệ, D là tiền gửi của công chúng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tiền trung ương"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "180",
+      "number": "180",
+      "section": "",
+      "type": "single",
+      "question": "Khi thực hiện chức năng “là ngân hàng của các ngân hàng”, NHTW thực hiện các hoạt động nghiệp vụ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mở tài khoản tiền gửi và nhận tiền gửi của các ngân hàng trung gian"
+        },
+        {
+          "key": "B",
+          "text": "Cho các ngân hàng vay"
+        },
+        {
+          "key": "C",
+          "text": "Làm trung gian thanh toán cho các ngân hàng"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả hoạt động trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Là ngân hàng của các ngân hàng, NHTW nhận tiền gửi, cho vay và làm trung gian thanh toán cho các ngân hàng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng NHTW"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "181",
+      "number": "181",
+      "section": "",
+      "type": "single",
+      "question": "Nếu NHTW không qui định tỉ lệ dự trữ bắt buộc đối với tiền gửi có kì hạn thì dự trữ của hệ thống ngân hàng trung gian (R) bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "C+D"
+        },
+        {
+          "key": "B",
+          "text": "Re và Rd"
+        },
+        {
+          "key": "C",
+          "text": "MBn + DL"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Dự trữ $R = R_d + R_e$: dự trữ bắt buộc (khi đó chỉ tính trên tiền gửi không kỳ hạn) và dự trữ dư thừa. $MB_n + DL$ là công thức của MB.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "dự trữ ngân hàng"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "182",
+      "number": "182",
+      "section": "",
+      "type": "single",
+      "question": "Dự trữ của hệ thống NHTM (R) gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền mặt tại quĩ và tiền gửi tại NHTW"
+        },
+        {
+          "key": "B",
+          "text": "Tiền mặt tại quĩ, tiền gửi tại NHTW và tiền gửi của NHTM này tại NHTM khác"
+        },
+        {
+          "key": "C",
+          "text": "Tiền mặt và chứng khoán ngắn hạn, tính thanh khoản cao"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và B"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "Dự trữ R gồm tiền mặt tại quỹ và tiền gửi tại NHTW; tiền gửi ở NHTM khác và chứng khoán ngắn hạn không tính vào R.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "dự trữ ngân hàng"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "183",
+      "number": "183",
+      "section": "",
+      "type": "single",
+      "question": "Trong mô hình AD-AS, giảm AD sẽ dẫn đến:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Y giảm"
+        },
+        {
+          "key": "B",
+          "text": "P giảm"
+        },
+        {
+          "key": "C",
+          "text": "Thất nghiệp tăng"
+        },
+        {
+          "key": "D",
+          "text": "Cả A, B và C"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "AD dịch sang trái làm cả sản lượng và mức giá giảm, thất nghiệp tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "mô hình AD-AS"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "184",
+      "number": "184",
+      "section": "",
+      "type": "single",
+      "question": "Một trong những công cụ được NHTW sử dụng trong cơ chế điều tiết tiền tệ trực tiếp",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hạn mức tín dụng"
+        },
+        {
+          "key": "B",
+          "text": "Dự trữ bắt buộc"
+        },
+        {
+          "key": "C",
+          "text": "Nghiệp vụ thị trường mở"
+        },
+        {
+          "key": "D",
+          "text": "Chính sách tái chiết khấu"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": false,
+      "explanation": "Hạn mức tín dụng khống chế trực tiếp dư nợ cho vay; ba công cụ còn lại tác động gián tiếp.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "công cụ chính sách tiền tệ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "185",
+      "number": "185",
+      "section": "",
+      "type": "single",
+      "question": "Nghiệp vụ thị trường mở được sử dụng trong điều hành chính sách tiền tệ tại VN vào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tháng 7/1999"
+        },
+        {
+          "key": "B",
+          "text": "Tháng 7/2000"
+        },
+        {
+          "key": "C",
+          "text": "Tháng 7/2001"
+        },
+        {
+          "key": "D",
+          "text": "Tháng 7/2002"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Ngân hàng Nhà nước Việt Nam chính thức khai trương nghiệp vụ thị trường mở vào ngày 12/7/2000.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ thị trường mở"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "186",
+      "number": "186",
+      "section": "",
+      "type": "single",
+      "question": "Hậu quả của lạm phát cao:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bóp méo thông tin về thị trường"
+        },
+        {
+          "key": "B",
+          "text": "Giảm sút đầu tư"
+        },
+        {
+          "key": "C",
+          "text": "Gia tăng thất nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "Cả A, B và C"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Lạm phát cao làm nhiễu tín hiệu giá, khiến đầu tư giảm sút và thất nghiệp gia tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "hậu quả lạm phát"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "187",
+      "number": "187",
+      "section": "",
+      "type": "single",
+      "question": "Tiền do NHTW cung ứng gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "C"
+        },
+        {
+          "key": "B",
+          "text": "D"
+        },
+        {
+          "key": "C",
+          "text": "R"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và C"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tiền do NHTW cung ứng là $MB = C + R$; D là tiền gửi do hệ thống NHTM tạo ra.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tiền trung ương"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "188",
+      "number": "188",
+      "section": "",
+      "type": "single",
+      "question": "Giảm phát đã xảy ra ở VN năm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1999"
+        },
+        {
+          "key": "B",
+          "text": "2000"
+        },
+        {
+          "key": "C",
+          "text": "2001"
+        },
+        {
+          "key": "D",
+          "text": "2002"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "Năm 2000 chỉ số giá tiêu dùng của Việt Nam giảm (tháng 12/2000 giảm khoảng 0,6% so với tháng 12/1999).",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "giảm phát"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "189",
+      "number": "189",
+      "section": "",
+      "type": "single",
+      "question": "Nghiệp vụ tái chiết khấu của NHTW có tác dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bổ sung thêm vốn khả dụng cho hệ thống NHTM"
+        },
+        {
+          "key": "B",
+          "text": "Tăng tính linh hoạt và thanh khoản cho cả hệ thống ngân hàng"
+        },
+        {
+          "key": "C",
+          "text": "Cho phép các NHTM có thể sử dụng tối đa nguồn vốn, hạ thấp dự trữ không sinh lời"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả tác dụng trên"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tái chiết khấu bổ sung vốn khả dụng, tăng thanh khoản và nhờ có thể vay NHTW khi cần nên NHTM giảm được phần dự trữ không sinh lời.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tái chiết khấu"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "190",
+      "number": "190",
+      "section": "",
+      "type": "single",
+      "question": "NHTW làm thủ quĩ cho:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các ngân hàng trung gian"
+        },
+        {
+          "key": "B",
+          "text": "Kho bạc nhà nước"
+        },
+        {
+          "key": "C",
+          "text": "Không có chủ thể nào kể trên"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và B"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "NHTW giữ tài khoản và quản lý thu chi quỹ ngân sách cho Kho bạc Nhà nước, tức là làm thủ quỹ cho Kho bạc.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "chức năng NHTW"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "191",
+      "number": "191",
+      "section": "",
+      "type": "single",
+      "question": "Chỉ tiêu hoạt động của chính sách tiền tệ là các chỉ tiêu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có phản ứng tức thời với sự điều chỉnh của công cụ chính sách tiền tệ"
+        },
+        {
+          "key": "B",
+          "text": "Đo lường được"
+        },
+        {
+          "key": "C",
+          "text": "Có liên hệ chặt chẽ với mục tiêu trung gian"
+        },
+        {
+          "key": "D",
+          "text": "Cả A, B và C"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": true,
+      "explanation": "Chỉ tiêu hoạt động phải phản ứng tức thời với công cụ chính sách, đo lường được và liên hệ chặt với mục tiêu trung gian.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "mục tiêu hoạt động"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "192",
+      "number": "192",
+      "section": "",
+      "type": "single",
+      "question": "NHTW mua tín phiếu kho bạc trên thị trường tiền tệ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng R, giảm MB"
+        },
+        {
+          "key": "B",
+          "text": "Tăng R, tăng MB"
+        },
+        {
+          "key": "C",
+          "text": "Giảm R, giảm MB"
+        },
+        {
+          "key": "D",
+          "text": "Giảm R, tăng MB"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": false,
+      "explanation": "NHTW mua tín phiếu thì bơm tiền ra: dự trữ R của ngân hàng tăng nên $MB = C + R$ cũng tăng.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ thị trường mở"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "193",
+      "number": "193",
+      "section": "",
+      "type": "single",
+      "question": "Công cụ nào sau đây của chính sách tiền tệ có tác động trực tiếp đến MS:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính sách tái chiết khấu"
+        },
+        {
+          "key": "B",
+          "text": "Dự trữ bắt buộc"
+        },
+        {
+          "key": "C",
+          "text": "Nghiệp vụ thị trường mở"
+        },
+        {
+          "key": "D",
+          "text": "Hạn mức tín dụng"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "fixedOrder": false,
+      "explanation": "Hạn mức tín dụng khống chế thẳng khối lượng tín dụng nên tác động trực tiếp tới MS; ba công cụ còn lại tác động qua MB và số nhân tiền.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "công cụ chính sách tiền tệ"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "194",
+      "number": "194",
+      "section": "",
+      "type": "single",
+      "question": "Công cụ nào của chính sách tiền tệ có hạn chế về tính linh hoạt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính sách tái chiết khấu"
+        },
+        {
+          "key": "B",
+          "text": "Dự trữ bắt buộc"
+        },
+        {
+          "key": "C",
+          "text": "Nghiệp vụ thị trường mở"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và B"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Dự trữ bắt buộc thiếu linh hoạt vì không thể thay đổi thường xuyên và mỗi lần thay đổi đều tác động rất mạnh.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "dự trữ bắt buộc"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "195",
+      "number": "195",
+      "section": "",
+      "type": "single",
+      "question": "Công cụ nào ảnh hưởng tới lãi suất thị trường qua cung-cầu vốn liên ngân hàng và qua cung-cầu chứng khoán:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính sách tái chiết khấu"
+        },
+        {
+          "key": "B",
+          "text": "Dự trữ bắt buộc"
+        },
+        {
+          "key": "C",
+          "text": "Nghiệp vụ thị trường mở"
+        },
+        {
+          "key": "D",
+          "text": "Hạn mức tín dụng"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "fixedOrder": false,
+      "explanation": "Mua bán giấy tờ có giá làm thay đổi cả cung cầu chứng khoán lẫn vốn khả dụng trên thị trường liên ngân hàng, từ đó tác động tới lãi suất thị trường.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ thị trường mở"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "196",
+      "number": "196",
+      "section": "",
+      "type": "single",
+      "question": "Công cụ nào cho phép NHTW có thể sửa chữa sai lầm dễ dàng bằng đảo ngược việc sử dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính sách tái chiết khấu"
+        },
+        {
+          "key": "B",
+          "text": "Nghiệp vụ thị trường mở"
+        },
+        {
+          "key": "C",
+          "text": "Không có công cụ nào kể trên"
+        },
+        {
+          "key": "D",
+          "text": "Cả A và B"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Nếu đã mua quá nhiều, NHTW chỉ cần bán ra (và ngược lại), nên nghiệp vụ thị trường mở dễ đảo ngược nhất.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "nghiệp vụ thị trường mở"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "198",
+      "number": "198",
+      "section": "",
+      "type": "single",
+      "question": "Nhu cầu phụ thuộc vốn NHTW của NHTM ảnh hưởng tới hiệu quả của công cụ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dự trữ bắt buộc"
+        },
+        {
+          "key": "B",
+          "text": "Chính sách tái chiết khấu"
+        },
+        {
+          "key": "C",
+          "text": "Hạn mức tín dụng"
+        },
+        {
+          "key": "D",
+          "text": "Cả B và C"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "Tái chiết khấu chỉ có hiệu quả khi NHTM thực sự có nhu cầu vay NHTW, nên phụ thuộc vào mức độ cần vốn NHTW của họ.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "tái chiết khấu"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "199",
+      "number": "199",
+      "section": "",
+      "type": "single",
+      "question": "Số nhân tiền m:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhất thiết phải >1"
+        },
+        {
+          "key": "B",
+          "text": "Có thể nhỏ hơn hoặc bằng 1"
+        },
+        {
+          "key": "C",
+          "text": "Có thể là số dương hoặc số âm"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "fixedOrder": true,
+      "explanation": "$m_1 = \\frac{1 + r_c}{r_c + r_d + r_e}$; vì $r_d + r_e < 1$ nên tử số luôn lớn hơn mẫu số, do đó $m > 1$.",
+      "answerSource": "document",
+      "note": "",
+      "tags": [
+        "số nhân tiền"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "200",
+      "number": "200",
+      "section": "",
+      "type": "single",
+      "question": "Khách hàng đem tiền mặt gửi vào tài khoản tiền gửi có kì hạn tại NHTM, M1 và M2 thay đổi như thế nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "M1 và M2 đều tăng"
+        },
+        {
+          "key": "B",
+          "text": "M1 không đổi, M2 tăng"
+        },
+        {
+          "key": "C",
+          "text": "M1 và M2 không đổi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "fixedOrder": true,
+      "explanation": "$M_1 = C + D$ và $M_2 = M_1$ + tiền gửi tiết kiệm, có kỳ hạn. Gửi tiền mặt vào tài khoản có kỳ hạn làm C giảm và T tăng cùng một lượng, nên $M_1$ giảm còn $M_2$ không đổi. Đáp án của file không khớp với kết quả này, xem ghi chú.",
+      "answerSource": "document",
+      "note": "Nghi đáp án của file sai: gửi tiền mặt vào tài khoản có kỳ hạn làm $M_1$ **giảm** và $M_2$ **không đổi**, không có trong A, B, C nên đáp án đúng là D \"Tất cả đều sai\". Vẫn giữ đáp án B như file.",
+      "tags": [
+        "khối tiền"
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}
