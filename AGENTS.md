@@ -7,31 +7,41 @@ Ngôn ngữ giao diện, prompt, comment: **tiếng Việt**.
 
 ## Nguyên tắc
 - Không có bước build, không npm, không framework. Chỉ HTML/CSS/JS thuần, mở `index.html` qua HTTP là chạy.
-- Thư viện ngoài chỉ qua CDN có ghim phiên bản trong `index.html`: KaTeX 0.16.11, marked 12.0.2, DOMPurify 3.1.6. Code phải chạy được (xuống cấp nhẹ) nếu CDN lỗi — xem `rich()` trong `app.js`.
+- Thư viện ngoài chỉ qua CDN có ghim phiên bản trong `index.html`: KaTeX 0.16.11, marked 12.0.2, DOMPurify 3.1.6, font `@fontsource/be-vietnam-pro` 5.3.1 và `@fontsource-variable/source-serif-4` 5.3.2. Code phải chạy được (xuống cấp nhẹ) nếu CDN lỗi — xem `rich()` trong `app.js`.
 - Mọi nội dung lấy từ JSON người dùng đều đi qua `rich()` (Markdown → DOMPurify) hoặc `esc()`. Không chèn HTML thô.
 - Người dùng mặc định push thẳng lên `main` (đã đồng ý). Commit message rõ ràng.
+
+## Giao diện
+- **Tone sur tone**: mọi nền, viền, chữ pha từ một tông xanh bảng phấn. Chỉ hai màu lệch tông: `--bad` (sai, xoá) và `--warn` (cần chú ý). Luôn dùng biến màu, không viết mã màu mới trong JS; thêm biến thì khai báo cho cả nền sáng và nền tối.
+- **Không dùng emoji** trong giao diện; dùng `I('ten')` (từ `icons.js`). Không dùng đổ bóng cho thẻ, không gradient. `.tag` chỉ dành cho trạng thái cần chú ý, thông tin phụ viết thành dòng chữ ngăn bằng ` · `.
+- **Hai kiểu chữ**: `--ui` (Be Vietnam Pro) cho phần điều khiển, `--read` (Source Serif 4) cho nội dung đề.
+- **Ô tròn phiếu trả lời** là điểm nhận diện: chữ cái phương án, `.bubbles`, `.dots`, logo.
+- Phiên ôn tập chạy ở **chế độ tập trung** (`body.focus`, ẩn thanh bên) qua `frame(deck, { name, sub, right, bar, body, dock, hint })`; kết quả cuối phiên dùng `resultHtml()`.
+- Hỏi người dùng bằng `await ask({ title, body, ok, danger, input })`, không dùng `confirm()`/`prompt()`.
+- Kiểm tra cả nền sáng, nền tối và bề ngang 375px trước khi commit.
 
 ## Bản đồ code
 | File | Nội dung |
 |---|---|
-| `index.html` | Khung trang, header, nạp CDN + `assets/prompt.js` rồi `assets/app.js` |
+| `index.html` | Khung trang (thanh bên `.rail`, `#app`, `#toast`, `<dialog id="dlg">`), nạp CDN + `prompt.js`, `icons.js`, `app.js`. Tăng số `?v=` khi sửa CSS/JS để trình duyệt không dùng bản cũ |
 | `assets/prompt.js` | `window.buildPrompt(extra)` — prompt chuẩn gửi AI (viết bằng `String.raw`, đừng làm hỏng dấu `\`) |
 | `samples/index.json` | Danh sách đề mẫu: `{ "samples": ["file.json" \| { "file", "title"?, "subject"?, "description"? }] }` |
 | `samples/*.json` | Mỗi file là một bộ đề đúng định dạng qa-maker (giống JSON AI trả về) |
 | `assets/app.js` | Toàn bộ logic, một IIFE, chia mục bằng comment `// ===` |
-| `assets/style.css` | Biến màu ở `:root`, dark mode qua `prefers-color-scheme` + `[data-theme]` |
+| `assets/icons.js` | `window.icon(tên)` → SVG nét, màu theo `currentColor` |
+| `assets/style.css` | Hệ thống giao diện: biến màu ở `:root`, nền tối ở `:root[data-theme="dark"]` (JS luôn quy theme về `light`/`dark`) |
 
 Các mục trong `app.js`:
 1. Tiện ích (`esc`, `toast`, `onKey`/`every` tự dọn khi đổi route qua `onCleanup`)
 2. Lưu trữ: khóa `qam:index`, `qam:deck:<id>`, `qam:prog:<id>`, `qam:meta:<id>`, `qam:exam:<id>`, `qam:settings`
 3. Đọc JSON: `extractJsonBlocks` → `parseJsonLoose`/`repairJson` → `deepFix` (khôi phục LaTeX bị JSON nuốt `\b \f \t \n \r`) → `normalizeQuestion` → `parseImport`; `mergeInto` để gộp phần
-4. Hiển thị: `rich`, `questionHtml`, `answerHtml`, `explainHtml`
+4. Hiển thị: `rich`, `questionHtml`, `optsHtml`, `answerHtml`, `explainHtml`, `segHtml`
 5. Chấm: `grade`, `matchText` (bỏ dấu, so số theo số chữ số thập phân), `similarity` (Levenshtein)
 6. `makeInput(q, opts)` — ô trả lời dùng chung cho mọi loại câu
 7. Phạm vi ôn tập: `filterQs(deck, scope, eligible)`
-8. Các chế độ: đăng ký trong object `MODES` (`run(deck)`, `eligible`, `noScope`). Thêm chế độ mới = thêm 1 mục vào `MODES` + 1 hàm `runXxx`.
-9. Trang: `viewHome`, `viewSamples`, `viewImport`, `viewDeck`; router hash `#/`, `#/samples`, `#/import?deck=`, `#/deck/<id>/<mode>`
-   - Đề mẫu: `loadSamples()` fetch `samples/index.json` rồi từng file, qua `parseImport`. Bộ đề thêm từ mẫu có `sampleFile` + `sampleHash` (hash nội dung file) để hiện nút "Mở" / "🔄 Cập nhật" (giữ tiến độ vì tiến độ gắn theo `id` câu).
+8. Các chế độ: đăng ký trong object `MODES` (`group`, `run(deck, query)`, `eligible`, `noScope`). Thêm chế độ mới = thêm 1 mục vào `MODES` + 1 hàm `runXxx` + 1 icon trùng tên khóa trong `icons.js`. `nextAction(deck)` gợi ý việc nên làm tiếp.
+9. Trang: `viewHome`, `viewSamples`, `viewImport`, `viewDeck`; router hash `#/`, `#/samples`, `#/import?deck=`, `#/deck/<id>/<mode>` (`practice?st=new` chỉ câu chưa làm, `browse?q=<id câu>` nhảy tới câu)
+   - Đề mẫu: `loadSamples()` fetch `samples/index.json` rồi từng file, qua `parseImport`. Bộ đề thêm từ mẫu có `sampleFile` + `sampleHash` (hash nội dung file) để hiện nút "Mở" / "Cập nhật" (giữ tiến độ vì tiến độ gắn theo `id` câu).
 10. `window.QAM` lộ một số hàm để kiểm thử từ console.
 
 ## Định dạng dữ liệu
